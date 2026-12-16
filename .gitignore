@@ -63,3 +63,7 @@ _build/
 _overlays/
 99_renders/
 03-episodes/**/01-articles/*.html
+node_modules/
+/out/
+/output/
+/results/

@@ -11,6 +11,11 @@
    * **Tier 1 精简注入版（`<70` 词）**：多镜快切单元（如 `3.2s` 内切 `4` 镜）或群战单元，只保留 `1` 个主特效引擎 + `1` 个环境光照联动，防止稀释构图与人脸；
    * **Tier 2 工程完整版（`120–220` 字）**：单/双镜核心高燃戏，完整注入 `Contact Dynamics`、`Lighting Interaction`、`Emissive` 纹路锚定 + `Motion Blur`、分级 `Hitstop` 与 `Time Remapping`。
 4. **结构化自动化校验**：视频生成前必须跑类似 `validate_project.py` 的断言检查——逐镜表时码连续无缝、生成单元局部时码均从 `0.000s` 起算、全部参考图宽高一致且无文字残留。
+5. **标准工包与协同技能落盘位置**：
+   * 复刻工程根目录固定为 `03-episodes/<EPXX-主题>/04-remake-video/`，内部分为 `01_story_and_script/`、`02_assets/`、`03_storyboard/`、`04_video_prompts/`、`05_posters_and_marketing/`、`06_post_production/`、`99_renders/`。
+   * 调用 **`vidu-skills`** 时必须显式指定 `--output`：底座图进 `02_assets/`，分段生成视频进 `99_renders/video_units/`，四画幅海报进 `05_posters_and_marketing/`，禁止使用默认 `./results`。
+   * 调用 **`video-shotcraft`** 补音效或制作 Remotion 单镜头时：候选记录放 `06_post_production/sfx_candidates.md`，下载音效放 `02_assets/sfx/`（跨期复用升入 `02-shared-assets/sfx/`），Remotion 子工程放 `07_shotcraft/`，成片输出至 `99_renders/`。
+   * 调用 **`capsule-cinema`** 复刻时：传入 `--root 01-breakdown-sources` 复用 `rea-video` 产出的 `VIDEO.md` 拆解包，并将生成工程与发布清单收敛至 `08_capsule/`，禁止在仓库根目录生成 `output/`。
 
 ---
 
