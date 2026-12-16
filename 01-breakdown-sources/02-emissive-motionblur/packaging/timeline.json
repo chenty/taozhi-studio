@@ -1,0 +1,2378 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "title",
+      "kind_zh": "标题",
+      "t0": 0.0,
+      "t1": 0.1,
+      "text": "拆解",
+      "lines": [
+        "拆解"
+      ],
+      "bbox": [
+        0.0013,
+        0.3576,
+        0.2436,
+        0.1528
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#c9d4e1",
+        "weight": 0.084
+      },
+      "style_zh": "白字、字高 15.3%（约 88px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "title",
+      "kind_zh": "标题",
+      "t0": 0.5,
+      "t1": 1.4,
+      "text": "一天拆解一个",
+      "lines": [
+        "一天拆解一个"
+      ],
+      "bbox": [
+        0.018,
+        0.3455,
+        0.6134,
+        0.1736
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#667b99",
+        "stroke_name": "白",
+        "stroke": "#f9fcfd",
+        "stroke_ratio": 0.018,
+        "box": true,
+        "box_name": "黑",
+        "box_color": "#0d0d0d",
+        "multicolor": true,
+        "highlight_name": "灰",
+        "weight": 0.105
+      },
+      "style_zh": "蓝字、白描边、黑底框、关键词灰色高亮、字高 16.8%（约 97px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "title",
+      "kind_zh": "标题",
+      "t0": 0.5,
+      "t1": 1.4,
+      "text": "特效提示词",
+      "lines": [
+        "特效提示词"
+      ],
+      "bbox": [
+        0.1817,
+        0.5052,
+        0.4046,
+        0.1042
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#f16694",
+        "stroke_name": "白",
+        "stroke": "#eed4d5",
+        "stroke_ratio": 0.021,
+        "weight": 0.191
+      },
+      "style_zh": "红字、白描边、字高 8.7%（约 50px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 2.0,
+      "t1": 3.6,
+      "text": "接下来登场的是",
+      "lines": [
+        "接下来登场的是"
+      ],
+      "bbox": [
+        0.0992,
+        0.4201,
+        0.7552,
+        0.1354
+      ],
+      "style": {
+        "fill_name": "绿",
+        "fill": "#69f7cf",
+        "stroke_name": "灰",
+        "stroke": "#47423c",
+        "stroke_ratio": 0.026,
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.178
+      },
+      "style_zh": "绿字、灰描边、关键词红色高亮、字高 12.8%（约 74px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 3.0,
+      "t1": 4.6,
+      "text": "Niaaara实时粒子系统",
+      "lines": [
+        "Niaaara实时粒子系统"
+      ],
+      "bbox": [
+        0.0219,
+        0.3125,
+        0.8389,
+        0.1493
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#7c3b32",
+        "multicolor": true,
+        "highlight_name": "白",
+        "weight": 0.08
+      },
+      "style_zh": "红字、关键词白色高亮、字高 13.7%（约 79px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 3.9,
+      "t1": 4.2,
+      "text": "提示词",
+      "lines": [
+        "提示词"
+      ],
+      "bbox": [
+        0.4781,
+        0.533,
+        0.2719,
+        0.1372
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f9fbf8",
+        "stroke_name": "红",
+        "stroke": "#7c3830",
+        "stroke_ratio": 0.025,
+        "weight": 0.094
+      },
+      "style_zh": "白字、红描边、字高 13.7%（约 79px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 4.5,
+      "t1": 4.6,
+      "text": "接下来登场的是",
+      "lines": [
+        "接下来登场的是"
+      ],
+      "bbox": [
+        0.1559,
+        0.4306,
+        0.6881,
+        0.1233
+      ],
+      "style": {
+        "fill_name": "灰",
+        "fill": "#403936",
+        "stroke_name": "绿",
+        "stroke": "#62f8cd",
+        "stroke_ratio": 0.038,
+        "weight": 0.054
+      },
+      "style_zh": "灰字、绿描边、字高 12.3%（约 71px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 4.3,
+      "t1": 5.0,
+      "text": "提示词拆解",
+      "lines": [
+        "提示词拆解"
+      ],
+      "bbox": [
+        0.4768,
+        0.5156,
+        0.4433,
+        0.1615
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#873e34",
+        "stroke_name": "白",
+        "stroke": "#fbfcf8",
+        "stroke_ratio": 0.024,
+        "weight": 0.079
+      },
+      "style_zh": "红字、白描边、字高 16.2%（约 93px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 5.0,
+      "t1": 5.1,
+      "text": "影视游戏中的",
+      "lines": [
+        "影视游戏中的"
+      ],
+      "bbox": [
+        0.2912,
+        0.8611,
+        0.4188,
+        0.092
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafdff",
+        "weight": 0.16
+      },
+      "style_zh": "白字、字高 9.2%（约 53px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 6.0,
+      "t1": 6.1,
+      "text": "剑气",
+      "lines": [
+        "剑气"
+      ],
+      "bbox": [
+        0.5657,
+        0.5243,
+        0.4137,
+        0.3021
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#fbbe20",
+        "stroke_name": "红",
+        "stroke": "#954130",
+        "stroke_ratio": 0.013,
+        "weight": 0.077
+      },
+      "style_zh": "黄字、红描边、字高 30.2%（约 174px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_009",
+        "text": "影视游戏中的",
+        "rel": "after",
+        "dt": 0.9,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 7.5,
+      "t1": 7.6,
+      "text": "aga",
+      "lines": [
+        "aga"
+      ],
+      "bbox": [
+        0.6546,
+        0.3524,
+        0.2152,
+        0.1667
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f0f6fa",
+        "box": true,
+        "box_name": "黑",
+        "box_color": "#0e141d",
+        "weight": 0.08
+      },
+      "style_zh": "白字、黑底框、字高 16.7%（约 96px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 7.3,
+      "t1": 9.0,
+      "text": "大多数技能特效都是靠它",
+      "lines": [
+        "大多数技能特效都是靠它"
+      ],
+      "bbox": [
+        0.2165,
+        0.816,
+        0.5735,
+        0.0868
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#cfe3f9",
+        "weight": 0.148
+      },
+      "style_zh": "蓝字、字高 8.7%（约 50px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 8.0,
+      "t1": 8.2,
+      "text": "Nimra",
+      "lines": [
+        "Nimra"
+      ],
+      "bbox": [
+        0.4742,
+        0.2674,
+        0.5245,
+        0.342
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#3c4beb",
+        "stroke_name": "黑",
+        "stroke": "#0b111c",
+        "stroke_ratio": 0.007,
+        "gradient": true,
+        "multicolor": true,
+        "highlight_name": "白",
+        "weight": 0.051
+      },
+      "style_zh": "蓝字、黑描边、渐变、关键词白色高亮、字高 34.2%（约 197px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_012",
+        "text": "大多数技能特效都是靠它",
+        "rel": "during",
+        "dt": 0.7,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 8.5,
+      "t1": 8.7,
+      "text": "实时粒子",
+      "lines": [
+        "实时粒子"
+      ],
+      "bbox": [
+        0.6366,
+        0.401,
+        0.357,
+        0.1354
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#2241f5",
+        "stroke_name": "黑",
+        "stroke": "#00020f",
+        "stroke_ratio": 0.029,
+        "weight": 0.13
+      },
+      "style_zh": "蓝字、黑描边、字高 13.5%（约 78px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_012",
+        "text": "大多数技能特效都是靠它",
+        "rel": "during",
+        "dt": 1.2,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 9.0,
+      "t1": 9.1,
+      "text": "其中的核",
+      "lines": [
+        "其中的核"
+      ],
+      "bbox": [
+        0.0116,
+        0.4149,
+        0.3441,
+        0.1146
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fdfeff",
+        "stroke_name": "黑",
+        "stroke": "#020409",
+        "stroke_ratio": 0.034,
+        "weight": 0.174
+      },
+      "style_zh": "白字、黑描边、字高 11.5%（约 66px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_016",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 9.5,
+      "t1": 10.6,
+      "text": "其中的核心光效结构",
+      "lines": [
+        "其中的核心光效结构"
+      ],
+      "bbox": [
+        0.009,
+        0.4028,
+        0.7513,
+        0.1337
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fdfdfd",
+        "stroke_name": "黑",
+        "stroke": "#03060a",
+        "stroke_ratio": 0.029,
+        "weight": 0.178
+      },
+      "style_zh": "白字、黑描边、字高 10.9%（约 63px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_017",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 10.0,
+      "t1": 10.2,
+      "text": "词祥写",
+      "lines": [
+        "词祥写"
+      ],
+      "bbox": [
+        0.0155,
+        0.5243,
+        0.3608,
+        0.092
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#753132",
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.144
+      },
+      "style_zh": "红字、关键词红色高亮、字高 9.2%（约 53px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_012",
+        "text": "大多数技能特效都是靠它",
+        "rel": "after",
+        "dt": 1.0,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_018",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 10.5,
+      "t1": 10.6,
+      "text": "提示词这样写",
+      "lines": [
+        "提示词这样写"
+      ],
+      "bbox": [
+        0.0129,
+        0.5017,
+        0.5503,
+        0.1181
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#f95459",
+        "weight": 0.169
+      },
+      "style_zh": "红字、字高 11.8%（约 68px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_021",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 12.8,
+      "t1": 14.1,
+      "text": "高光锚定纹路中心",
+      "lines": [
+        "高光锚定纹路中心"
+      ],
+      "bbox": [
+        0.2332,
+        0.8142,
+        0.5335,
+        0.0851
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fdfdfd",
+        "stroke_name": "黑",
+        "stroke": "#060203",
+        "stroke_ratio": 0.028,
+        "weight": 0.173
+      },
+      "style_zh": "白字、黑描边、字高 8.5%（约 49px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_022",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 14.0,
+      "t1": 15.7,
+      "text": "法师",
+      "lines": [
+        "法师"
+      ],
+      "bbox": [
+        0.0309,
+        0.5365,
+        0.2539,
+        0.2309
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafbfc",
+        "stroke_name": "黑",
+        "stroke": "#010308",
+        "stroke_ratio": 0.02,
+        "multicolor": true,
+        "highlight_name": "橙",
+        "weight": 0.061
+      },
+      "style_zh": "白字、黑描边、关键词橙色高亮、字高 21.7%（约 125px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_021",
+        "text": "高光锚定纹路中心",
+        "rel": "during",
+        "dt": 1.2,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_023",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 14.5,
+      "t1": 15.7,
+      "text": "对应法阵符文形态",
+      "lines": [
+        "对应法阵符文形态"
+      ],
+      "bbox": [
+        0.1456,
+        0.6719,
+        0.4498,
+        0.0833
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#221716",
+        "stroke_name": "橙",
+        "stroke": "#a4743b",
+        "stroke_ratio": 0.035,
+        "weight": 0.12
+      },
+      "style_zh": "黑字、橙描边、字高 8.2%（约 48px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_024",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 15.5,
+      "t1": 17.1,
+      "text": "战十",
+      "lines": [
+        "战十"
+      ],
+      "bbox": [
+        0.7693,
+        0.3889,
+        0.2178,
+        0.2014
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafdff",
+        "stroke_name": "黑",
+        "stroke": "#00030a",
+        "stroke_ratio": 0.033,
+        "weight": 0.099
+      },
+      "style_zh": "白字、黑描边、字高 13.5%（约 77px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_025",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 16.0,
+      "t1": 17.1,
+      "text": "对应武器包裹光效",
+      "lines": [
+        "对应武器包裹光效"
+      ],
+      "bbox": [
+        0.4691,
+        0.5156,
+        0.5038,
+        0.0782
+      ],
+      "style": {
+        "fill_name": "青",
+        "fill": "#4ab1bd",
+        "stroke_name": "黑",
+        "stroke": "#0e1420",
+        "stroke_ratio": 0.021,
+        "weight": 0.174
+      },
+      "style_zh": "青字、黑描边、字高 7.6%（约 44px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_026",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 17.5,
+      "t1": 18.6,
+      "text": "公式活配",
+      "lines": [
+        "公式活配"
+      ],
+      "bbox": [
+        0.0425,
+        0.3733,
+        0.5709,
+        0.1354
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fbfdfd",
+        "stroke_name": "黑",
+        "stroke": "#00060d",
+        "stroke_ratio": 0.044,
+        "weight": 0.216
+      },
+      "style_zh": "白字、黑描边、粗体、字高 9.2%（约 53px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_027",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 18.0,
+      "t1": 18.6,
+      "text": "一套",
+      "lines": [
+        "一套"
+      ],
+      "bbox": [
+        0.0399,
+        0.3715,
+        0.192,
+        0.1424
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafcfc",
+        "stroke_name": "黑",
+        "stroke": "#020a0f",
+        "stroke_ratio": 0.025,
+        "box": true,
+        "box_name": "蓝",
+        "box_color": "#345361",
+        "weight": 0.154
+      },
+      "style_zh": "白字、黑描边、蓝底框、字高 14.1%（约 82px）",
+      "anim_in": {
+        "kind": "pop",
+        "kind_zh": "缩放弹出"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_028",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 18.0,
+      "t1": 18.6,
+      "text": "多种技能",
+      "lines": [
+        "多种技能"
+      ],
+      "bbox": [
+        0.2307,
+        0.4549,
+        0.3866,
+        0.1372
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#f65559",
+        "stroke_name": "黑",
+        "stroke": "#0b0a0c",
+        "stroke_ratio": 0.027,
+        "weight": 0.174
+      },
+      "style_zh": "红字、黑描边、字高 13.5%（约 77px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_029",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 19.0,
+      "t1": 20.1,
+      "text": "动态轨迹",
+      "lines": [
+        "动态轨迹"
+      ],
+      "bbox": [
+        0.1688,
+        0.3837,
+        0.6018,
+        0.158
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#efdc7a",
+        "multicolor": true,
+        "highlight_name": "棕",
+        "weight": 0.152
+      },
+      "style_zh": "黄字、关键词棕色高亮、字高 15.3%（约 88px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_030",
+        "text": "第二层是动态轨迹表现",
+        "rel": "during",
+        "dt": 0.1,
+        "word": "动态轨迹"
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_030",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 18.9,
+      "t1": 20.7,
+      "text": "第二层是动态轨迹表现",
+      "lines": [
+        "第二层是动态轨迹表现"
+      ],
+      "bbox": [
+        0.1753,
+        0.8056,
+        0.6508,
+        0.1024
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fcfdfb",
+        "stroke_name": "红",
+        "stroke": "#d93e55",
+        "stroke_ratio": 0.018,
+        "weight": 0.158
+      },
+      "style_zh": "白字、红描边、字高 9.9%（约 57px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_031",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 19.5,
+      "t1": 20.7,
+      "text": "Motion Blur",
+      "lines": [
+        "Motion Blur"
+      ],
+      "bbox": [
+        0.192,
+        0.5642,
+        0.2126,
+        0.0469
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#f5e88d",
+        "multicolor": true,
+        "highlight_name": "白",
+        "weight": 0.241
+      },
+      "style_zh": "黄字、关键词白色高亮、粗体、字高 4.4%（约 26px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_034",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 22.5,
+      "t1": 22.6,
+      "text": "Motion Blur",
+      "lines": [
+        "Motion Blur"
+      ],
+      "bbox": [
+        0.0052,
+        0.3368,
+        0.5399,
+        0.125
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#050e1d",
+        "multicolor": true,
+        "highlight_name": "白",
+        "weight": 0.133
+      },
+      "style_zh": "黑字、关键词白色高亮、字高 12.5%（约 72px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_035",
+        "text": "这是技能有节奏感不生硬的核心",
+        "rel": "during",
+        "dt": 0.1,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_035",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 22.4,
+      "t1": 24.5,
+      "text": "这是技能有节奏感不生硬的核心",
+      "lines": [
+        "这是技能有节奏感不生硬的核心"
+      ],
+      "bbox": [
+        0.192,
+        0.8212,
+        0.6147,
+        0.0781
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f8fbfa",
+        "multicolor": true,
+        "highlight_name": "黄",
+        "weight": 0.129
+      },
+      "style_zh": "白字、关键词黄色高亮、字高 7.7%（约 45px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_036",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 23.0,
+      "t1": 24.1,
+      "text": "Blur",
+      "lines": [
+        "Blur"
+      ],
+      "bbox": [
+        0.3466,
+        0.3316,
+        0.2075,
+        0.1372
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f9fa",
+        "multicolor": true,
+        "highlight_name": "蓝",
+        "weight": 0.076
+      },
+      "style_zh": "白字、关键词蓝色高亮、字高 13.5%（约 78px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_035",
+        "text": "这是技能有节奏感不生硬的核心",
+        "rel": "during",
+        "dt": 0.6,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_037",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 23.0,
+      "t1": 23.1,
+      "text": "Motion",
+      "lines": [
+        "Motion"
+      ],
+      "bbox": [
+        0.009,
+        0.349,
+        0.3131,
+        0.0885
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f4f9fc",
+        "weight": 0.112
+      },
+      "style_zh": "白字、字高 8.8%（约 51px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_035",
+        "text": "这是技能有节奏感不生硬的核心",
+        "rel": "during",
+        "dt": 0.6,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_038",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 22.9,
+      "t1": 24.5,
+      "text": "运动模糊",
+      "lines": [
+        "运动模糊"
+      ],
+      "bbox": [
+        0.0103,
+        0.4184,
+        0.357,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "蓝",
+        "fill": "#2940f6",
+        "stroke_name": "黑",
+        "stroke": "#000411",
+        "stroke_ratio": 0.03,
+        "weight": 0.171
+      },
+      "style_zh": "蓝字、黑描边、字高 10.6%（约 61px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_035",
+        "text": "这是技能有节奏感不生硬的核心",
+        "rel": "during",
+        "dt": 0.5,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_039",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 23.5,
+      "t1": 24.5,
+      "text": "核心",
+      "lines": [
+        "核心"
+      ],
+      "bbox": [
+        0.357,
+        0.4635,
+        0.1198,
+        0.0747
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#e3fafd",
+        "weight": 0.132
+      },
+      "style_zh": "白字、字高 7.2%（约 41px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_040",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 24.5,
+      "t1": 26.1,
+      "text": "动态节奏精准匹配技能类型",
+      "lines": [
+        "动态节奏精准匹配技能类型"
+      ],
+      "bbox": [
+        0.2345,
+        0.816,
+        0.5348,
+        0.0868
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f9fcfd",
+        "weight": 0.126
+      },
+      "style_zh": "白字、字高 8.5%（约 49px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_041",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 26.5,
+      "t1": 27.1,
+      "text": "还原",
+      "lines": [
+        "还原"
+      ],
+      "bbox": [
+        0.0245,
+        0.2812,
+        0.2139,
+        0.165
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fcfcfa",
+        "stroke_name": "黑",
+        "stroke": "#1d130c",
+        "stroke_ratio": 0.014,
+        "weight": 0.146
+      },
+      "style_zh": "白字、黑描边、字高 14.9%（约 86px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_040",
+        "text": "动态节奏精准匹配技能类型",
+        "rel": "after",
+        "dt": 0.4,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_042",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 27.0,
+      "t1": 27.1,
+      "text": "轨迹拖影",
+      "lines": [
+        "轨迹拖影"
+      ],
+      "bbox": [
+        0.0812,
+        0.3924,
+        0.317,
+        0.1128
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#d54348",
+        "stroke_name": "黑",
+        "stroke": "#190803",
+        "stroke_ratio": 0.02,
+        "box": true,
+        "box_name": "橙",
+        "box_color": "#98775d",
+        "weight": 0.147
+      },
+      "style_zh": "红字、黑描边、橙底框、字高 11.3%（约 65px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_040",
+        "text": "动态节奏精准匹配技能类型",
+        "rel": "after",
+        "dt": 0.9,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_043",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 27.5,
+      "t1": 28.1,
+      "text": "粒子扩散动态",
+      "lines": [
+        "粒子扩散动态"
+      ],
+      "bbox": [
+        0.4214,
+        0.5382,
+        0.5567,
+        0.158
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#c39e30",
+        "stroke_name": "黄",
+        "stroke": "#fdf251",
+        "stroke_ratio": 0.026,
+        "box": true,
+        "box_name": "白",
+        "box_color": "#fbecd9",
+        "weight": 0.114
+      },
+      "style_zh": "黄字、黄描边、白底框、字高 14.2%（约 82px）",
+      "anim_in": {
+        "kind": "reveal",
+        "kind_zh": "逐字出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_044",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 29.0,
+      "t1": 30.8,
+      "text": "动态从核心到全局层层叠加",
+      "lines": [
+        "动态从核心到全局层层叠加"
+      ],
+      "bbox": [
+        0.0747,
+        0.7882,
+        0.8454,
+        0.1267
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f7f9fd",
+        "stroke_name": "黑",
+        "stroke": "#0b101a",
+        "stroke_ratio": 0.023,
+        "box": true,
+        "box_name": "蓝",
+        "box_color": "#203852",
+        "multicolor": true,
+        "highlight_name": "红",
+        "weight": 0.141
+      },
+      "style_zh": "白字、黑描边、蓝底框、关键词红色高亮、字高 12.2%（约 71px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": true,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_045",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 30.4,
+      "t1": 30.8,
+      "text": "品层层叠加",
+      "lines": [
+        "品层层叠加"
+      ],
+      "bbox": [
+        0.5477,
+        0.7882,
+        0.375,
+        0.1163
+      ],
+      "style": {
+        "fill_name": "红",
+        "fill": "#a54939",
+        "stroke_name": "蓝",
+        "stroke": "#495f84",
+        "stroke_ratio": 0.027,
+        "weight": 0.143
+      },
+      "style_zh": "红字、蓝描边、字高 11.6%（约 67px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_046",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 30.9,
+      "t1": 31.8,
+      "text": "光效有层次",
+      "lines": [
+        "光效有层次"
+      ],
+      "bbox": [
+        0.3363,
+        0.8038,
+        0.326,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fbf8f2",
+        "stroke_name": "红",
+        "stroke": "#ba3e2e",
+        "stroke_ratio": 0.024,
+        "multicolor": true,
+        "highlight_name": "黄",
+        "weight": 0.134
+      },
+      "style_zh": "白字、红描边、关键词黄色高亮、字高 10.7%（约 62px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_047",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 32.0,
+      "t1": 32.1,
+      "text": "动态有节奏",
+      "lines": [
+        "动态有节奏"
+      ],
+      "bbox": [
+        0.3402,
+        0.8108,
+        0.3222,
+        0.1059
+      ],
+      "style": {
+        "fill_name": "黄",
+        "fill": "#f7bb2e",
+        "stroke_name": "棕",
+        "stroke": "#53322f",
+        "stroke_ratio": 0.026,
+        "multicolor": true,
+        "highlight_name": "蓝",
+        "weight": 0.125
+      },
+      "style_zh": "黄字、棕描边、关键词蓝色高亮、字高 10.6%（约 61px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_048",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 33.0,
+      "t1": 33.1,
+      "text": "环境有联动",
+      "lines": [
+        "环境有联动"
+      ],
+      "bbox": [
+        0.3351,
+        0.8003,
+        0.3299,
+        0.1111
+      ],
+      "style": {
+        "fill_name": "黑",
+        "fill": "#07101e",
+        "stroke_name": "白",
+        "stroke": "#def4fc",
+        "stroke_ratio": 0.02,
+        "multicolor": true,
+        "highlight_name": "蓝",
+        "weight": 0.06
+      },
+      "style_zh": "黑字、白描边、关键词蓝色高亮、字高 11.1%（约 64px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_049",
+        "text": "这才是行业标杆技能特效质感",
+        "rel": "before",
+        "dt": 0.5,
+        "word": null
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_049",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 33.5,
+      "t1": 35.4,
+      "text": "这才是行业标杆技能特效质感",
+      "lines": [
+        "这才是行业标杆技能特效质感"
+      ],
+      "bbox": [
+        0.1224,
+        0.8125,
+        0.7565,
+        0.0851
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafcfc",
+        "stroke_name": "黑",
+        "stroke": "#010308",
+        "stroke_ratio": 0.03,
+        "weight": 0.174
+      },
+      "style_zh": "白字、黑描边、字高 7.6%（约 44px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_051",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 35.5,
+      "t1": 39.3,
+      "text": "打斗SKILL",
+      "lines": [
+        "打斗SKILL"
+      ],
+      "bbox": [
+        0.433,
+        0.75,
+        0.1714,
+        0.0417
+      ],
+      "style": {
+        "fill_name": "灰",
+        "fill": "#c8c8c8",
+        "multicolor": true,
+        "highlight_name": "灰",
+        "weight": 0.085
+      },
+      "style_zh": "灰字、关键词灰色高亮、字高 3.9%（约 23px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_052",
+        "text": "我已经把这类特效提示词总结进5kill了",
+        "rel": "during",
+        "dt": 0.0,
+        "word": "kill"
+      },
+      "persistent": {
+        "cuts": 1
+      }
+    },
+    {
+      "id": "text_052",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 35.5,
+      "t1": 37.5,
+      "text": "我已经把这类特效提示词总结进5kill了",
+      "lines": [
+        "我已经把这类特效提示词总结进5kill了"
+      ],
+      "bbox": [
+        0.067,
+        0.8646,
+        0.866,
+        0.0694
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f9fcfd",
+        "stroke_name": "黑",
+        "stroke": "#020305",
+        "stroke_ratio": 0.032,
+        "weight": 0.205
+      },
+      "style_zh": "白字、黑描边、粗体、字高 6.2%（约 36px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_053",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 37.5,
+      "t1": 38.5,
+      "text": "需要的666",
+      "lines": [
+        "需要的666"
+      ],
+      "bbox": [
+        0.3673,
+        0.8333,
+        0.2693,
+        0.0712
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafdff",
+        "stroke_name": "黑",
+        "stroke": "#020305",
+        "stroke_ratio": 0.03,
+        "weight": 0.189
+      },
+      "style_zh": "白字、黑描边、字高 7.0%（约 40px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_054",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 38.5,
+      "t1": 39.3,
+      "text": "自己研究",
+      "lines": [
+        "自己研究"
+      ],
+      "bbox": [
+        0.4046,
+        0.8333,
+        0.1997,
+        0.0747
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafdff",
+        "stroke_name": "黑",
+        "stroke": "#020409",
+        "stroke_ratio": 0.031,
+        "weight": 0.176
+      },
+      "style_zh": "白字、黑描边、字高 7.3%（约 42px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [
+    {
+      "id": "sticker_agent_01",
+      "kind": "static_sticker",
+      "kind_zh": "暗色 AI 视频工具提示词输入框弹窗截图（含「Emissive自发光分层渲染……」全文）",
+      "t0": 11.6,
+      "t1": 12.75,
+      "bbox": null,
+      "where": "画面中央弹窗",
+      "confidence": "confirmed",
+      "source": "agent"
+    },
+    {
+      "id": "sticker_agent_02",
+      "kind": "animated_sticker",
+      "kind_zh": "暗色 AI 视频工具提示词输入框弹窗截图（含「Motion Blur运动模糊采样……」全文）",
+      "t0": 20.8,
+      "t1": 22.35,
+      "bbox": null,
+      "where": "画面中央弹窗",
+      "confidence": "confirmed",
+      "source": "agent",
+      "anchor": {
+        "line": "text_030",
+        "text": "第二层是动态轨迹表现",
+        "rel": "after",
+        "dt": 0.1,
+        "word": null
+      }
+    },
+    {
+      "id": "sticker_agent_03",
+      "kind": "static_sticker",
+      "kind_zh": "白色圆角方底紫色 M 文档图标贴纸（下方小字「打斗SKILL」）",
+      "t0": 35.5,
+      "t1": 39.33,
+      "bbox": null,
+      "where": "画面正中央",
+      "confidence": "confirmed",
+      "source": "agent",
+      "anchor": {
+        "line": "text_052",
+        "text": "我已经把这类特效提示词总结进5kill了",
+        "rel": "during",
+        "dt": 0.0,
+        "word": null
+      },
+      "persistent": {
+        "cuts": 1
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.464,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "title_in",
+        "what": "标题「一天拆解一个」出现",
+        "dt": 0.036,
+        "ref": "text_002"
+      }
+    },
+    {
+      "t": 2.101,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「接下来登场的是」出现",
+        "dt": -0.101,
+        "ref": "text_004"
+      }
+    },
+    {
+      "t": 3.1,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「Niaaara实时粒子系统」出现",
+        "dt": -0.1,
+        "ref": "text_005"
+      }
+    },
+    {
+      "t": 4.133,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「提示词拆解」出现",
+        "dt": 0.167,
+        "ref": "text_008"
+      }
+    },
+    {
+      "t": 4.354,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「提示词拆解」出现",
+        "dt": -0.054,
+        "ref": "text_008"
+      }
+    },
+    {
+      "t": 4.992,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「影视游戏中的」出现",
+        "dt": 0.008,
+        "ref": "text_009"
+      }
+    },
+    {
+      "t": 7.338,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「大多数技能特效都是靠它」出现",
+        "dt": -0.038,
+        "ref": "text_012"
+      }
+    },
+    {
+      "t": 8.417,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「实时粒子」出现",
+        "dt": 0.083,
+        "ref": "text_014"
+      }
+    },
+    {
+      "t": 10.565,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「提示词这样写」出现",
+        "dt": -0.065,
+        "ref": "text_018"
+      }
+    },
+    {
+      "t": 12.806,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「高光锚定纹路中心」出现",
+        "dt": -0.006,
+        "ref": "text_021"
+      }
+    },
+    {
+      "t": 14.454,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「对应法阵符文形态」出现",
+        "dt": 0.046,
+        "ref": "text_023"
+      }
+    },
+    {
+      "t": 17.45,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「公式活配」出现",
+        "dt": 0.05,
+        "ref": "text_026"
+      }
+    },
+    {
+      "t": 18.054,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「一套」出现",
+        "dt": -0.054,
+        "ref": "text_027"
+      }
+    },
+    {
+      "t": 19.551,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "label_in",
+        "what": "文字标注「Motion Blur」出现",
+        "dt": -0.051,
+        "ref": "text_031"
+      }
+    },
+    {
+      "t": 21.06,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 21.513,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 23.104,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「Blur」出现",
+        "dt": -0.104,
+        "ref": "text_036"
+      }
+    },
+    {
+      "t": 23.533,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「核心」出现",
+        "dt": -0.033,
+        "ref": "text_039"
+      }
+    },
+    {
+      "t": 24.543,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「动态节奏精准匹配技能类型」出现",
+        "dt": -0.043,
+        "ref": "text_040"
+      }
+    },
+    {
+      "t": 26.598,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「还原」出现",
+        "dt": -0.098,
+        "ref": "text_041"
+      }
+    },
+    {
+      "t": 27.028,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「轨迹拖影」出现",
+        "dt": -0.028,
+        "ref": "text_042"
+      }
+    },
+    {
+      "t": 29.118,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「动态从核心到全局层层叠加」出现",
+        "dt": -0.118,
+        "ref": "text_044"
+      }
+    },
+    {
+      "t": 30.43,
+      "type": "hit",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「品层层叠加」出现",
+        "dt": -0.03,
+        "ref": "text_045"
+      }
+    },
+    {
+      "t": 30.848,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「光效有层次」出现",
+        "dt": 0.052,
+        "ref": "text_046"
+      }
+    },
+    {
+      "t": 32.775,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.008,
+        "ref": null
+      }
+    },
+    {
+      "t": 32.914,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「环境有联动」出现",
+        "dt": 0.086,
+        "ref": "text_048"
+      }
+    },
+    {
+      "t": 33.553,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「这才是行业标杆技能特效质感」出现",
+        "dt": -0.053,
+        "ref": "text_049"
+      }
+    },
+    {
+      "t": 34.772,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 38.51,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「自己研究」出现",
+        "dt": -0.01,
+        "ref": "text_054"
+      }
+    }
+  ]
+}

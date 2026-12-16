@@ -1,0 +1,1053 @@
+{
+  "by": "Agent",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-0.40",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["3D CG 二次元黑发少女特写横持金雕长剑，属开场高燃视觉钩子"],
+      "description": "特写平视，黑发古风少女横持雕花黄金剑柄遮于口鼻前，发丝轻拂，画面微幅推进。",
+      "narrative": {"role": "hook", "point": "以高精古风持剑特写开场抓注意"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "特写平视，黑长直古风少女双眼微凝，双手将刻有繁复浮雕的黄金长剑横举于下颌前，3D CG 仙侠动漫质感，柔美皮肤与金属高光。",
+        "video_prompt": "少女直视前方微眨眼，发丝轻轻飘动，机位平稳前推。",
+        "video_prompt_en": "Close-up push-in on a dark-haired fantasy girl holding an ornate golden sword horizontally across her lower face.",
+        "motion_prompt": "发丝轻飘，双眼微凝，机位微幅前推。",
+        "motion_prompt_en": "Subtle hair drift and gentle push-in."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "0.40-1.47",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #01 角色，叠加斜切黑白反转闪电裂屏特效"],
+      "description": "同机位延续，画面斜向劈入黑白反相闪电撕裂转场特效后持续叠加至结尾。",
+      "narrative": {"role": "hook", "point": "借裂屏闪电视觉变化点出「一天拆解一个特效提示词」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "同 #01 特写构图，画面右侧斜切入高对比黑白闪电特效遮罩。",
+        "video_prompt": "少女保持持剑特写凝视，白色电弧与斜向黑白裂屏特效在画面扫动。",
+        "video_prompt_en": "Continuation of the sword girl close-up overlaid with a diagonal B&W lightning split effect.",
+        "motion_prompt": "少女保持姿态，斜向黑白闪电特效扫动。",
+        "motion_prompt_en": "Diagonal lightning split sweeps across the close-up."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "1.47-2.63",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #01/#02 少女持剑特写，黑白闪电退去后显露金色光芒与发丝微动"],
+      "description": "同机位延续，闪电裂屏退去恢复彩色，少女微低眉望向前方，金色剑辉映亮面颊。",
+      "narrative": {"role": "hook", "point": "收束开场并引出「接下来登场的是」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "同 #01 特写构图，暖金色光辉照亮少女下颌与金雕剑身。",
+        "video_prompt": "少女微垂眼帘，黑发被微风轻吹，金色剑光微微闪烁。",
+        "video_prompt_en": "Close-up of the girl lowering her gaze slightly as warm golden sword glow shimmers.",
+        "motion_prompt": "发丝轻拂，金色剑辉闪烁。",
+        "motion_prompt_en": "Gentle hair drift and shimmering golden glow."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "2.63-3.60",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["3D 仙侠风白衣女剑士与黑甲战士挥剑拖出环形金光轨迹"],
+      "description": "中全景平视，昏黄荒漠战场中白衣女剑士腾空旋转挥出炽金圆弧光环，对抗右侧黑甲巨汉。",
+      "narrative": {"role": "context", "point": "展示仙侠光效成片引入 Niagara 实时粒子主题"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中全景平视，沙尘弥漫的战场上，白衣飘飘的女剑士旋身挥出巨大金色环形剑气光环，右侧站着暗黑重甲战士，3D 仙侠 CG 渲染，暖橙高对比。",
+        "video_prompt": "女剑士旋身挥舞长剑划出饱满金色光圈，尘埃随剑气飞扬。",
+        "video_prompt_en": "Medium-wide shot of a white-robed swordswoman spinning to sweep a blazing golden ring arc against a dark armored warrior.",
+        "motion_prompt": "女剑士旋身挥剑划出金色环形光轨。",
+        "motion_prompt_en": "The swordswoman spins and sweeps a bright golden ring trail."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "3.60-4.97",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["接续 #04 画面，金色火龙/凤凰粒子光效在战场上空盘旋爆发"],
+      "description": "同场景延续，白衣剑士身周绽放绚丽金色龙形粒子火焰，耀眼金光扩散充满画面左侧。",
+      "narrative": {"role": "context", "point": "以金色粒子火龙视觉高光强化「Niagara 实时粒子系统提示词拆解」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #04 场景，一条由金色发光粒子构成的火龙在白衣剑士身后咆哮盘旋，火星飞溅。",
+        "video_prompt": "金色粒子火龙盘旋升腾并迸射海量细碎光粒，白衣随风扬起。",
+        "video_prompt_en": "A roaring golden particle dragon swirls beside the swordswoman in a shower of glowing embers.",
+        "motion_prompt": "金色粒子火龙升腾扩散，火星四溅。",
+        "motion_prompt_en": "Golden particle dragon swirls upward shedding bright embers."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "4.97-5.60",
+      "label_probs": {"ai_video": 0.94, "cg_3d": 0.06},
+      "image_source": "ai_image",
+      "evidence": ["暗夜哥特钟楼前发光银怀表悬浮爆发白光，属于 AI 奇幻道具转场"],
+      "description": "近景斜构图，暗夜哥特建筑前一块悬空银色机械怀表表盘亮起炽白光芒并向外扩散。",
+      "narrative": {"role": "info", "point": "切入「影视游戏中的」技能应用场景列举"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "斜角近景，暗蓝哥特钟楼背景前一只精致银色怀表悬空漂浮，表盘中央迸发刺目冷白能量光晕，3D CG 奇幻渲染。",
+        "video_prompt": "悬浮怀表中心冷白强光急剧膨胀爆发直至闪白全屏。",
+        "video_prompt_en": "Close-up of a floating silver pocket watch before a gothic clock tower erupting with blinding white light.",
+        "motion_prompt": "怀表中心白光骤然膨胀闪白全屏。",
+        "motion_prompt_en": "White energy expands explosively from the floating pocket watch."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_007",
+      "time": "5.60-6.13",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["闪白退去后露出红蓝旋涡魔法阵与漂浮玫瑰/符文粒子，典型 AI 特效画面"],
+      "description": "白光闪耀后转出俯视暗黑红蓝螺旋魔法旋涡，无数猩红花瓣与蓝白光点向中心急速聚拢旋转。",
+      "narrative": {"role": "info", "point": "举例展示「魔法」类技能特效"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "俯拍旋转魔法旋涡，黑底上红黑玫瑰花瓣与冰蓝粒子沿着螺旋气流向中心急旋，中心绽放耀眼紫白光，3D CG 奇幻特效。",
+        "video_prompt": "闪白迅速退去，红蓝粒子与花瓣绕中心高速旋转汇聚。",
+        "video_prompt_en": "White flash clears into a swirling red-and-blue magic vortex pulling crimson petals and glowing particles inward.",
+        "motion_prompt": "闪白退去，红蓝粒子旋涡高速旋转汇聚。",
+        "motion_prompt_en": "Flash subsides as a red-blue vortex spins rapidly inward."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_008",
+      "time": "6.13-6.57",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["3D 写实风荒漠雨战中重甲战士们在金色剑光雨滴间对峙挥砍"],
+      "description": "中全景平视，细雨纷飞的土黄古战场中三名重甲战士持剑盾对峙，空中凌空跃起一人劈出金光剑气。",
+      "narrative": {"role": "info", "point": "举例展示「剑气」类技能特效"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中全景平视，雨雾荒漠战场中多名铁甲战士列阵交锋，空中一名武者挥出金色剑气，雨丝与泥尘飞溅，3D CG 战争电影渲染。",
+        "video_prompt": "细雨斜落，战士挥剑带起金色剑气与尘浪，镜头微幅推进。",
+        "video_prompt_en": "Medium-wide shot in a rainy dusty battlefield as armored warriors clash beneath a golden sword slash.",
+        "motion_prompt": "雨丝斜飞，战士挥剑扬尘，机位微推。",
+        "motion_prompt_en": "Rain streaks fall as warriors clash and dust rises."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_009",
+      "time": "6.57-6.77",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["赛博白发战士抬手轰出洋红色能量球引发全屏白光闪爆"],
+      "description": "近景斜拍，穿黑甲的白发赛博战士右臂蓄力轰出耀眼洋红光球，瞬间爆发强白闪光。",
+      "narrative": {"role": "info", "point": "爆发瞬闪引出「冲击波」例子"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "近景斜拍，白短发穿黑粉霓虹战甲的赛博战士抬手发射炽亮洋红色能量波，3D CG 科幻渲染。",
+        "video_prompt": "战士手臂轰出洋红光球瞬间炸开成耀眼纯白闪光。",
+        "video_prompt_en": "Cyber fighter fires a blazing magenta energy blast that flashes white across the frame.",
+        "motion_prompt": "洋红光球猛然炸亮闪白。",
+        "motion_prompt_en": "Magenta blast detonates into a bright white flash."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_010",
+      "time": "6.77-7.20",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["延续 #09 的赛博废墟场景，洋红与冰蓝双色冲击波在城市街道扩散"],
+      "description": "中景，白发赛博战士单手前推持续释放洋红色圆形冲击波纹，冰蓝电弧粒子沿街道废墟向两侧席卷。",
+      "narrative": {"role": "info", "point": "展示「冲击波」能量扩散质感"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景，废墟街道上白发赛博战士单手放出多层洋红色圆环冲击波，空气中漂浮冷蓝色碎片与光粒，3D CG 科幻渲染。",
+        "video_prompt": "洋红能量波纹持续向前推进震荡，蓝色碎屑粒子随气浪翻涌。",
+        "video_prompt_en": "Medium shot of the cyber fighter projecting pulsing magenta shockwaves through icy blue debris.",
+        "motion_prompt": "洋红冲击波持续扩散震荡，蓝光碎片飞舞。",
+        "motion_prompt_en": "Magenta shockwave rings pulse outward through drifting blue debris."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_011",
+      "time": "7.20-7.63",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": ["3D 奇幻剑士踏水迎战巨型蓝甲怪兽，挥出双道高速蓝白剑弧，工具误判实拍已纠正"],
+      "description": "中全景平视，暴风雨浅滩上黑衣蓝甲剑士踏浪疾冲迎战数只巨型独角怪兽，挥出两道凌厉蓝白高速剑气弧线。",
+      "narrative": {"role": "info", "point": "总结「大多数技能特效都是靠它」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中全景平视，阴云暴雨浅滩中一名敏捷蓝黑甲剑士踏水跃起迎战前方数只巨型蓝黑怪兽，刀锋拖出双道亮白蓝光剑弧与飞溅水花，3D CG 奇幻渲染。",
+        "video_prompt": "剑士贴水疾冲挥出双道弧形蓝白光斩，水花四溅，怪兽扑近。",
+        "video_prompt_en": "Medium-wide shot of a dark-blue armored swordsman dashing across stormy shallow water, slicing twin glowing blue arcs toward giant horned beasts.",
+        "motion_prompt": "剑士踏水前冲挥出双道亮蓝光弧，水花激溅。",
+        "motion_prompt_en": "Swordsman dashes across shallow water slashing twin bright blue arcs."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_012",
+      "time": "7.63-8.97",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #11 浅滩怪物战斗延续，黑衣剑士凌空跃起与怪兽身周绽放蓝白水雾光效"],
+      "description": "同场景延续，蓝甲剑士腾空跃起挥舞发光蓝刃劈向扑来的巨兽，暴雨浪花与蓝白粒子飞散。",
+      "narrative": {"role": "info", "point": "点明主角系统「Niagara 实时粒子」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #11 浅滩暴雨战场，剑士跃至空中挥舞亮蓝光剑，下方巨兽咆哮溅起大片水雾。",
+        "video_prompt": "剑士凌空翻转挥剑，蓝白剑光与雨雾粒子高速交织飞散。",
+        "video_prompt_en": "Continuation as the swordsman leaps mid-air slashing a glowing blue blade above roaring beasts in stormy spray.",
+        "motion_prompt": "剑士凌空挥剑，蓝白光迹与水雾粒子飞散。",
+        "motion_prompt_en": "Mid-air leap and blue sword slash amidst stormy water spray."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_013",
+      "time": "8.97-9.40",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["3D 国漫古装马尾剑客跃起回旋，背后黑云漩涡聚拢，工具误判实拍已纠正"],
+      "description": "中景平视，高马尾蓝黑长袍古风剑客凌空转身挥剑，头顶黑夜云层卷成圆形旋涡，剑锋闪过蓝白光影。",
+      "narrative": {"role": "info", "point": "切入「其中的核心光效结构」讲解过渡"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景平视，黑夜旋涡天幕下穿蓝黑古装长袍的高马尾青年剑客腾空转身拔剑，衣袂飞扬，3D 国漫奇幻渲染，冷蓝月光。",
+        "video_prompt": "剑客在旋涡乌云下回旋挥剑，蓝白剑芒沿轨迹划过。",
+        "video_prompt_en": "Medium shot of a ponytail martial artist spinning mid-air beneath a swirling storm vortex with a glowing blue blade.",
+        "motion_prompt": "剑客回旋挥剑，衣袂飘飞，剑芒划出蓝白轨迹。",
+        "motion_prompt_en": "The swordsman spins mid-air trailing a bright blue sword arc."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_014",
+      "time": "9.40-10.03",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #13 古装剑客举剑接引天顶巨大蓝白色能量光环与闪电"],
+      "description": "同机位延续，剑客仰首单手持剑直指天际，头顶旋涡乌云亮起巨大蓝白色环形雷暴法阵。",
+      "narrative": {"role": "info", "point": "展示「核心光效结构」：能量法阵与光源聚集"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #13 场景，黑衣古风剑客单手举剑直指苍穹，头顶乌云漩涡亮起强烈蓝白光环与闪电。",
+        "video_prompt": "剑客持剑聚能，头顶蓝白环形光阵急剧点亮并迸发闪电。",
+        "video_prompt_en": "The swordsman raises his blade skyward as the storm vortex above ignites into a blazing blue energy ring and lightning.",
+        "motion_prompt": "举剑引动头顶蓝白光环剧烈点亮并闪烁闪电。",
+        "motion_prompt_en": "Raising the sword ignites a glowing blue vortex ring and lightning above."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_015",
+      "time": "10.03-11.07",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["白衣古风女子置身赤红火雾与黑色垂直光裂之间，随后光束炸开，AI 特效片段"],
+      "description": "远景平视，暗红烟尘背景中白衣古风女子悬空而立，正中突然劈下一道细白激光线将暗黑画面瞬间撕开。",
+      "narrative": {"role": "info", "point": "配合「提示词这样写」引出弹窗"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "全景对称构图，暗红火星弥漫的黑夜中一名白衣古风仙子凌空静立，一道极亮白光垂直贯通画面正中，3D 仙侠 CG 渲染。",
+        "video_prompt": "白衣女子悬空静立，中央垂直细白光柱骤然膨胀劈开画面。",
+        "video_prompt_en": "Symmetrical shot of a floating white-robed figure in red embers as a thin vertical light line splits down the center.",
+        "motion_prompt": "垂直白光线骤然亮起劈开暗黑画面。",
+        "motion_prompt_en": "A vertical white beam rapidly widens down the center."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_016",
+      "time": "11.07-11.63",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["接续 #15 垂直光柱瞬间扩大为炽热金白色能量天柱"],
+      "description": "画面正中爆发一道巨大金白色垂直能量光柱直贯天地，炽热火星向四周翻滚升腾。",
+      "narrative": {"role": "info", "point": "作为核心提示词弹窗前的强光底图衔接"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "暗红火星翻腾的黑夜背景中央矗立一道无比粗壮刺眼的金白色垂直能量天柱，3D 奇幻特效渲染。",
+        "video_prompt": "金白色光柱剧烈燃烧向上冲刷并爆出强光，镜头微幅推进。",
+        "video_prompt_en": "A massive blazing golden-white vertical energy pillar roars skyward amidst rising embers.",
+        "motion_prompt": "金白光柱猛烈燃烧扩张并向四周溢出强光。",
+        "motion_prompt_en": "The golden-white light pillar flares brightly upward."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_017",
+      "time": "11.63-12.80",
+      "label_probs": {"ai_video": 0.9, "cg_3d": 0.1},
+      "image_source": "ai_image",
+      "evidence": [
+        "底图延续 #16 金白能量光柱",
+        "画面中央叠入暗色圆角 AI 视频工具提示词输入弹窗（含「Emissive自发光分层渲染……」全文）"
+      ],
+      "description": "在金白垂直光柱燃烧底图上方，中央模糊渐入一张暗色 AI 提示词输入框 UI 卡片，展示「Emissive自发光分层渲染，精准管控核心亮度，与边缘弥散梯度……」提示词原文及发送按钮。",
+      "narrative": {"role": "payoff", "point": "弹窗交付第一层核心提示词：「Emissive 自发光分层渲染」"},
+      "embedded_assets": [
+        {
+          "kind": "screen_recording",
+          "is_real_material": true,
+          "where": "画面中央弹窗",
+          "desc": "暗色 AI 视频工具提示词输入框截图（含「Emissive自发光分层渲染，精准管控核心亮度，与边缘弥散梯度……」及 +/文档/发送按钮）"
+        }
+      ],
+      "overlay_text": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #16 金白垂直光柱与火星背景底图。",
+        "video_prompt": "金白光柱持续燃烧微颤，画面中央供后期叠加暗色提示词输入框 UI 弹窗。",
+        "video_prompt_en": "Steady glowing golden-white pillar with rising embers serving as backdrop for a centered UI prompt card.",
+        "motion_prompt": "金白光柱燃烧微颤，维持稳定构图。",
+        "motion_prompt_en": "Steady blazing golden-white pillar backdrop."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_018",
+      "time": "12.80-14.07",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["UI 弹窗退出后，金色光柱散去露出金冠黑袍玄幻法师正面"],
+      "description": "弹窗消失后金白光柱迅速收束消散，露出一身黑金华服、头戴金冠的长发法师张开双臂蓄势。",
+      "narrative": {"role": "info", "point": "演示提示词细节「高光锚定纹路中心」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景平视，阴暗雷云背景下头戴金冠、身穿黑金绣纹长袍的威严中年男法师张开双臂蓄势，3D 玄幻 CG 渲染，暖冷对比。",
+        "video_prompt": "金色光柱消退后男法师展开双臂缓缓向前踏步，金光余晖散尽。",
+        "video_prompt_en": "Medium shot as the golden beam fades, revealing a regal black-and-gold armored mage spreading his arms under storm clouds.",
+        "motion_prompt": "光柱消散，黑金法师张臂迎风微动。",
+        "motion_prompt_en": "The beam fades revealing the mage spreading his arms."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_019",
+      "time": "14.07-15.87",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": [
+        "24→30 规律重复帧；含黑金法师蓄势、侧面金色符文法阵对波及远景蓝衣女剑士聚能三段切换",
+        "金色罗盘符文阵与蓝白剑气光束对撞体现 AI 特效渲染"
+      ],
+      "description": "黑金法师张臂后切至侧面双人对决：左侧蓝衣女剑士举剑射出蓝白激光束，右侧法师身前撑开旋转金色符文八卦法阵挡住攻击；随后切至远景蓝衣女剑士悬于乌云中央蓄出蓝色球形能量场。",
+      "narrative": {"role": "info", "point": "对应演示「法师：对应法阵符文形态」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "split_suggestion": {
+        "cuts": [14.5, 15.5],
+        "labels": ["ai_video", "ai_video", "ai_video"],
+        "note": "14.07s 法师正面切至 14.5s 侧面法阵对波，15.5s 再切远景蓝衣战士聚能"
+      },
+      "replication": {
+        "image_prompt": "侧面中景对峙，左侧白蓝长裙女剑士刺出亮蓝白色能量光剑，右侧黑金男法师单手召唤巨大旋转金色立体符文罗盘法阵格挡，撞击中心迸发强白光，3D 仙侠 CG 渲染。",
+        "video_prompt": "金色符文法阵高速旋转抵挡蓝色剑光，随后远景白衣女剑士在黑云中释放圆形蓝色能量场并迅速扩张。",
+        "video_prompt_en": "Side shot of a blue-white sword beam clashing against a rotating golden rune mandala shield, cutting to a wide shot of the warrior charging a blue aura.",
+        "motion_prompt": "金色符文法阵旋转格挡蓝光对波，随后切换远景蓝衣战士聚能膨胀。",
+        "motion_prompt_en": "Golden rune circle spins blocking the blue beam, then cuts to an expanding blue aura."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_020",
+      "time": "15.87-17.00",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #19 结尾的蓝衣女剑士爆裂圆形蓝白气场后拉近横劈剑气"],
+      "description": "蓝衣女剑士周身蓝白星云光环骤然扩张后镜头瞬推至中景，剑士单手横举长剑发出耀眼蓝白横向剑刃光效。",
+      "narrative": {"role": "info", "point": "对应演示「战士：对应武器包裹光效」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景，乌云风暴下穿白蓝长裙的冷艳女剑士双手持剑蓄势，剑身包裹耀眼蓝白色等离子流光并横扫而出，3D 仙侠 CG 渲染。",
+        "video_prompt": "蓝色圆环气浪绽放消散，镜头顺势推近女剑士挥剑横斩出一道高亮蓝白光刃。",
+        "video_prompt_en": "The blue aura burst resolves into a medium shot of the swordswoman sweeping a horizontal glowing blue-white energy blade.",
+        "motion_prompt": "蓝光气场消散后剑士挥出高亮蓝白横向光刃。",
+        "motion_prompt_en": "Blue aura bursts and transitions into a wide horizontal sword slash."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_021",
+      "time": "17.00-17.33",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["延续 #20 蓝衣女剑士横劈后的白蓝巨浪能量扫屏，工具误判实拍已纠正"],
+      "description": "同机位延续，横向斩出的蓝白流光化作大片雪白冰蓝气浪铺满画面底部，远处雷云闪电交加。",
+      "narrative": {"role": "info", "point": "延续战士武器光效气浪收尾"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #20 蓝衣女剑士立于乌云中，画面下方被翻滚的亮白冰蓝剑气波浪覆盖。",
+        "video_prompt": "横向蓝白气浪剧烈翻滚推开并伴闪电闪烁。",
+        "video_prompt_en": "Continuation as the glowing blue-white shockwave rolls across the lower frame beneath lightning clouds.",
+        "motion_prompt": "冰蓝剑气气浪向右下方翻涌消散。",
+        "motion_prompt_en": "Blue-white energy wave surges across the frame."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_022",
+      "time": "17.33-18.77",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["科幻暗灰街道中蓝甲与粉霓虹机械战士高能格斗对撞"],
+      "description": "中景平视，未来科技废墟场景中先是蓝色机械巨像挥拳轰击，随即切至穿粉红霓虹战衣的赛博战士与巨像近身交锋，爆出粉蓝火花。",
+      "narrative": {"role": "info", "point": "证明「一套公式适配多种技能」的跨题材泛用性"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景平视，科幻金属废墟中一名粉红霓虹光纹赛博战士与蓝光重型机械战士近身搏击，拳掌带出粉蓝粒子光芒，3D CG 科幻渲染。",
+        "video_prompt": "两名机械/赛博战士高速近身出拳格挡，粉红与冷蓝能量光斑四溅。",
+        "video_prompt_en": "Medium shot of a pink-neon cyber fighter and a heavy blue mech warrior clashing in close combat with glowing sparks.",
+        "motion_prompt": "双战士近身对拳格挡，粉蓝能量粒子飞溅。",
+        "motion_prompt_en": "Close-quarters combat exchange throwing pink and blue energy sparks."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_023",
+      "time": "18.77-18.93",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["荒漠强逆光下重甲战士与持剑少女短瞬对峙切镜（5 帧极短镜头）"],
+      "description": "中景平视，黄沙逆光战场中右侧高大重甲战士迎战左侧白色身影，呈现强烈尘埃逆光。",
+      "narrative": {"role": "info", "point": "快切收尾多种技能展示"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景逆光，荒漠尘暴中一名高大古铜重甲战士侧身面向迎战对手，3D CG 奇幻战争渲染。",
+        "video_prompt": "沙尘飞舞，重甲战士蓄势挥动武器。",
+        "video_prompt_en": "Brief cut of a heavy bronze-armored warrior bracing in sunlit desert dust.",
+        "motion_prompt": "沙尘逆光飞扬，战士蓄势微动。",
+        "motion_prompt_en": "Dust blows across the armored warrior."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_024",
+      "time": "18.93-20.80",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["荒漠逆光下先闪火甲战士被斩碎化作火星，随后白金裙少女凌空跃起挥剑拖尾"],
+      "description": "开头火花铠甲战士被金光斩裂爆散为黑色碎片与火星，紧接着穿白金轻纱战裙的黑发女剑士凌空高高跃起，挥剑划出优雅拖影轨迹。",
+      "narrative": {"role": "info", "point": "开启「第二层：动态轨迹表现（Motion Blur）」讲解"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中全景强暖逆光，沙尘战场中穿白金飘逸战裙的女剑士凌空飞跃起舞挥剑，身周黑金碎屑与火星四散飞溅，3D 仙侠 CG 渲染，强烈运动模糊拖影。",
+        "video_prompt": "女剑士破开黑金碎片冲天跃起，长裙与发丝在空中翻飞，长剑带出运动模糊拖影，镜头微幅跟摇。",
+        "video_prompt_en": "Medium-wide shot in golden dust as a swordswoman in a flowing white-gold gown leaps high out of shattering dark embers with motion-blurred sword trails.",
+        "motion_prompt": "少女冲开黑金碎片腾空跃起挥剑，裙摆与剑锋带出运动模糊拖影。",
+        "motion_prompt_en": "The swordswoman leaps high through shattering embers leaving motion-blurred trails."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_025",
+      "time": "20.80-22.40",
+      "label_probs": {"ai_video": 0.9, "cg_3d": 0.1},
+      "image_source": "ai_image",
+      "evidence": [
+        "背景从 #24 沙漠跃起女剑士切至暴风海蓝色巨兽底图",
+        "画面中央叠入第二张暗色 AI 提示词输入框弹窗（含「Motion Blur运动模糊采样……」全文）"
+      ],
+      "description": "画面中央弹入第二张暗色 AI 视频提示词输入框 UI 卡片，完整显示「Motion Blur运动模糊采样。还原轨迹拖影与粒子扩散动态，伴随对……」，弹窗后半段背景已切换为雷电暴雨中的蓝甲战士与巨兽。",
+      "narrative": {"role": "payoff", "point": "弹窗交付第二层核心提示词：「Motion Blur 运动模糊采样」"},
+      "embedded_assets": [
+        {
+          "kind": "screen_recording",
+          "is_real_material": true,
+          "where": "画面中央弹窗",
+          "desc": "暗色 AI 视频工具提示词输入框截图（含「Motion Blur运动模糊采样。还原轨迹拖影与粒子扩散动态……」及 +/文档/发送按钮）"
+        }
+      ],
+      "overlay_text": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "暗蓝暴雨海面战场与沙漠飞跃底图（供 UI 弹窗叠加）。",
+        "video_prompt": "底图动态缓慢流动，画面中央用于后期叠加第二张暗色提示词输入框 UI 弹窗。",
+        "video_prompt_en": "Atmospheric battle backdrop behind a centered dark UI prompt input overlay.",
+        "motion_prompt": "背景低速流动，中央预留 UI 弹窗展示空间。",
+        "motion_prompt_en": "Slow atmospheric background motion for UI prompt overlay."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_026",
+      "time": "22.40-23.57",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": ["雷暴海面黑蓝巨兽蓄能并在 23.5s 胸口爆出强蓝白雷电光束，典型 AI 怪兽特效"],
+      "description": "UI 弹窗退去，黑云雷电下的浅水战场中巨型双角蓝兽咆哮俯身，胸前骤然聚起炫目冰蓝电球并炸开强烈雷电强光，前方矮小战士举剑迎击。",
+      "narrative": {"role": "info", "point": "强调「这是技能有节奏感不生硬的核心」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中全景平视，雷雨暴风浅滩上庞然大物般的黑蓝锯齿巨兽昂首咆哮，胸口聚起刺眼冰蓝雷电光球，前方持剑小人蓄势待发，3D CG 暗黑奇幻渲染。",
+        "video_prompt": "巨兽胸口聚能并猛然爆发出耀眼冰蓝电光吞没半个画面，海浪与电弧四射。",
+        "video_prompt_en": "Medium-wide shot of a towering dark-blue sea monster roaring in lightning as its chest erupts with blinding blue plasma.",
+        "motion_prompt": "巨兽胸口电球猛烈爆发蓝白雷电强光。",
+        "motion_prompt_en": "Blue plasma explodes violently from the monster's chest."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_027",
+      "time": "23.57-24.53",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #26 巨兽蓝电爆发后紧接着切换为海面升起的巨大冰蓝龙卷水柱"],
+      "description": "开头延续蓝色雷电巨兽狂暴闪光，随即切入暴风海面上一道接天连地的巨大旋转蓝色水龙卷。",
+      "narrative": {"role": "info", "point": "用强烈节奏落差演示 Motion Blur 爆发与旋涡切换"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "全景平视，黑云闪电海面上升起一座气势磅礴的巨大旋转冰蓝水龙卷，海浪向中心卷涌，3D CG 灾难奇幻特效。",
+        "video_prompt": "蓝色电光退去露出旋转咆哮的巨大水龙卷，海水卷涌向上。",
+        "video_prompt_en": "Wide shot transitioning from blue lightning into a massive swirling blue water tornado over stormy seas.",
+        "motion_prompt": "蓝电爆发切入旋转翻涌的巨大蓝色水龙卷。",
+        "motion_prompt_en": "Blue lightning gives way to a churning blue water vortex."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_028",
+      "time": "24.53-25.50",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["接续 #27 海面水龙卷加速旋转抽吸并亮起白光，工具误判实拍已纠正"],
+      "description": "同机位延续，巨大水龙卷高速旋转收缩并愈发明亮，浪花在底部狂暴翻卷，机位轻微后拉。",
+      "narrative": {"role": "info", "point": "演示「动态节奏精准匹配技能类型」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "同 #27 水龙卷构图，水柱旋转速度加快、内芯泛出亮白水雾。",
+        "video_prompt": "巨型水龙卷剧烈高速旋卷，底部海浪飞溅，镜头轻微后拉。",
+        "video_prompt_en": "The massive water vortex spins faster and brightens at its core while pulling out slightly.",
+        "motion_prompt": "水龙卷高速旋转并中心泛白亮起，机位微拉。",
+        "motion_prompt_en": "The vortex accelerates and brightens with slight pull-out."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_029",
+      "time": "25.50-26.43",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": ["24→30 规律重复帧（13%）；水龙卷中心爆裂出纯白强光后炸碎成满天悬浮黑石块"],
+      "description": "水龙卷中心迸发耀眼白光炸裂，随即在灰蓝阴云中激射出大量凌空悬浮翻飞的黑色碎石块，机位快速前推（+16.3%）。",
+      "narrative": {"role": "info", "point": "演示聚能爆裂到碎石四溅的技能节奏转换"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "全景，灰白水雾爆散后的海天之间漂浮着成百上千块黑色碎石残骸，冷调阴沉奇幻大片质感，3D CG 特效。",
+        "video_prompt": "刺目白光爆发后炸出满屏飞溅旋转的碎石，镜头穿过碎石向前推进。",
+        "video_prompt_en": "Blinding white vortex detonation shatters into hundreds of suspended dark rock fragments as the camera pushes in.",
+        "motion_prompt": "白光炸散出海量飞旋碎石，机位快速前推。",
+        "motion_prompt_en": "White flash explodes into airborne dark boulders with rapid push-in."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_030",
+      "time": "26.43-27.07",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["荒漠中持双斧野蛮人与持亮剑女武者正面交锋，镜头快速后拉（-12.1%）"],
+      "description": "中景平视，沙尘夕阳中右侧金甲牛角巨汉高举战斧劈向左侧疾冲而来的白衣女剑士，机位快速拉远。",
+      "narrative": {"role": "info", "point": "切入实感冷兵器对决，演示「还原轨迹拖影」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景，暖黄逆光荒漠战场，右侧高大铜甲战士高举重斧迎击左侧持剑女武者，沙尘滚滚，3D CG 战争奇幻渲染。",
+        "video_prompt": "女武者前冲出剑，重甲巨汉抡斧劈挡，镜头快速向后拉出。",
+        "video_prompt_en": "Medium shot pulling back rapidly as a swordswoman charges a bronze-armored giant raising a heavy battleaxe in golden desert dust.",
+        "motion_prompt": "双方高速冲锋交兵，机位快速后拉。",
+        "motion_prompt_en": "Warriors charge into clash while the camera pulls out."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_031",
+      "time": "27.07-27.63",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #30 荒漠战斗延续，女武者挥剑划出巨大的长距离弧形金色运动模糊光轨"],
+      "description": "同机位延续，女剑士贴身旋斩挥出一道横贯画面、带明显运动模糊的金白弯曲剑气弧线，溅起浓烈烟尘。",
+      "narrative": {"role": "info", "point": "突出演示长弧形「轨迹拖影」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #30 荒漠近战画面，女剑士大幅回旋挥剑划出耀眼宽阔的弧形金色运动模糊拖影光带。",
+        "video_prompt": "女剑士迅速横斩画出长条弧形金光轨迹，重甲战士后仰格挡。",
+        "video_prompt_en": "Continuation as the swordswoman sweeps a wide, motion-blurred golden light arc past the armored warrior.",
+        "motion_prompt": "女剑士挥出宽幅弧形金色运动模糊轨迹拖影。",
+        "motion_prompt_en": "Wide sweeping golden motion-blurred sword arc."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_032",
+      "time": "27.63-28.07",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["延续 #31 动作高潮，女剑士收剑甩出大面积散射的金色火星与粒子光雾"],
+      "description": "同机位延续，金色剑气光弧随动作收势化作密集向右后方飞洒的金色微粒与星屑。",
+      "narrative": {"role": "info", "point": "过渡演示「粒子扩散动态」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #31 动作，女剑士侧身收剑，无数金色细碎光粒与火星如流沙般在身后弥漫。",
+        "video_prompt": "长剑拖影消散转化为大团向右扩散飞舞的金色粒子。",
+        "video_prompt_en": "The golden sword trail dissolves into a dense cloud of drifting glowing ember particles.",
+        "motion_prompt": "剑气光轨散裂成大量漂浮扩散的金色火星粒子。",
+        "motion_prompt_en": "Sword arc breaks apart into swirling golden particles."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_033",
+      "time": "28.07-28.73",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #32 沙尘中战士交锋收束，金色光粒在空气中飘散消隐"],
+      "description": "同机位延续，女剑士腾跃而过扬起厚重黄沙，重甲战士在右侧烟尘中追击，金色微粒持续散落。",
+      "narrative": {"role": "info", "point": "完成「粒子扩散动态」收尾"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #32 沙漠激战，黄沙漫天中金色光粒逐步散尽。",
+        "video_prompt": "女剑士掠飞出画左侧，黄沙与金粉粒子缓缓消散。",
+        "video_prompt_en": "Closing beat of the desert clash as the fighter dashes left and golden embers disperse in dust.",
+        "motion_prompt": "黄沙扬起，残留金粉粒子随气流飘散。",
+        "motion_prompt_en": "Dust clouds rise as remaining golden particles fade."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_034",
+      "time": "28.73-29.73",
+      "label_probs": {"ai_video": 0.97, "cg_3d": 0.03},
+      "image_source": "ai_image",
+      "evidence": [
+        "开头为红蓝异色瞳银发少女持机械星钟特写，1 秒内骤然长出黑狐耳并展开巨型白天使羽翼，机位极速拉远（-23.4%）",
+        "人物属性/特征在单一镜头内剧烈形态演变属典型 AI 视频生成"
+      ],
+      "description": "特写转全景，红蓝异色瞳银发动漫少女轻举银色指针星钟法器，机位极速后拉并见少女头顶浮现黑色兽耳、背后绽开巨型雪白机械羽翼悬于哥特大时钟前。",
+      "narrative": {"role": "info", "point": "视觉化演绎「动态从核心到全局层层叠加」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "近景正脸，银白长发红蓝异色瞳孔动漫少女戴蓝白花饰，左手持精致银色星盘指针短杖，3D 二次元高精 CG 渲染，冷蓝星光微粒。",
+        "video_prompt": "少女微垂眼眸持杖，镜头极速向后大幅拉远（-23%），少女身后巨大白色机械天使羽翼与哥特钟楼巨型齿轮背景层层展开。",
+        "video_prompt_en": "Rapid pull-out from a heterochromia silver-haired anime girl holding a clockwork wand to reveal giant white feathered wings and a massive gothic clock face.",
+        "motion_prompt": "机位高速大幅后拉，人物从面部特写退至全貌展开巨型白羽翼与大钟楼背景。",
+        "motion_prompt_en": "Dramatic rapid pull-out revealing giant white wings and an ornate gothic clockwork backdrop."
+      },
+      "performance": {
+        "who": "A2_异瞳星钟少女",
+        "emotion": "神秘",
+        "intensity": "low",
+        "face": "红蓝异瞳冷艳凝视，轻闭双唇",
+        "body": "右手轻托银色指针星钟法器，随拉镜自然展臂悬停",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": "calmly gazes forward with heterochromatic eyes while holding an ornate clockwork wand"
+      }
+    },
+    {
+      "id": "shot_035",
+      "time": "29.73-30.80",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": ["延续 #34 巨翼少女悬停在哥特大钟表前并继续向后拉远展示全貌，工具误判实拍已纠正"],
+      "description": "大远景对称构图，兽耳银发少女张开双层巨大白羽翼凌空悬浮在哥特大时钟盘正中，双手掌心亮起冷白微光，镜头继续平稳后拉。",
+      "narrative": {"role": "info", "point": "延续展示「层层叠加」全局特效氛围"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "对称全景，哥特钟楼巨型白银罗马数字钟盘前，黑狐耳银发天使少女展开三层华丽雪白羽翼凌空悬浮，3D 二次元唯美奇幻渲染，冷银色调。",
+        "video_prompt": "少女悬空展翅微颤，蓝白长裙随风轻摆，机位继续平稳向后拉远展现巨钟全景。",
+        "video_prompt_en": "Symmetrical wide shot pulling out slowly as the winged silver-haired girl hovers centered before the giant gothic clock face.",
+        "motion_prompt": "少女悬空展翼轻摆裙袂，机位继续平稳后拉。",
+        "motion_prompt_en": "She hovers with gently fluttering wings and skirt as the camera pulls back."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_036",
+      "time": "30.80-31.77",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["荒漠上空巨大金光火龙咆哮腾跃而后爆散成漫天金色火雨"],
+      "description": "仰拍全景，沙尘天幕中一条通体炽热的巨型金色光焰火龙盘旋咆哮俯冲，随即炸散为绚烂金橙光雨向右侧席卷。",
+      "narrative": {"role": "info", "point": "展示「光效有层次」的高光火龙特效"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "仰拍全景，昏黄战场天幕上盘踞一条由金白高光能量和漫天火星构成的巨型中国火龙，下方战士剪影仰望，3D 玄幻 CG 特效。",
+        "video_prompt": "金焰火龙咆哮扑冲后猛然溃散成满屏向右飞溅的耀眼金橙火星光雨，镜头右摇跟随。",
+        "video_prompt_en": "Low-angle wide shot panning right as a blazing golden particle dragon surges across the sky and bursts into golden rain.",
+        "motion_prompt": "金焰火龙飞扑溃散成满天金色火星光雨，镜头微右摇。",
+        "motion_prompt_en": "Golden fire dragon bursts into a sweeping storm of glowing sparks."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_037",
+      "time": "31.77-32.13",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": ["3D 科幻白发粉光赛博战士与蓝甲大汉在破碎水泥废墟对攻，工具误判实拍已纠正"],
+      "description": "中景平视，灰白科幻废墟平台上一名银发粉黑战甲战士挥出长条洋红色等离子光刃斩向右侧蓝黑重甲大汉，撞出火花。",
+      "narrative": {"role": "info", "point": "切入近战对撞展示「动态有节奏」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "中景平视，灰白破损混凝土平台，左侧穿黑粉霓虹紧身甲的白发战士高速突刺挥出洋红光剑，右侧强壮蓝光重甲战士举臂格挡，3D 科幻 CG 战斗渲染。",
+        "video_prompt": "白发粉甲战士疾步逼近劈出洋红光刃与重甲战士碰撞。",
+        "video_prompt_en": "Medium shot of a pink-neon cyber warrior lunging with a glowing magenta blade against a heavy blue-armored fighter.",
+        "motion_prompt": "粉甲战士高速突刺挥出洋红光刃逼近对手。",
+        "motion_prompt_en": "Pink-neon fighter lunges forward slashing a magenta blade."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_038",
+      "time": "32.13-32.77",
+      "label_probs": {"ai_video": 0.96, "cg_3d": 0.04},
+      "image_source": "ai_image",
+      "evidence": ["接续 #37 的近景正反打对拳撞击爆发粉白能量火花，工具误判实拍已纠正"],
+      "description": "近景平视，同一对粉霓虹白发战士与蓝甲壮汉贴身重拳对轰，拳锋对撞处迸发炽亮粉白能量光球与冲击气浪。",
+      "narrative": {"role": "info", "point": "近景重击爆发呼应「动态有节奏」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "近景，白发粉霓虹战士与蓝甲肌肉战士近身重拳相撞，拳锋交点爆开耀眼粉白冲击波光晕，碎石飞扬，3D 科幻 CG 渲染。",
+        "video_prompt": "双拳猛烈相撞爆出粉白闪光后两人受反作用力微震退步。",
+        "video_prompt_en": "Close-up of the pink-neon fighter and heavy blue warrior colliding fists with a bright pink-white energy flash.",
+        "motion_prompt": "双拳轰撞爆出粉白闪光，双方受冲击后震。",
+        "motion_prompt_en": "Fists collide in a pink-white flash with recoil shake."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_039",
+      "time": "32.77-33.40",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["黑甲人影落入黑云蓝旋涡后垂直亮蓝光柱贯通大地，工具误判实拍已纠正"],
+      "description": "仰拍转俯冲中全景，黑色人影凌空跃向头顶翻卷蓝黑旋涡，紧接着一道粗壮亮蓝光柱从云涡中心垂直轰向地面，镜头急速后拉（-9.7%）。",
+      "narrative": {"role": "info", "point": "展示「环境有联动」的天地贯通光柱特效"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "全景，乌云滚滚形成巨大蓝黑旋涡，一名黑衣战士跃向空中，旋涡中心陡然射出一道亮蓝色垂直能量光柱直插大地，3D 奇幻 CG 渲染。",
+        "video_prompt": "黑影跃空引动云涡轰下垂直亮蓝光柱，光波四散震荡，机位后拉。",
+        "video_prompt_en": "Wide shot pulling back as a silhouetted warrior leaps toward a storm vortex and triggers a massive vertical blue energy pillar striking the ground.",
+        "motion_prompt": "黑影跃起触发云涡降下垂直亮蓝光柱轰击地面。",
+        "motion_prompt_en": "Vertical blue energy beam blasts down from the storm vortex."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_040",
+      "time": "33.40-33.90",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["黑甲大军列阵前垂直蓝光柱骤然加粗爆亮，震撼大场面 AI 特效"],
+      "description": "远景对称构图，乌云城堡前成百上千名黑甲士兵剪影列阵，正中远方垂直蓝光柱骤然爆裂扩宽并照亮大地冲击波圈。",
+      "narrative": {"role": "info", "point": "用千军万马场景强化「环境有联动」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "宏大远景，暗黑乌云与远方古堡剪影前站满密密麻麻的黑色大军，画面正中垂直蓝光柱轰击大地爆出白色冲击波环，3D 奇幻电影大场面渲染。",
+        "video_prompt": "中央垂直蓝光柱能量暴涨骤然变粗并爆出横扫大军的刺眼白光，机位缓慢后拉。",
+        "video_prompt_en": "Epic wide shot of a vast dark army before a vertical blue beam that suddenly widens and illuminates the ground in shockwaves.",
+        "motion_prompt": "垂直蓝光柱急剧加粗爆亮照亮前景大军。",
+        "motion_prompt_en": "The central blue beam surges wider and flashes brightly across the army."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_041",
+      "time": "33.90-35.37",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["同 #40 垂直蓝白光柱达到最亮随后快速收束化作蓝细线并掀起大军周边烟尘，工具误判实拍已纠正"],
+      "description": "同机位延续，极亮白蓝光柱从爆发强光渐收为纤细蓝光，冲击气浪掀起地面尘雾向两侧大军席卷。",
+      "narrative": {"role": "payoff", "point": "点明「这才是行业标杆技能特效质感」"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #40 大军与垂直蓝光柱构图，强烈白蓝光爆退去后留下纤细蓝光柱与翻滚的灰白冲击波尘云。",
+        "video_prompt": "强光束由宽收窄为细蓝光柱，地面白雾冲击波持续向画面两侧大军涌动。",
+        "video_prompt_en": "Continuation as the blazing white pillar narrows back into a crisp blue beam while shockwave mist rolls outward.",
+        "motion_prompt": "强白光束收窄为细蓝柱，白色气浪向两侧翻滚。",
+        "motion_prompt_en": "The wide flash narrows back to a thin blue pillar as mist rolls outward."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_042",
+      "time": "35.37-35.60",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": ["暗夜悬崖旁高速流星光束斜飞撞向浮空火焰陨石，紧接转入结尾封面底图"],
+      "description": "全景俯仰，暗夜云海中悬崖旁一道炽亮白蓝彗星光束斜射向右上方燃烧火球，机位快速推进（+37.6%）。",
+      "narrative": {"role": "cta", "point": "衔接过渡进入结尾 Skill 引导画面"},
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "暗夜悬崖与风暴云层间，一道白蓝流星光束斜向飞驰撞向右上角燃烧陨石球，3D 奇幻特效渲染。",
+        "video_prompt": "白蓝流星高速推进逼近火球并闪切入结尾闪电背景。",
+        "video_prompt_en": "Fast push-in on a glowing blue-white meteor streaking across dark storm cliffs toward a fiery orb.",
+        "motion_prompt": "流星高速前冲撞击，镜头急推。",
+        "motion_prompt_en": "Rapid push-in along the streaking meteor."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_043",
+      "time": "35.60-36.70",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": [
+        "底图为雷暴浮空岛屿与斜贯蓝白闪电能量束（AI 奇幻空镜，工具因白底方框误判 cg_3d）",
+        "画面正中央叠有一张白色圆角方框紫色 M 文档图标贴纸（「打斗SKILL」）"
+      ],
+      "description": "在斜贯蓝白闪电与浮空巨石山崖的暗夜底图正中央，叠加显眼的白色圆角方底紫色「M」文档图标贴纸（下方小字「打斗SKILL」），底部弹出「我已经把这类特效提示词总结进skill了」。",
+      "narrative": {"role": "cta", "point": "亮出「打斗SKILL」图标贴纸与整理完的 Skill 产品"},
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "is_real_material": true,
+          "where": "画面正中央",
+          "desc": "白色圆角方底紫色 M 文档图标贴纸（底部小字「打斗SKILL」）"
+        }
+      ],
+      "overlay_text": ["我已经把这类特效提示词总结进skill了"],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "暗蓝雷暴天空下悬浮着古风亭台巨石残骸，一道蓝白闪电能量束斜穿过画面，3D 奇幻空镜背景。",
+        "video_prompt": "雷暴闪电沿斜线剧烈闪烁劈落，背景浮石微颤（中央供后期叠加 M 图标贴纸）。",
+        "video_prompt_en": "Dark storm clouds and floating ruin rocks split by diagonal blue-white lightning bolts (backdrop for centered M Skill icon).",
+        "motion_prompt": "背景斜向蓝白闪电剧烈闪烁，浮石微动。",
+        "motion_prompt_en": "Diagonal blue lightning flickers behind floating ruin cliffs."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_044",
+      "time": "36.70-39.33",
+      "label_probs": {"ai_video": 0.95, "cg_3d": 0.05},
+      "image_source": "ai_image",
+      "evidence": [
+        "延续 #43 的雷暴浮空石背景，36.7s 闪光爆发后逐渐转为乌云闪电缓动收尾",
+        "中央常驻「打斗SKILL」M 文档图标贴纸并依次切换「需要的666」「自己研究」"
+      ],
+      "description": "同机位延续，底图闪过白色雷电强光后变为乌云电闪与悬浮古亭巨石缓缓微动，画面中央常驻紫色「M 打斗SKILL」图标贴纸，底部依次出现「需要的666」「自己研究」完成引流收尾。",
+      "narrative": {"role": "cta", "point": "给出评论区暗号「666」，完成私域/互动引流收尾"},
+      "embedded_assets": [
+        {
+          "kind": "logo",
+          "is_real_material": true,
+          "where": "画面正中央",
+          "desc": "白色圆角方底紫色 M 文档图标贴纸（底部小字「打斗SKILL」）"
+        }
+      ],
+      "overlay_text": ["我已经把这类特效提示词总结进skill了", "需要的666", "自己研究"],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "延续 #43 暗黑风暴云海与悬空古亭巨石背景。",
+        "video_prompt": "闪电闪光后乌云与微弱电弧持续缓动，浮石微浮（中央常驻贴纸图层）。",
+        "video_prompt_en": "Storm clouds and floating rock cliffs simmer gently with distant lightning behind the centered Skill card.",
+        "motion_prompt": "白光退去后乌云与远处闪电缓慢流动。",
+        "motion_prompt_en": "Clouds and distant lightning simmer gently."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {"setups": "", "gear_guess": ""},
+    "lighting": {"lighting_overall": ""},
+    "grade": {"grade_overall": ""},
+    "editing": {"editing": ""},
+    "format": {"format": ""}
+  },
+  "story": {
+    "summary": "AI 视频特效提示词教学与 Skill 引流短片（同系列第二期）：拆解「Niagara 实时粒子系统」在影视/游戏魔法、剑气、冲击波中的两大提示词层级——「Emissive 自发光分层渲染」与「Motion Blur 运动模糊采样」，结尾引导评论 666 领取打斗特效 Skill。",
+    "hook": "0–4.9 秒用古风黑发少女持金剑特写叠加黑白裂屏闪电抓停留，亮出「一天拆解一个特效提示词 · Niagara 实时粒子系统」，随后 5–9 秒用怀表、红玫瑰旋涡、雨战剑气、赛博冲击波、雷暴斩巨兽 6 镜高速混剪立住视觉上限。",
+    "highlights": [
+      "两层拆解结构清晰（9.4–28.7s）：先讲「核心光效结构（Emissive 分层渲染）」区分法师法阵与战士武器包裹光效，再讲「动态轨迹表现（Motion Blur 运动模糊）」还原拖影与粒子扩散，最后强调「光效有层次、动态有节奏、环境有联动」三大行业标杆准则",
+      "双弹窗硬核提示词交付（11.6–12.8s & 20.8–22.4s）：分别在金白光柱与激战底图上弹出暗色 AI 提示词框，给出完整可截图抄写的 Emissive 与 Motion Blur 提示词全文",
+      "强视觉终点 + 明确暗号转化（35.6–39.3s）：在千军万马蓝光柱极值画面后，切入雷暴浮空废墟底图并把「M · 打斗SKILL」白底大图标直接放在屏幕正中央，配合「需要的 666，自己研究」强引导互动"
+    ]
+  },
+  "cast": {
+    "style": "无描边高精 3D CG 仙侠/科幻/奇幻影视级渲染（厚涂写实与高精二次元混合）；高饱和自发光粒子光效（Emissive Bloom）、强烈运动模糊拖影（Motion Blur）、暗黑高反差底图凸显亮紫/冰蓝/炽金光柱与魔法阵；高频闪白与黑白裂屏冲击剪辑。",
+    "characters": [
+      {"id": "A", "name": "古风持金剑黑发少女与白衣女剑士", "kind": "cartoon", "look": "黑长直古风少女横持雕花金剑，及白衣飘逸女剑士、黑衣高马尾男剑客、金冠黑金袍男法师", "role": "开场钩子、仙侠粒子与法师/战士光效对照演示", "voice": "", "shots": [1, 2, 3, 4, 5, 13, 14, 15, 18, 19, 20, 21, 24]},
+      {"id": "B", "name": "赛博白发粉霓虹战士与蓝甲巨汉", "kind": "cartoon", "look": "白短发穿黑粉霓虹紧身战甲的赛博战士，对抗深蓝发光重型机械战士", "role": "展示冲击波、一套公式适配多种技能与近战节奏对撞", "voice": "", "shots": [9, 10, 22, 37, 38]},
+      {"id": "C", "name": "暴雨蓝甲剑士与荒漠重甲战士", "kind": "cartoon", "look": "踏水暗蓝剑士迎战黑蓝巨兽，及土黄荒漠中铜甲重斧战士与黄金女武者", "role": "演示实时粒子、Motion Blur 轨迹拖影与粒子扩散动态", "voice": "", "shots": [8, 11, 12, 23, 26, 27, 30, 31, 32, 33]},
+      {"id": "D", "name": "异瞳银发狐耳天使少女", "kind": "cartoon", "look": "红蓝异色瞳银白长发少女，持银色星钟法杖并展开黑狐耳与多层巨型白天使羽翼", "role": "演示动态从核心到全局层层叠加特效", "voice": "", "shots": [34, 35]}
+    ],
+    "scenes": [
+      {"id": "S1", "where": "沙尘夕阳荒漠战场与雨战古战场", "when": "黄昏/暴雨", "look": "漫天黄沙逆光或阴雨泥水，适合火龙、剑气与长轨迹拖影展现", "shots": [4, 5, 8, 23, 24, 30, 31, 32, 33, 36]},
+      {"id": "S2", "where": "暗夜哥特钟楼与星盘时钟大厅", "when": "夜晚", "look": "冷蓝暗夜哥特建筑、悬浮怀表与巨型白银罗马数字钟盘", "shots": [6, 34, 35]},
+      {"id": "S3", "where": "雷暴海面浅滩与黑云千军万马战场", "when": "暴风雨夜晚", "look": "乌云密布、垂直能量光柱、水龙卷与悬浮巨石亭台废墟", "shots": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 25, 26, 27, 28, 29, 39, 40, 41, 42, 43, 44]},
+      {"id": "S4", "where": "科幻废墟街道与混凝土竞技平台", "when": "阴天/夜景", "look": "灰暗冷调金属建筑与水泥碎块，突出粉红与冰蓝霓虹激光特效", "shots": [9, 10, 22, 37, 38]}
+    ],
+    "props": [
+      {"name": "金雕长剑、金色旋转八卦法阵与星钟法杖", "note": "AI 画面中核心施法与发光武器（复刻参考素材）", "shots": [1, 2, 3, 6, 19, 34]},
+      {"name": "粉红等离子光刃与蓝白长剑", "note": "AI 战斗光效武器（复刻参考素材）", "shots": [11, 12, 20, 31, 37]}
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [
+      {"id": "text_001", "kind": "title"},
+      {"id": "text_002", "kind": "title"},
+      {"id": "text_003", "kind": "title"},
+      {"id": "text_004", "kind": "subtitle"},
+      {"id": "text_005", "kind": "huazi"},
+      {"id": "text_006", "kind": "huazi"},
+      {"id": "text_007", "kind": "subtitle"},
+      {"id": "text_008", "kind": "huazi"},
+      {"id": "text_009", "kind": "subtitle"},
+      {"id": "text_010", "kind": "huazi"},
+      {"id": "text_011", "kind": "label"},
+      {"id": "text_012", "kind": "subtitle"},
+      {"id": "text_013", "kind": "huazi"},
+      {"id": "text_014", "kind": "huazi"},
+      {"id": "text_015", "kind": "subtitle"},
+      {"id": "text_016", "kind": "subtitle"},
+      {"id": "text_017", "kind": "huazi"},
+      {"id": "text_018", "kind": "huazi"},
+      {"id": "text_019", "kind": "label"},
+      {"id": "text_020", "kind": "label"},
+      {"id": "text_021", "kind": "subtitle"},
+      {"id": "text_022", "kind": "huazi"},
+      {"id": "text_023", "kind": "label"},
+      {"id": "text_024", "kind": "huazi"},
+      {"id": "text_025", "kind": "label"},
+      {"id": "text_026", "kind": "huazi"},
+      {"id": "text_027", "kind": "huazi"},
+      {"id": "text_028", "kind": "huazi"},
+      {"id": "text_029", "kind": "huazi"},
+      {"id": "text_030", "kind": "subtitle"},
+      {"id": "text_031", "kind": "label"},
+      {"id": "text_032", "kind": "label"},
+      {"id": "text_033", "kind": "label"},
+      {"id": "text_034", "kind": "huazi"},
+      {"id": "text_035", "kind": "subtitle"},
+      {"id": "text_036", "kind": "huazi"},
+      {"id": "text_037", "kind": "huazi"},
+      {"id": "text_038", "kind": "huazi"},
+      {"id": "text_039", "kind": "subtitle"},
+      {"id": "text_040", "kind": "subtitle"},
+      {"id": "text_041", "kind": "huazi"},
+      {"id": "text_042", "kind": "huazi"},
+      {"id": "text_043", "kind": "huazi"},
+      {"id": "text_044", "kind": "subtitle"},
+      {"id": "text_045", "kind": "subtitle"},
+      {"id": "text_046", "kind": "huazi"},
+      {"id": "text_047", "kind": "huazi"},
+      {"id": "text_048", "kind": "huazi"},
+      {"id": "text_049", "kind": "subtitle"},
+      {"id": "text_050", "kind": "label"},
+      {"id": "text_051", "kind": "label"},
+      {"id": "text_052", "kind": "subtitle"},
+      {"id": "text_053", "kind": "subtitle"},
+      {"id": "text_054", "kind": "subtitle"}
+    ],
+    "missed": [
+      {"t0": 11.6, "t1": 12.75, "what": "暗色 AI 视频工具提示词输入框弹窗截图（含「Emissive自发光分层渲染……」全文）", "where": "画面中央弹窗"},
+      {"t0": 20.8, "t1": 22.35, "what": "暗色 AI 视频工具提示词输入框弹窗截图（含「Motion Blur运动模糊采样……」全文）", "where": "画面中央弹窗"},
+      {"t0": 35.5, "t1": 39.33, "what": "白色圆角方底紫色 M 文档图标贴纸（下方小字「打斗SKILL」）", "where": "画面正中央"}
+    ]
+  }
+}

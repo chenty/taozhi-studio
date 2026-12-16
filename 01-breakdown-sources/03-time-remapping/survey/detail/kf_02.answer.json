@@ -1,0 +1,33 @@
+{
+  "look": "ai_video .85",
+  "shots": {
+    "shot_034": {
+      "frames": {
+        "00": "first",
+        "01": "framing .85",
+        "04": "last"
+      }
+    },
+    "shot_040": {
+      "frames": {
+        "00": "first",
+        "02": "extreme .8",
+        "04": "last"
+      }
+    },
+    "shot_044": {
+      "frames": {
+        "00": "first",
+        "04": "enter .8",
+        "07": "last"
+      }
+    },
+    "shot_049": {
+      "frames": {
+        "00": "first",
+        "02": "enter .85",
+        "04": "last"
+      }
+    }
+  }
+}

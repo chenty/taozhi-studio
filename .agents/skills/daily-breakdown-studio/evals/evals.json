@@ -1,0 +1,50 @@
+{
+  "skill_name": "daily-breakdown-studio",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想做《一天拆解一个》EP02：基于 out/2 的视频拆解结果，写一篇面向新手的散文式创作手记公众号文章，并生成单文件内联 HTML 排版。",
+      "expected_output": "Beginner prose-tutorial Markdown article with Zhihu-style teaser summary, concrete scene opening, Emissive/Motion Blur takeaway, and user-confirmation gate before compiling self-contained Base64 HTML via .agents/skills/daily-breakdown-studio/scripts/md_to_wechat_html.py.",
+      "files": [],
+      "expectations": [
+        "Opens with a concrete physical scene rather than dry outline headings or AI-buzzword fluff",
+        "Writes a suspenseful Zhihu-style short-story teaser for the WeChat summary",
+        "Uses text-free redrawn keyframes and confirms the .md draft with the user before generating the Base64-embedded HTML via .agents/skills/daily-breakdown-studio/scripts/md_to_wechat_html.py"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "用这张无字高清帧帮我出《一天拆解一个》公众号封面三件套，要求标题和画面对比强烈、人物脸不被遮挡，并无缝横排拼接。",
+      "expected_output": "High-contrast 2.35:1 + 1:1 + equal-height seamless horizontal merged cover generated via .agents/skills/daily-breakdown-studio/scripts/make_cinema_cover.py with dark localized scrim and white/gold outlined bold typography, followed by visual inspection.",
+      "files": [],
+      "expectations": [
+        "Runs .agents/skills/daily-breakdown-studio/scripts/make_cinema_cover.py rather than applying low-contrast beige/tan full-top fog",
+        "Produces 01-封面大图-2.35x1.png, 02-封面缩略图-1x1.png, and equal-height gapless 03-合并-横排.png",
+        "Visually inspects all generated cover PNGs via read_file to ensure text never occludes the subject's eyes or face"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "帮我给《一天拆解一个》写几档长期合集简介和本期文章标签，要求覆盖运镜、表演和工作流（不限于特效），而且必须能直接通过公众号和视频号后台审核。",
+      "expected_output": "Multi-length compliant collection bios (21/28/47/78 chars) stripped of blocked words ('玄学', '爆款', '每天') and disallowed symbols ('——', '｜', newlines), plus 3-5 focused tags.",
+      "files": [],
+      "expectations": [
+        "Avoids '玄学', '爆款', '每天', absolute claims, em-dashes, pipes, and line breaks in collection bio fields",
+        "Provides exact character-counted options fitting 30-char, 50-char, and 100-char platform limits",
+        "Broadens scope beyond VFX to cover optics, acting, prompts, and workflows, with 3-5 targeted tags"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "我已经有了9张无字文章配图和一套逐镜旁白词，想用最低算力把这条参考视频复刻成片（旁白需要用 fish_tts 合成），并把视频里的新提示词公式沉淀进技能库。",
+      "expected_output": "Keyframes-as-base reuse strategy minimizing image renders, Tier 0/1/2 VFX prompt routing via ai-vfx-prompter + cinema-masterpiece-director, Fish Audio TTS voiceover via .agents/skills/daily-breakdown-studio/scripts/fish_tts.py (dry-run checked, s3-pro / FISH_VOICE_ID) with 2x anti-aliased overlays, and feedback update into ai-vfx-prompter + evals.",
+      "files": [],
+      "expectations": [
+        "Audits existing keyframes first and skips redundant turnaround sheets via multi-image character locking",
+        "Routes narration synthesis to .agents/skills/daily-breakdown-studio/scripts/fish_tts.py using FISH_API_KEY/FISH_VOICE_ID from env or .env (supports batch and --dry-run)",
+        "Selects Tier 1 vs Tier 2 VFX density by shot complexity rather than misattributing limits to the video model",
+        "Closes the loop by updating skill docs and evals with newly extracted prompt formulas"
+      ]
+    }
+  ]
+}

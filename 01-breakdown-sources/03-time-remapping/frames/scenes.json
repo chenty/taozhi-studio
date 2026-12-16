@@ -1,0 +1,61 @@
+{
+  "video": "D:\\projects\\wechat-mp-tools\\data\\channels\\3.mp4",
+  "every": 0.25,
+  "track_format": "t cx cy spread cover",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "shot": 19,
+      "start": 10.43,
+      "end": 10.5,
+      "frames": {
+        "start": "frames/scene_01_start.jpg",
+        "mid": "frames/scene_01_mid.jpg",
+        "end": "frames/scene_01_end.jpg",
+        "layer": "frames/scene_01_layer.png"
+      },
+      "measure": {
+        "ground": "#030401",
+        "glow": {
+          "colour": "#c9c4be",
+          "centre": [
+            0.576,
+            0.476
+          ],
+          "radius": 0.169
+        },
+        "cover": 0.1201,
+        "colours": [
+          {
+            "hex": "#f7f2ec",
+            "share": 0.47
+          },
+          {
+            "hex": "#b6aaa0",
+            "share": 0.28
+          },
+          {
+            "hex": "#6a635e",
+            "share": 0.24
+          }
+        ],
+        "box": [
+          0.113,
+          0.015,
+          0.787,
+          0.767
+        ],
+        "centre": [
+          0.513,
+          0.407
+        ],
+        "pieces": 71,
+        "piece_area": 2.3e-05
+      },
+      "points": "frames/points/scene_01.json",
+      "track": [],
+      "motion": {},
+      "enter": "cut"
+    }
+  ]
+}

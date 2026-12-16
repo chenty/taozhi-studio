@@ -1,0 +1,2300 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="script-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="generator" content="REA-VIDEO"><title>拆解：3.mp4 · REA-VIDEO</title><style>
+:root{--bg:#f4f2ec;--fg:#191b20;--muted:#6b6d75;--card:#fffefb;--line:#e3dfd5;--soft:#f1eee6;--accent:#e8452c;--accent-soft:#fdeae5;--ink:#14161b;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%2314161b12' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff14' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--fg:#ecebe7;--muted:#9a9ca5;--card:#191c22;--line:#2b2f37;--soft:#22262d;--accent:#ff6b4f;--accent-soft:#3a211c;--ink:#07080a;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff10' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:none}}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.wm{position:fixed;inset:0;z-index:30;pointer-events:none;background-image:var(--wm);background-size:520px 300px}
+.brand{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;height:54px;padding:0 24px;background:var(--ink);color:#f5f3ee}
+.brand .logo{color:#fff;font-weight:800;letter-spacing:.14em;font-size:14px} .brand .logo i{display:inline-block;width:9px;height:9px;margin-right:9px;border-radius:50%;background:#ff5a3c}
+.brand span{color:#a4a6ae;font-size:12px} .brand .path{margin-left:auto;color:#d9d7d1;font-size:12px}
+.layout{display:grid;grid-template-columns:216px minmax(0,1fr);gap:32px;max-width:1320px;margin:auto;padding:24px}
+.toc{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:13px}
+.toc div{margin:16px 0 5px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.06em} .toc a{display:block;padding:5px 10px;border-left:2px solid var(--line);color:var(--fg);line-height:1.4}
+.toc a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+main{min-width:0}
+.hero{padding:34px 36px 30px;border-radius:16px;background:var(--wm-hero) 0 0/520px 300px,var(--ink);color:#f5f3ee}
+.hero h1{margin:0;color:#ff7a5f;font-size:13px;font-weight:700;letter-spacing:.1em} .hero .src{margin-top:3px;color:#8f919a;font-size:12px;word-break:break-all}
+.says{margin:20px 0 22px} .say span{display:block;color:#9b9da6;font-size:12px} .say p{margin:2px 0 14px;font-size:17px;line-height:1.55}
+.say:first-child p{font-size:27px;line-height:1.38;font-weight:700;letter-spacing:-.01em;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:0 0 16px;border-radius:10px;overflow:hidden;background:#30333b}
+.stats div{padding:12px 16px;background:#1e2127} .stats b{display:block;color:#fff;font-size:22px;line-height:1.25} .stats span{color:#9b9da6;font-size:12px}
+.hero ul{list-style:none;padding:0;color:#c9c8c3;font-size:13px} .hero code{background:#2a2d34;color:#ffd5ca}
+.hero img.sb{margin:16px 0 0;width:100%;border-radius:10px}
+.part{display:flex;align-items:baseline;gap:14px;margin:42px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--fg)}
+.part span{color:var(--accent);font-size:13px;font-weight:800;white-space:nowrap} .part h1{margin:0;font-size:25px;line-height:1.3;letter-spacing:-.01em}
+h2{position:relative;margin:0 0 14px;padding-left:13px;font-size:20px;line-height:1.35} h2:before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:2px;background:var(--accent)}
+h3{margin:22px 0 7px;font-size:16px} h4{margin:14px 0 3px;color:var(--muted);font-size:13px}
+.card{margin:16px 0;padding:24px 26px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.mix{display:flex;height:30px;margin:14px 0;border-radius:7px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar{padding:0 10px;color:#fff;font-size:12px;font-weight:600;line-height:30px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:8px} img.sb{display:block;margin:10px 0}
+.tw{margin:10px 0;overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.6}
+th,td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:3.2em}
+th{background:var(--soft);color:var(--muted);font-size:12px;font-weight:700;white-space:nowrap} tbody tr:last-child td{border-bottom:0} tbody tr:hover{background:var(--soft)}
+td img{max-height:96px} td audio{width:150px;height:30px}
+ul,ol{margin:6px 0;padding-left:21px} li{margin:4px 0} li::marker{color:var(--accent)} p{margin:8px 0}
+pre.prompt{margin:10px 0;padding:13px 15px;border-left:3px solid var(--accent);border-radius:8px;background:var(--soft);font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,"PingFang SC",monospace;white-space:pre-wrap;word-break:break-word}
+code{padding:1px 5px;border-radius:4px;background:var(--soft);font-size:.88em}
+details{margin:10px 0;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)} details[open]{background:transparent}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:6px 0} audio{vertical-align:middle;max-width:100%}
+.credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:28px 0 8px;padding:16px 2px;border-top:1px solid var(--line);color:var(--muted);font-size:12px} .credit b{color:var(--fg);letter-spacing:.12em}
+@media screen and (max-width:920px){.layout{display:block;padding:12px}.toc{display:none}.brand{padding:0 16px}.brand span{display:none}.hero{padding:24px 20px}.say:first-child p{font-size:22px}.stats{grid-template-columns:repeat(2,1fr)}.card{padding:18px 16px}.part h1{font-size:21px}}
+@page{size:A4;margin:15mm 13mm 17mm;@bottom-left{content:"REA-VIDEO  ·  github.com/JuneYaooo/rea-video";color:#85878f;font-size:8pt}@bottom-right{content:counter(page) " / " counter(pages);color:#85878f;font-size:8pt}}
+@media print{:root{--bg:#fff;--fg:#191b20;--muted:#5d5f67;--card:#fff;--line:#dcd8ce;--soft:#f4f1ea;--accent:#d63d25;--ink:#14161b;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%2314161b12' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff14' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E")}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact} html{scroll-behavior:auto} body{font-size:11.5px;line-height:1.62}
+.brand,.toc,audio,.stems{display:none}.layout{display:block;max-width:none;padding:0}
+.hero{break-inside:avoid;padding:24px 26px}.say:first-child p{font-size:21px}.card{margin:9px 0;padding:0;border:0;border-radius:0}
+.part{break-after:avoid;margin-top:20px} .part h1{font-size:20px} h2{font-size:15px}h3{font-size:13px} h2,h3,h4{break-after:avoid}
+img.sb{max-height:160mm;width:auto;margin:8px auto} tr,img,pre{break-inside:avoid}.tw{overflow:visible} table{font-size:10px} th,td{padding:5px 7px}
+details{padding:0;border:0} summary{color:var(--fg)} a{color:inherit}}
+</style></head><body><div class='wm' aria-hidden='true'></div><div class='brand'><a class='logo' href='https://github.com/JuneYaooo/rea-video'><i></i>REA-VIDEO</a><span>视频逆向拆解报告</span><a class='path' href='https://github.com/JuneYaooo/rea-video'>github.com/JuneYaooo/rea-video</a></div><div class='layout'><nav class='toc' aria-label='contents'><div>第一部分</div><a href='#s1'>核心看点</a><a href='#s2'>制作链路速览</a><a href='#s3'>内容与结构</a><a href='#s4'>分镜表</a><a href='#s5'>角色、场景与道具</a><a href='#s6'>剪辑包装层</a><a href='#s7'>声音</a><a href='#s8'>不确定点</a><div>第二部分</div><a href='#s9'>自己复刻：按这个顺序做</a><a href='#s10'>附录</a></nav><main>
+<header class='hero'><h1>这条视频是怎么做的</h1><div class='src'>3.mp4</div>
+<div class='says'><div class='say'><span>一句话</span><p>用“高燃正例 vs 干瘪反例”强对比切入，拆解 AI 打斗视频产出打击感的核心技巧——Impact Design（分级碰撞反馈 + Time Remapping + Layered VFX），并用多题材成品展示收口引导评论「345」领 Skill。</p></div><div class='say'><span>怎么做的</span><p>混合制作：AI 生成视频 100% + 代码/模板渲染 0%</p></div></div>
+<div class='stats'><div><b>0:39</b><span>时长</span></div><div><b>16:9</b><span>横屏</span></div><div><b>56</b><span>镜头</span></div><div><b>0.7s</b><span>平均镜长</span></div></div>
+<ul>
+<li>判断可靠度 78%，依据：工具测量 + Antigravity 看图复核 56 镜</li>
+<li>⚠️ 有 3 处拿不准，见「不确定点」</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.9983;background:rgb(217,70,239)' title='AI 生成视频'>AI 生成视频 100%</div><div class='bar' style='flex:0.0017;background:rgb(245,158,11)' title='代码/模板渲染'>代码/模板渲染 0%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+</header>
+<div class='part'><span>第一部分</span><h1>拆解：这条视频的结构</h1></div>
+<section class='card' id='s1'><h2>核心看点</h2>
+<ul>
+<li><b>开头怎么抓人</b>：0–2.7s 先用3秒高燃3D奇幻白发少女与燃火巨兽施法大场面抓眼，随即用4.0–9.7s“别人做的流畅大片 vs 你做的堆特效却无打击感古代骑兵”形成强烈落差痛点。</li>
+<li>0–9.7s 先炸场后踩坑：前4秒先给顶级奇幻撞击奇观立住“我懂高阶视觉”的权威，再用7个僵硬古代战争反例精准刺中创作者“特效堆满却无打击感”的痛点。</li>
+<li>10.1–20.3s 机理可视化拆解：紧扣“核心差距”，依次直观演示攻击力度匹配、冲击帧、命中停顿、镜头震动四步因果链，让抽象参数一看就懂。</li>
+<li>20.4–21.3s UI提示词弹窗留存钩子：弹出深色AI输入框展示可抄的完整分级碰撞提示词，强迫感兴趣用户暂停/截图或去评论区拿打包工具。</li>
+<li>31.0–39.9s 多题材泛化+极简口令CTA：连续快切武侠、玄幻、机甲、超能力四大赛道证明公式通用性，结尾弹出「打斗SKILL」贴纸并用口令「345，自己研究」轻量化收口。</li>
+</ul>
+</section>
+<section class='card' id='s2'><h2>制作链路速览</h2>
+<div class='tw'><table><thead><tr><th>环节</th><th>本片实际构成</th><th>复刻要点</th></tr></thead><tbody><tr><td><b>底层画面</b></td><td>AI 生成视频 55 镜（100%）、代码/模板渲染 1 镜（&lt;1%）</td><td>AI 分 14 次生成；录屏 / 代码做动效</td></tr><tr><td><b>后期包装</b></td><td>字幕 12 句（中部/底部，最多 1 行）：白字、黑描边、关键词黄色高亮、字高 10.0%；入场：直接出现×6、淡入×4、逐字出现×1、滑入×1；花字 12 处（字号大、蓝色字、黄色字、弹出入场、橙色字、多色/渐变、红色字、青色字）：「AI打斗流畅」、「匹配」、「保持连贯」、「逐层爆发」、「武侠」、「玄幻」等；标题 7 处：「一天拆解一」、「Impact」、「Desig」、「冲剧」、「Impact」、「D」等；文字标注 15 处（其中 5 个跟着物体移动）：「223」、「核心差距：」、「玫击力庐」、「冲击帧 命中停顿」、「冲击帧 命中停顿 镜头震动」、「页」等；贴纸/动图 深色AI提示词输入框UI弹窗（含完整分级碰撞与复合运镜提示词文案及Skill/模板/设置按钮栏） 1 处、白色圆角方形底紫色M图标文档贴纸（底部标注「打斗SKILL」） 1 处；可能的音效卡点（信号候选，待确认）：花字出现 9 处、字幕出现 6 处、文字标注出现 6 处、切镜 4 处、标题出现 1 处、贴纸出现 1 处；按台词定位 3 处（换文案时跟着这句话走，不按原秒数放）：花字「匹配」 → 「它可以根据」开始后 1.0s、深色AI提示词输入框UI弹窗（含完整分级碰撞与复 → 「强化每一次攻击的速度感和重量感」说完后 0.6s、花字「保持连贯」 → 「让动作在高速交锋中」说完后 0.4s；常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「核心差距：」 9.5–12.4s、文字标注「分层视觉特效」 23.5–25.5s、白色圆角方形底紫色M图标文档贴纸（底部标注「打斗 37.5–39.9s、文字标注「打斗SKILL」 37.8–39.9s</td><td>导出 <code>packaging/subtitles.srt</code> 对齐时间轴</td></tr><tr><td><b>声音配置</b></td><td>人声（TTS 配音）、音效 28 处</td><td>人声：TTS 配音；音效：按时间点从音效库加</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s3'><h2>内容与结构</h2>
+<ul>
+<li>下面的叙事线来自逐镜看图；台词没有单独整理，字幕原文见「剪辑包装层」</li>
+</ul>
+<p><b>叙事线</b></p>
+<p>复刻时保留这条线：每一步的顺序和作用照搬，讲的那一点换成自己的案例、数据和素材，就不只是换个主角。</p>
+<div class='tw'><table><thead><tr><th>时间</th><th>镜头</th><th>作用</th><th>在讲什么</th></tr></thead><tbody><tr><td>0.0–1.4s</td><td>#1–#3</td><td>抓注意</td><td>以高燃奇幻施法画面开场抓住注意力 → 用白发少女切巨兽展现顶级奇幻动作题材 → 白狮巨兽特写定格强化视觉压迫感</td></tr><tr><td>1.4–3.8s</td><td>#4–#6</td><td>交代背景</td><td>山崖古亭奇幻对战镜头引出本期主题 → 角色转身亮出法器引入冲击力设计概念 → 金色华丽羽扇特写点出Impact Design主题</td></tr><tr><td>3.8–9.7s</td><td>#7–#16</td><td>给证据</td><td>展示高冲击力的正面AI打斗对撞案例 → 近距交锋拉出全景光柱体现流畅视觉冲击 → 天际巨大漩涡光环延续高燃视觉奇观 → 反例1：暗调古代骑兵挥刀缺乏冲击反馈 → 反例2：骑兵冲锋击倒步兵但体感发飘 →（共 10 点，逐镜见「分镜表」）</td></tr><tr><td>9.7–10.4s</td><td>#17、#18</td><td>转折</td><td>转折点出核心差距：巨兽降临石桥重压感 → 巨兽巨爪下压对比展示体量压迫与差距</td></tr><tr><td>10.4–15.1s</td><td>#19–#27</td><td>补信息</td><td>巨爪按压瞬间的定格压迫特写 → 强光尘爆中少女反击的冲击前兆 → 暗夜火光巨兽逼近展示冲击力设计铺垫 → 炽烈火焰漩涡高速聚能表现力量汇聚 → 少女在火浪漩涡中高速旋身展开反击 →（共 9 点，逐镜见「分镜表」）</td></tr><tr><td>15.1–15.5s</td><td>#28</td><td>给证据</td><td>白发少女持光盾硬撼白狮展现冲击帧</td></tr><tr><td>15.5–18.9s</td><td>#29–#34</td><td>补信息</td><td>碰撞光环定格呈现典型命中停顿效果 → 白狮受击甩头喷吐蓝白寒焰强化受击反馈 → 少女飞身斩落垂直光柱演示精准打击轨迹 → 白狮被击中瞬间仰头嘶吼配合镜头震动 → 正面咆哮白狮配红色闪电放大终结重击感 →（共 6 点，逐镜见「分镜表」）</td></tr><tr><td>18.9–20.4s</td><td>#35</td><td>转折</td><td>废墟圣女现身随后切入提示词弹窗界面</td></tr><tr><td>20.4–21.3s</td><td>#36</td><td>给结论</td><td>清晰展示分格碰撞提示词输入框弹窗全文</td></tr><tr><td>21.3–31.0s</td><td>#37–#44</td><td>补信息</td><td>黑衣剑士废墟疾冲演示Time Remapping速度感 → 高速刺击瞬间变速定格突显时间重映射节奏 → 模糊转场过渡到分层视觉特效演示 → 黑衣剑士腾空挥出漆黑水墨能量刀光演示Layered VFX → 橙红斩击拖影体现高速交锋的动作连贯性 →（共 8 点，逐镜见「分镜表」）</td></tr><tr><td>31.0–34.5s</td><td>#45–#49</td><td>给证据</td><td>雾气竹林古装交剑展示武侠题材适配能力 → 荒原光爆翼影过渡至玄幻打斗场景 → 持双剑白衣仙子展开光翼突进展现玄幻打斗 → 黑红重甲机甲与敏捷战士空中缠斗展现机甲场景 → 云端黑月前暗影触须爆发展示超能力打斗</td></tr><tr><td>34.5–36.7s</td><td>#50–#52</td><td>给结论</td><td>双强极速对撞引爆环形冲击波收束速度感 → 吞没天地的白光大爆炸呈现极致力道重量感 → 耀眼烈日爆炸定格强化最终视觉冲击力</td></tr><tr><td>36.7–39.9s</td><td>#53–#56</td><td>引导行动</td><td>少女手持法扇配Skill贴纸开始引导转化 → 白狮巨兽正面低伏伴随345互动口令引导 → 巨兽仰望天际圆环法阵承接结尾口令 → 燃烧古建与天际白环收尾弹出自己研究</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s4'><h2>分镜表</h2>
+<div class='tw'><table><thead><tr><th>#</th><th>截图</th><th>时间</th><th>在讲什么</th><th>画面</th><th>运镜</th><th>制作方式</th></tr></thead><tbody><tr><td>1</td><td><img src="shots/shot_001_first.jpg" alt="#1" loading="lazy"></td><td>0:00.0 · 0.7s</td><td>抓注意：以高燃奇幻施法画面开场抓住注意力</td><td>白发银甲少女（角色A）立于发光法阵中央抬手施法，镜头平稳后拉展现光效粒子</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>2</td><td><img src="shots/shot_002_first.jpg" alt="#2" loading="lazy"></td><td>0:00.7 · 0.6s</td><td>抓注意：用白发少女切巨兽展现顶级奇幻动作题材</td><td>白发少女在金色光环特写中闪切至燃火中式古建上方的咆哮白色角狮（角色B）</td><td>手持晃动</td><td>AI 生成视频</td></tr><tr><td>3</td><td><img src="shots/shot_003_first.jpg" alt="#3" loading="lazy"></td><td>0:01.3 · 0.1s</td><td>抓注意：白狮巨兽特写定格强化视觉压迫感</td><td>燃火古建屋檐上白狮巨兽张口咆哮特写，四周火星飞溅</td><td>固定</td><td>AI 生成视频</td></tr><tr><td>4</td><td><img src="shots/shot_004_first.jpg" alt="#4" loading="lazy"></td><td>0:01.4 · 0.8s</td><td>交代背景：山崖古亭奇幻对战镜头引出本期主题</td><td>山崖中式古亭旁白狮凌空扑击悬停光环中的白发少女，镜头轻度后拉</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>5</td><td><img src="shots/shot_005_first.jpg" alt="#5" loading="lazy"></td><td>0:02.2 · 0.5s</td><td>交代背景：角色转身亮出法器引入冲击力设计概念</td><td>白发少女侧身回眸展露金色法扇与粒子火光，镜头前推</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>6</td><td><img src="shots/shot_006_first.jpg" alt="#6" loading="lazy"></td><td>0:02.7 · 1.1s</td><td>交代背景：金色华丽羽扇特写点出Impact Design主题</td><td>白发少女展开金色雕花羽扇特写，光斑闪烁</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>7</td><td><img src="shots/shot_007_first.jpg" alt="#7" loading="lazy"></td><td>0:03.8 · 0.6s</td><td>给证据：展示高冲击力的正面AI打斗对撞案例</td><td>白狮巨兽与白发少女贴身释放光波激烈对撞，镜头外拉</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>8</td><td><img src="shots/shot_008_first.jpg" alt="#8" loading="lazy"></td><td>0:04.4 · 1.2s</td><td>给证据：近距交锋拉出全景光柱体现流畅视觉冲击</td><td>高能对撞爆发后切为悬崖与天际光柱冲天</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>9</td><td><img src="shots/shot_009_first.jpg" alt="#9" loading="lazy"></td><td>0:05.6 · 1.0s</td><td>给证据：天际巨大漩涡光环延续高燃视觉奇观</td><td>山谷火光上方出现巨大环形云层漩涡，镜头持续拉远</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>10</td><td><img src="shots/shot_010_first.jpg" alt="#10" loading="lazy"></td><td>0:06.6 · 0.2s</td><td>给证据：反例1：暗调古代骑兵挥刀缺乏冲击反馈</td><td>古代铠甲骑兵（群像）夜间挥刀劈砍前方士兵，虽有刀光但停顿反馈弱</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>11</td><td><img src="shots/shot_011_first.jpg" alt="#11" loading="lazy"></td><td>0:06.7 · 0.3s</td><td>给证据：反例2：骑兵冲锋击倒步兵但体感发飘</td><td>骑兵队列冲过战场将步兵撞倒，画面平缓推近</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>12</td><td><img src="shots/shot_012_first.jpg" alt="#12" loading="lazy"></td><td>0:07.0 · 0.4s</td><td>给证据：反例3：堆砌刀光粒子仍缺乏真实打击感</td><td>骑兵挥动长戟劈砍出长条光效，地面步兵翻滚</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>13</td><td><img src="shots/shot_013_first.jpg" alt="#13" loading="lazy"></td><td>0:07.4 · 1.3s</td><td>给证据：反例4：战马交错与步兵冲锋场面混乱无重心</td><td>先现两骑对冲，随后切为沙场众步兵举矛正向冲锋，镜头拉远</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>14</td><td><img src="shots/shot_014_first.jpg" alt="#14" loading="lazy"></td><td>0:08.7 · 0.3s</td><td>给证据：反例5：步兵被震飞但命中反馈软绵</td><td>沙场上一名步兵凌空翻飞扬起大片黄沙</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>15</td><td><img src="shots/shot_015_first.jpg" alt="#15" loading="lazy"></td><td>0:09.0 · 0.4s</td><td>给证据：反例6：骑马武将僵硬前冲缺少重量感</td><td>头戴红缨铠甲武将骑黑马持矛冲锋，背景灰暗战阵</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>16</td><td><img src="shots/shot_016_first.jpg" alt="#16" loading="lazy"></td><td>0:09.4 · 0.3s</td><td>给证据：反例7：骑兵与步兵直挺对刺毫无撞击张力</td><td>骑兵与右侧持矛步兵硬直交锋，兵器相交无火花震动</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>17</td><td><img src="shots/shot_017_first.jpg" alt="#17" loading="lazy"></td><td>0:09.7 · 0.4s</td><td>转折：转折点出核心差距：巨兽降临石桥重压感</td><td>阴云下石拱桥后巨型白狮兽探身现身，桥下火光熊熊</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>18</td><td><img src="shots/shot_018_first.jpg" alt="#18" loading="lazy"></td><td>0:10.1 · 0.3s</td><td>转折：巨兽巨爪下压对比展示体量压迫与差距</td><td>巨大白狮兽伸出巨爪压向悬崖窄木台上的白衣小人</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>19</td><td><img src="shots/shot_019_first.jpg" alt="#19" loading="lazy"></td><td>0:10.4 · 0.1s</td><td>补信息：巨爪按压瞬间的定格压迫特写</td><td>白狮巨爪将白衣少女死死按在木台上（画面短暂停留形成定格感）</td><td>固定</td><td>代码/模板渲染</td></tr><tr><td>20</td><td><img src="shots/shot_020_first.jpg" alt="#20" loading="lazy"></td><td>0:10.5 · 0.3s</td><td>补信息：强光尘爆中少女反击的冲击前兆</td><td>白雾强光中巨兽与少女高速冲撞形成白雾冲击波</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>21</td><td><img src="shots/shot_021_first.jpg" alt="#21" loading="lazy"></td><td>0:10.8 · 0.8s</td><td>补信息：暗夜火光巨兽逼近展示冲击力设计铺垫</td><td>暗夜火光映照下白狮低吼逼近并现出巨大兽爪剪影</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>22</td><td><img src="shots/shot_022_first.jpg" alt="#22" loading="lazy"></td><td>0:11.6 · 0.8s</td><td>补信息：炽烈火焰漩涡高速聚能表现力量汇聚</td><td>白狮被橙红色巨大火焰气旋紧紧包裹旋转</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>23</td><td><img src="shots/shot_023_first.jpg" alt="#23" loading="lazy"></td><td>0:12.4 · 0.4s</td><td>补信息：少女在火浪漩涡中高速旋身展开反击</td><td>白发少女于橙白双色漩涡中心旋转蓄力，镜头大幅后拉</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>24</td><td><img src="shots/shot_024_first.jpg" alt="#24" loading="lazy"></td><td>0:12.9 · 0.4s</td><td>补信息：华丽羽扇银光爆闪对应攻击力度等级判断</td><td>镶钻银金天鹅羽扇特写绽放炫目光芒，火星四射</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>25</td><td><img src="shots/shot_025_first.jpg" alt="#25" loading="lazy"></td><td>0:13.2 · 0.4s</td><td>补信息：角魔爆发交叉光束演示不同等级碰撞匹配</td><td>带角魔兽立于废墟高台引爆十字形橙金光束冲击波</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>26</td><td><img src="shots/shot_026_first.jpg" alt="#26" loading="lazy"></td><td>0:13.6 · 0.3s</td><td>补信息：魔兽冲击波升级为耀眼蓝白十字光爆</td><td>同场景高台魔兽周围爆发更强烈的紫蓝白色十字激光</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>27</td><td><img src="shots/shot_027_first.jpg" alt="#27" loading="lazy"></td><td>0:13.9 · 1.2s</td><td>补信息：交叉光爆瞬间炸裂为漫天熔岩碎屑反馈</td><td>极亮白十字光爆后硬切为全屏迸溅的炽热橙红火星与碎片</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>28</td><td><img src="shots/shot_028_first.jpg" alt="#28" loading="lazy"></td><td>0:15.1 · 0.4s</td><td>给证据：白发少女持光盾硬撼白狮展现冲击帧</td><td>白发少女左手举起金色半月光盾抵住狂扑的白狮巨兽</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>29</td><td><img src="shots/shot_029_first.jpg" alt="#29" loading="lazy"></td><td>0:15.5 · 0.3s</td><td>补信息：碰撞光环定格呈现典型命中停顿效果</td><td>少女与白狮交锋点维持金色强光弧与定格气浪</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>30</td><td><img src="shots/shot_030_first.jpg" alt="#30" loading="lazy"></td><td>0:15.8 · 0.6s</td><td>补信息：白狮受击甩头喷吐蓝白寒焰强化受击反馈</td><td>蓝白冰晶光芒笼罩下白狮巨兽向左侧怒吼甩头</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>31</td><td><img src="shots/shot_031_first.jpg" alt="#31" loading="lazy"></td><td>0:16.4 · 0.5s</td><td>补信息：少女飞身斩落垂直光柱演示精准打击轨迹</td><td>白发少女凌空飞跃挥出金色光剑竖直劈向巨型白狮</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>32</td><td><img src="shots/shot_032_first.jpg" alt="#32" loading="lazy"></td><td>0:16.9 · 0.2s</td><td>补信息：白狮被击中瞬间仰头嘶吼配合镜头震动</td><td>白狮巨兽被斩中后向后仰头张口嘶吼，画面震颤</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>33</td><td><img src="shots/shot_033_first.jpg" alt="#33" loading="lazy"></td><td>0:17.1 · 0.2s</td><td>补信息：正面咆哮白狮配红色闪电放大终结重击感</td><td>白狮巨兽正面咆哮冲向镜头，四周红色闪电炸裂</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>34</td><td><img src="shots/shot_034_first.jpg" alt="#34" loading="lazy"></td><td>0:17.3 · 1.6s</td><td>补信息：闪电咆哮后接地面裂纹火焰飞溅强化余震</td><td>从咆哮白狮切为暗黑大地裂开橙红火纹并喷涌火星</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>35</td><td><img src="shots/shot_035_first.jpg" alt="#35" loading="lazy"></td><td>0:18.9 · 1.5s</td><td>转折：废墟圣女现身随后切入提示词弹窗界面</td><td>废墟黑云下白发少女展开双翼站立，随即暗色输入框弹窗从下方切入</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>36</td><td><img src="shots/shot_036_first.jpg" alt="#36" loading="lazy"></td><td>0:20.4 · 0.9s</td><td>给结论：清晰展示分格碰撞提示词输入框弹窗全文</td><td>暗夜燃火背景上叠加深色AI对话弹窗，完整显示分级碰撞与复合运镜提示词原文</td><td>固定</td><td>AI 生成视频</td></tr><tr><td>37</td><td><img src="shots/shot_037_first.jpg" alt="#37" loading="lazy"></td><td>0:21.3 · 1.0s</td><td>补信息：黑衣剑士废墟疾冲演示Time Remapping速度感</td><td>黑衣白发/黑发剑士（角色C）持长剑在阳光废墟神殿中低身高速前冲</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>38</td><td><img src="shots/shot_038_first.jpg" alt="#38" loading="lazy"></td><td>0:22.3 · 1.0s</td><td>补信息：高速刺击瞬间变速定格突显时间重映射节奏</td><td>黑衣剑士横剑突刺向右侧白衣对手，剑尖交汇瞬间爆发白金光爆</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>39</td><td><img src="shots/shot_039_first.jpg" alt="#39" loading="lazy"></td><td>0:23.3 · 0.7s</td><td>补信息：模糊转场过渡到分层视觉特效演示</td><td>漫天灰白烟尘掠过镜头后黑衣剑士再度显露身影</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>40</td><td><img src="shots/shot_040_first.jpg" alt="#40" loading="lazy"></td><td>0:23.9 · 1.5s</td><td>补信息：黑衣剑士腾空挥出漆黑水墨能量刀光演示Layered VFX</td><td>蓝天白云古堡废墟背景中，黑衣剑士腾空360度挥出浓烈黑紫粒子能量斩波</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>41</td><td><img src="shots/shot_041_first.jpg" alt="#41" loading="lazy"></td><td>0:25.5 · 0.2s</td><td>补信息：橙红斩击拖影体现高速交锋的动作连贯性</td><td>暗影剪影般的黑衣剑士拖出炽热橙光长弧横掠神殿废墟</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>42</td><td><img src="shots/shot_042_first.jpg" alt="#42" loading="lazy"></td><td>0:25.7 · 1.2s</td><td>补信息：蓝色曳光穿梭拱门保持连续高速战斗动感</td><td>黑衣剑士伴随深蓝黑能量拖尾在白色废墟拱门群前高速掠过</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>43</td><td><img src="shots/shot_043_first.jpg" alt="#43" loading="lazy"></td><td>0:26.8 · 1.1s</td><td>补信息：遗迹拱门中央爆裂烟火后双方重新拉锯</td><td>神殿拱门前爆发出橙黄粉尘烟云，随后剑士跃至空中与右方对手对峙</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>44</td><td><img src="shots/shot_044_first.jpg" alt="#44" loading="lazy"></td><td>0:28.0 · 3.1s</td><td>补信息：云端对峙特效随力度节奏逐层叠加上升</td><td>晴空云海高塔间黑衣剑士与白衣发光少女凌空对峙，剑士周身先泛金纹后聚起能量爆发</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr><tr><td>45</td><td><img src="shots/shot_045_first.jpg" alt="#45" loading="lazy"></td><td>0:31.0 · 0.7s</td><td>给证据：雾气竹林古装交剑展示武侠题材适配能力</td><td>幽蓝雾气竹林中黑衣与灰袍两位古装剑客挥剑格挡交锋</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>46</td><td><img src="shots/shot_046_first.jpg" alt="#46" loading="lazy"></td><td>0:31.8 · 0.1s</td><td>给证据：荒原光爆翼影过渡至玄幻打斗场景</td><td>橙红夕阳荒原上白衣身影前方炸开巨大双翼状尘土能量光柱</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>47</td><td><img src="shots/shot_047_first.jpg" alt="#47" loading="lazy"></td><td>0:31.9 · 0.4s</td><td>给证据：持双剑白衣仙子展开光翼突进展现玄幻打斗</td><td>白衣双剑女战士在耀眼光辉中展开白色羽翼高速突刺</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>48</td><td><img src="shots/shot_048_first.jpg" alt="#48" loading="lazy"></td><td>0:32.3 · 0.6s</td><td>给证据：黑红重甲机甲与敏捷战士空中缠斗展现机甲场景</td><td>黑红重型机甲喷射橘红尾焰与白发机械战甲战士近距离拼杀爆火花</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>49</td><td><img src="shots/shot_049_first.jpg" alt="#49" loading="lazy"></td><td>0:32.9 · 1.6s</td><td>给证据：云端黑月前暗影触须爆发展示超能力打斗</td><td>巨型满月云海前黑衣战士周身爆出狂乱黑紫触须向对面白衣少女袭去</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>50</td><td><img src="shots/shot_050_first.jpg" alt="#50" loading="lazy"></td><td>0:34.5 · 1.0s</td><td>给结论：双强极速对撞引爆环形冲击波收束速度感</td><td>巨月高塔背景下黑白双方化作流光在中心猛烈对撞引爆圆环气浪</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>51</td><td><img src="shots/shot_051_first.jpg" alt="#51" loading="lazy"></td><td>0:35.5 · 0.5s</td><td>给结论：吞没天地的白光大爆炸呈现极致力道重量感</td><td>高塔云海间爆发太阳般耀眼的球状白金核爆级强光</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>52</td><td><img src="shots/shot_052_first.jpg" alt="#52" loading="lazy"></td><td>0:36.0 · 0.7s</td><td>给结论：耀眼烈日爆炸定格强化最终视觉冲击力</td><td>神殿高塔上方炸开如太阳般的橙金烈焰光球并贯穿云霄</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>53</td><td><img src="shots/shot_053_first.jpg" alt="#53" loading="lazy"></td><td>0:36.7 · 1.4s</td><td>引导行动：少女手持法扇配Skill贴纸开始引导转化</td><td>白发少女持金扇侧立熔岩火海中，左下角弹出白色方底紫色M图标「打斗SKILL」贴纸</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>54</td><td><img src="shots/shot_054_first.jpg" alt="#54" loading="lazy"></td><td>0:38.1 · 0.6s</td><td>引导行动：白狮巨兽正面低伏伴随345互动口令引导</td><td>白色角狮巨兽正面伏地怒视镜头并飞溅碎石，左下角常驻M贴纸与345字样</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>55</td><td><img src="shots/shot_055_first.jpg" alt="#55" loading="lazy"></td><td>0:38.7 · 0.3s</td><td>引导行动：巨兽仰望天际圆环法阵承接结尾口令</td><td>高台建筑旁白狮跃起背对镜头望向天空发光白环与漩涡，常驻M贴纸与345</td><td>平滑运镜</td><td>AI 生成视频</td></tr><tr><td>56</td><td><img src="shots/shot_056_first.jpg" alt="#56" loading="lazy"></td><td>0:39.0 · 0.9s</td><td>引导行动：燃烧古建与天际白环收尾弹出自己研究</td><td>巨型白色角狮在火光古建间回首咆哮仰望天空大漩涡，底部显示「自己研究」结束全片</td><td>固定（主体在动）</td><td>AI 生成视频</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s5'><h2>角色、场景与道具</h2>
+<ul>
+<li><b>视觉风格</b>：无描边3D CG写实奇幻与高精度动作电影渲染风格（含少量写实武侠/硬表面科幻机甲示范），微粒火星、冰晶毛发与能量流体肌理丰富，冷灰阴天背景与炽热橙金/冰蓝光效高反差碰撞，伴随明显大光圈散景光斑Bokeh、高速运动模糊及高光辉光Bloom</li>
+</ul>
+<div class='tw'><table><thead><tr><th>编号</th><th>称呼</th><th>类型</th><th>外观</th><th>作用</th><th>声音</th><th>出场</th></tr></thead><tbody><tr><td>A</td><td>白发银甲少女</td><td>卡通形象</td><td>银白色长发及腰、精致冷艳3D CG面容，身着白金雕花轻甲与飘逸白纱长裙，常持华丽银金雕花羽扇或金色光剑/光盾，有时展开洁白圣翼</td><td>正例奇幻施法与高冲击对抗主力角色</td><td>—</td><td>#1、#2、#4–#7、#18–#20、#23、#28、#29、#31、#35、#44、#47、#49、#50、#53</td></tr><tr><td>B</td><td>冰晶白狮巨兽</td><td>卡通形象</td><td>体型庞大的白色猛狮巨兽，头生双歧古树状巨角，颈背覆盖冰晶与银白浓密鬃毛，双眼锐利金黄，嘶吼时带有寒雾、碎石与闪电特效</td><td>史诗级Boss压迫感与受击震动反馈演示角色</td><td>—</td><td>#2–#4、#7、#17–#22、#28–#33、#54–#56</td></tr><tr><td>C</td><td>黑衣剑士</td><td>卡通形象</td><td>身着修身暗黑长袍与束腕战衣的东方青年剑士，手持修长单手剑，行动迅捷可迸发黑紫水墨或蓝白高速斩击尾迹</td><td>Time Remapping时间重映射与Layered VFX分层特效演示主角</td><td>—</td><td>#37–#44、#49、#50</td></tr><tr><td>D</td><td>古代战场骑兵与步兵</td><td>真人</td><td>写实古代冷兵器战甲士兵，黑红扎甲、红缨头盔，骑黑马持长枪大刀在沙场厮杀</td><td>反例对照组（特效堆叠但缺乏打击感）</td><td>—</td><td>#10–#16</td></tr></tbody></table></div>
+<ul>
+<li>角色一致性：白发银甲少女、冰晶白狮巨兽、黑衣剑士、古代战场骑兵与步兵 跨多个镜头出场，复刻时需先固定基准图并在后续镜头用图生图/参考图锁住外观</li>
+</ul>
+<p><b>场景</b></p>
+<div class='tw'><table><thead><tr><th>场景</th><th>地点</th><th>时间</th><th>布景 / 光线</th><th>镜头</th></tr></thead><tbody><tr><td>S1</td><td>末日熔岩与石桥废墟高台</td><td>阴云暗夜伴冲天火光</td><td>焦黑岩石悬崖、中式古建飞檐与石拱桥，天空密布冷灰厚云或能量漩涡，地面熔岩裂纹火星翻涌</td><td>#2–#4、#7–#9、#17、#18、#21、#25–#36、#53–#56</td></tr><tr><td>S2</td><td>古代黄沙战场</td><td>灰暗阴天</td><td>漫天尘土与阴沉草坡荒原，缺乏环境光影联动</td><td>#10–#16</td></tr><tr><td>S3</td><td>晴空废墟神殿与云海高塔</td><td>晴朗白昼/巨月高悬</td><td>破损的白色古典大理石拱门神殿、悬浮云海、奇幻水晶高塔与天际巨月</td><td>#37–#44、#49–#52</td></tr></tbody></table></div>
+<p><b>道具 / 商品 / Logo</b></p>
+<ul>
+<li>银金天鹅雕花羽扇（镜头 #5、#6、#24、#53）：角色A核心法器，镶嵌璀璨宝石，挥动时迸发金光粒子</li>
+<li>「打斗SKILL」紫色M图标贴纸（镜头 #53–#56）：后期叠加在左下角的白色圆角文档贴纸（带紫色M标与「打斗SKILL」字样），用于结尾引导</li>
+</ul>
+</section>
+<section class='card' id='s6'><h2>剪辑包装层（字幕 / 花字 / 贴纸 / 音效卡点）</h2>
+<ul>
+<li>字幕 12 句（中部/底部，最多 1 行）：白字、黑描边、关键词黄色高亮、字高 10.0%；入场：直接出现×6、淡入×4、逐字出现×1、滑入×1</li>
+<li>花字 12 处（字号大、蓝色字、黄色字、弹出入场、橙色字、多色/渐变、红色字、青色字）：「AI打斗流畅」、「匹配」、「保持连贯」、「逐层爆发」、「武侠」、「玄幻」等</li>
+<li>标题 7 处：「一天拆解一」、「Impact」、「Desig」、「冲剧」、「Impact」、「D」等</li>
+<li>文字标注 15 处（其中 5 个跟着物体移动）：「223」、「核心差距：」、「玫击力庐」、「冲击帧 命中停顿」、「冲击帧 命中停顿 镜头震动」、「页」等</li>
+<li>贴纸/动图 深色AI提示词输入框UI弹窗（含完整分级碰撞与复合运镜提示词文案及Skill/模板/设置按钮栏） 1 处、白色圆角方形底紫色M图标文档贴纸（底部标注「打斗SKILL」） 1 处</li>
+<li>可能的音效卡点（信号候选，待确认）：花字出现 9 处、字幕出现 6 处、文字标注出现 6 处、切镜 4 处、标题出现 1 处、贴纸出现 1 处</li>
+<li>按台词定位 3 处（换文案时跟着这句话走，不按原秒数放）：花字「匹配」 → 「它可以根据」开始后 1.0s、深色AI提示词输入框UI弹窗（含完整分级碰撞与复 → 「强化每一次攻击的速度感和重量感」说完后 0.6s、花字「保持连贯」 → 「让动作在高速交锋中」说完后 0.4s</li>
+<li>常驻图层 4 个（跨切镜不变，复刻时整段叠一次，不进逐镜生成）：文字标注「核心差距：」 9.5–12.4s、文字标注「分层视觉特效」 23.5–25.5s、白色圆角方形底紫色M图标文档贴纸（底部标注「打斗 37.5–39.9s、文字标注「打斗SKILL」 37.8–39.9s</li>
+</ul>
+<details class="ref"><summary>文字时间轴（46 条）</summary>
+<div class='tw'><table><thead><tr><th>时间</th><th>类型</th><th>文字</th><th>样式</th><th>入场 / 出场</th><th>音效</th></tr></thead><tbody><tr><td>0.50–1.20s</td><td>标题</td><td>一天拆解一</td><td>白字、白描边、字高 23.1%（约 133px）</td><td>逐字 / 淡出</td><td>—</td></tr><tr><td>1.90–2.20s</td><td>文字标注</td><td>223</td><td>灰字、关键词灰色高亮、字高 13.5%（约 78px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>标题</td><td>Impact</td><td>红字、白描边、关键词灰色高亮、字高 25.7%（约 148px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>2.50–2.60s</td><td>标题</td><td>Desig</td><td>白字、红描边、字高 24.6%（约 142px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>标题</td><td>冲剧</td><td>灰字、关键词白色高亮、字高 16.5%（约 95px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>4.00–5.60s</td><td>字幕</td><td>别人做的</td><td>白字、黑描边、字高 11.3%（约 65px）</td><td>淡入 / 直接消失</td><td>—</td></tr><tr><td>4.40–5.60s</td><td>花字</td><td>AI打斗流畅</td><td>蓝字、黑描边、蓝底框、字高 16.5%（约 95px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>5.50–6.70s</td><td>字幕</td><td>又有视觉冲击力</td><td>黄字、黑描边、字高 10.9%（约 63px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>6.90–8.70s</td><td>字幕</td><td>你生成的人物就算特效堆满了屏幕</td><td>黄字、棕描边、关键词白色高亮、字高 8.3%（约 48px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>8.50–9.50s</td><td>字幕</td><td>依旧没有打击感</td><td>黄字、棕描边、关键词黑色高亮、字高 16.0%（约 92px）</td><td>淡入 / 直接消失（中途有弹跳/变色）</td><td>—</td></tr><tr><td>9.50–12.40s</td><td>文字标注·跟随物体</td><td>核心差距：</td><td>白字、黑描边、字高 12.9%（约 74px）</td><td>逐字 / 直接消失</td><td>—</td></tr><tr><td>10.50–10.60s</td><td>标题</td><td>Impact</td><td>橙字、黑描边、字高 14.8%（约 85px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>10.50–10.60s</td><td>标题</td><td>D</td><td>橙字、黑描边、关键词灰色高亮、字高 13.4%（约 77px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>10.50–12.40s</td><td>标题</td><td>冲击力设计</td><td>白字、黑描边、字高 13.6%（约 79px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>12.50–15.10s</td><td>字幕</td><td>它可以根据</td><td>白字、黑描边、字高 9.4%（约 54px）</td><td>逐字 / 直接消失（中途有弹跳/变色）</td><td>—</td></tr><tr><td>13.00–14.60s</td><td>文字标注</td><td>玫击力庐</td><td>黑字、蓝描边、关键词黄色高亮、字高 11.2%（约 65px）</td><td>淡入 / 直接消失</td><td>—</td></tr><tr><td>13.50–14.60s</td><td>花字</td><td>匹配</td><td>黄字、黑描边、字高 14.1%（约 81px）</td><td>弹出</td><td>pop</td></tr><tr><td>14.00–15.10s</td><td>字幕</td><td>不同等级的碰撞反馈</td><td>白字、字高 10.7%（约 62px）</td><td>滑入 / 直接消失</td><td>pop</td></tr><tr><td>15.50–16.60s</td><td>文字标注·跟随物体</td><td>冲击帧 ⏎ 命中停顿</td><td>黄字、黑描边、字高 12.2%（约 70px）</td><td>逐字 / 滑出（中途有弹跳/变色）</td><td>—</td></tr><tr><td>17.00–17.60s</td><td>文字标注</td><td>冲击帧 ⏎ 命中停顿 ⏎ 镜头震动</td><td>黄字、黑描边、字高 12.5%（约 72px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>17.50–19.80s</td><td>字幕</td><td>强化每一次攻击的速度感和重量感</td><td>白字、黑描边、关键词橙色高亮、字高 8.0%（约 46px）</td><td>淡入 / 淡出</td><td>—</td></tr><tr><td>20.00–20.10s</td><td>文字标注</td><td>页</td><td>灰字、字高 4.2%（约 24px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>20.00–21.10s</td><td>文字标注·跟随物体</td><td>提示词</td><td>红字、黑描边、字高 8.8%（约 51px）</td><td>滑入 / 直接消失（中途有弹跳/变色）</td><td>—</td></tr><tr><td>21.50–23.10s</td><td>文字标注·跟随物体</td><td>Remanping</td><td>白字、黑描边、黑底框、字高 11.0%（约 63px）</td><td>直接出现 / 淡出（中途有弹跳/变色）</td><td>hit</td></tr><tr><td>22.00–23.10s</td><td>文字标注</td><td>Time</td><td>白字、黑描边、字高 12.8%（约 74px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>22.00–23.10s</td><td>文字标注</td><td>时间重映射</td><td>蓝字、字高 11.8%（约 68px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>23.50–25.20s</td><td>文字标注·跟随物体</td><td>Lavered VFX ⏎ 分层视觉特效</td><td>白字、黑描边、字高 13.7%（约 79px）</td><td>逐字 / 淡出</td><td>—</td></tr><tr><td>23.50–25.50s</td><td>文字标注</td><td>分层视觉特效</td><td>黑字、蓝描边、字高 12.7%（约 73px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>25.50–26.60s</td><td>字幕</td><td>让动作在高速交锋中</td><td>白字、关键词红色高亮、字高 14.6%（约 84px）</td><td>直接出现 / 直接消失</td><td>whoosh</td></tr><tr><td>27.00–27.10s</td><td>花字</td><td>保持连贯</td><td>橙字、黄描边、关键词橙色高亮、字高 12.5%（约 72px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>27.90–29.70s</td><td>字幕</td><td>让特效随着攻击的力度和节奏</td><td>白字、关键词黄色高亮、字高 8.5%（约 49px）</td><td>直接出现 / 直接消失</td><td>pop、pop</td></tr><tr><td>30.00–30.10s</td><td>花字</td><td>逐层爆发</td><td>红字、黄描边、关键词蓝色高亮、字高 22.2%（约 128px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>31.00–31.10s</td><td>花字</td><td>武侠</td><td>青字、黑描边、字高 17.7%（约 102px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>31.90–32.30s</td><td>花字</td><td>玄幻</td><td>白字、灰描边、字高 13.4%（约 77px）</td><td>直接出现 / 直接消失</td><td>hit</td></tr><tr><td>32.50–32.60s</td><td>花字</td><td>机甲</td><td>白字、黑描边、字高 14.4%（约 83px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>33.00–33.20s</td><td>花字</td><td>超能力打斗</td><td>白字、黑描边、字高 13.2%（约 76px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>33.30–33.70s</td><td>文字标注</td><td>承</td><td>灰字、黑描边、字高 29.0%（约 167px）</td><td>淡入 / 直接消失</td><td>pop</td></tr><tr><td>34.50–35.40s</td><td>字幕</td><td>海一次交锋</td><td>红字、黑描边、关键词黄色高亮、字高 24.3%（约 140px）</td><td>淡入 / 直接消失</td><td>ding</td></tr><tr><td>35.00–35.40s</td><td>花字</td><td>都有速度</td><td>黄字、黑描边、字高 12.0%（约 69px）</td><td>直接出现 / 直接消失</td><td>pop</td></tr><tr><td>35.50–35.60s</td><td>花字</td><td>有重量</td><td>黄字、黑描边、字高 13.7%（约 79px）</td><td>直接出现 / 直接消失</td><td>—</td></tr><tr><td>36.00–36.70s</td><td>花字</td><td>有视觉冲击力</td><td>黄字、黑描边、字高 12.5%（约 72px）</td><td>淡入 / 直接消失</td><td>whoosh</td></tr><tr><td>36.80–38.40s</td><td>字幕</td><td>我已经把这些知识打包成5kill了</td><td>白字、黑描边、关键词黄色高亮、字高 7.3%（约 42px）</td><td>直接出现 / 缩小消失</td><td>pop</td></tr><tr><td>37.50–37.60s</td><td>文字标注</td><td>M</td><td>白字、字高 6.8%（约 39px）</td><td>直接出现 / 直接消失</td><td>ding</td></tr><tr><td>37.80–39.87s</td><td>文字标注</td><td>打斗SKILL</td><td>灰字、关键词黑色高亮、字高 2.4%（约 14px）</td><td>滑入</td><td>hit</td></tr><tr><td>38.50–39.60s</td><td>花字</td><td>345</td><td>白字、黑描边、字高 17.4%（约 100px）</td><td>淡入 / 直接消失</td><td>—</td></tr><tr><td>39.00–39.87s</td><td>字幕</td><td>自己研究</td><td>白字、黑描边、字高 9.0%（约 52px）</td><td>直接出现</td><td>—</td></tr></tbody></table></div>
+</details>
+<p><b>贴纸 / 动图 / 画中画</b></p>
+<div class='tw'><table><thead><tr><th>时间</th><th>类型</th><th>位置</th><th>动态</th><th>置信</th><th>截图</th></tr></thead><tbody><tr><td>20.37–21.27s</td><td>深色AI提示词输入框UI弹窗（含完整分级碰撞与复合运镜提示词文案及Skill/模板/设置按钮栏）</td><td>画面居中偏上</td><td>静止</td><td>confirmed</td><td>—</td></tr><tr><td>37.50–39.87s</td><td>白色圆角方形底紫色M图标文档贴纸（底部标注「打斗SKILL」）</td><td>画面左下角</td><td>静止</td><td>confirmed</td><td>—</td></tr></tbody></table></div>
+<div class='tw'><table><thead><tr><th>时间</th><th>元素</th><th>跟哪句台词</th></tr></thead><tbody><tr><td>13.50s</td><td>花字「匹配」</td><td>「它可以根据」开始后 1.0s</td></tr><tr><td>20.37s</td><td>深色AI提示词输入框UI弹窗（含完整分级碰撞与复</td><td>「强化每一次攻击的速度感和重量感」说完后 0.6s</td></tr><tr><td>27.00s</td><td>花字「保持连贯」</td><td>「让动作在高速交锋中」说完后 0.4s</td></tr></tbody></table></div>
+<ul>
+<li>复刻：字幕文件 <code>packaging/subtitles.srt</code> 可直接导入剪辑软件换成自己的话；带样式的字幕/花字版本在 <code>packaging/overlays.ass</code>；贴纸和动图去素材库找同款</li>
+</ul>
+</section>
+<section class='card' id='s7'><h2>声音</h2>
+<p><b>人声</b></p>
+<ul>
+<li>来源：TTS 配音</li>
+<li>复刻：TTS 配音：剪映「文本朗读」或其他配音工具，选相近的音色和语速</li>
+</ul>
+<p><b>音效</b>（28 处）</p>
+<details class="ref"><summary>全部 28 处音效</summary>
+<div class='tw'><table><thead><tr><th>时间</th><th>类型</th><th>描述</th><th>对应画面</th></tr></thead><tbody><tr><td>2.50s</td><td>pop</td><td>文字标注「Impact」出现</td><td>标题「Impact」出现</td></tr><tr><td>8.75s</td><td>ding</td><td>—</td><td>切镜</td></tr><tr><td>13.53s</td><td>pop</td><td>文字标注「匹配」出现</td><td>花字「匹配」出现</td></tr><tr><td>14.05s</td><td>pop</td><td>文字标注「不同等级的碰撞反馈」出现</td><td>字幕「不同等级的碰撞反馈」出现</td></tr><tr><td>15.13s</td><td>pop</td><td>—</td><td>切镜</td></tr><tr><td>16.95s</td><td>pop</td><td>文字标注「冲击帧 命中停顿 镜头震动」出现</td><td>文字标注「冲击帧 命中停顿 镜头震动」出现</td></tr><tr><td>20.36s</td><td>ding</td><td>—</td><td>深色AI提示词输入框UI弹窗（含完整分级碰撞与复合运镜提示词文案及Skill/模板/设置按钮栏）出现</td></tr><tr><td>20.82s</td><td>whoosh</td><td>—</td><td>文字标注「S」出现</td></tr><tr><td>21.13s</td><td>whoosh</td><td>文字标注「S」出现</td><td>切镜</td></tr><tr><td>21.63s</td><td>hit</td><td>—</td><td>文字标注「Remanping」出现</td></tr><tr><td>22.07s</td><td>pop</td><td>文字标注「Time」出现</td><td>文字标注「Time」出现</td></tr><tr><td>25.55s</td><td>whoosh</td><td>文字标注「让动作在高速交锋中」出现</td><td>字幕「让动作在高速交锋中」出现</td></tr><tr><td>27.03s</td><td>pop</td><td>文字标注「保持连贯」出现</td><td>花字「保持连贯」出现</td></tr><tr><td>27.76s</td><td>pop</td><td>—</td><td>字幕「让特效随着攻击的力度和节奏」出现</td></tr><tr><td>28.04s</td><td>pop</td><td>文字标注「让特效随着攻击的力度和节奏」出现</td><td>字幕「让特效随着攻击的力度和节奏」出现</td></tr><tr><td>29.92s</td><td>pop</td><td>文字标注「逐层爆发」出现</td><td>花字「逐层爆发」出现</td></tr><tr><td>31.14s</td><td>pop</td><td>文字标注「武侠」出现</td><td>花字「武侠」出现</td></tr><tr><td>32.01s</td><td>hit</td><td>—</td><td>花字「玄幻」出现</td></tr><tr><td>32.18s</td><td>whoosh</td><td>—</td><td>切镜</td></tr><tr><td>32.48s</td><td>pop</td><td>文字标注「机甲」出现</td><td>花字「机甲」出现</td></tr><tr><td>32.91s</td><td>pop</td><td>文字标注「超能力打斗」出现</td><td>花字「超能力打斗」出现</td></tr><tr><td>33.33s</td><td>pop</td><td>文字标注「承」出现</td><td>文字标注「承」出现</td></tr><tr><td>34.56s</td><td>ding</td><td>—</td><td>字幕「海一次交锋」出现</td></tr><tr><td>34.90s</td><td>pop</td><td>—</td><td>花字「都有速度」出现</td></tr><tr><td>35.97s</td><td>whoosh</td><td>—</td><td>花字「有视觉冲击力」出现</td></tr><tr><td>36.92s</td><td>pop</td><td>—</td><td>字幕「我已经把这些知识打包成5kill」出现</td></tr><tr><td>37.60s</td><td>ding</td><td>文字标注「M」出现</td><td>文字标注「M」出现</td></tr><tr><td>37.92s</td><td>hit</td><td>文字标注「打斗SKILL」出现</td><td>文字标注「打斗SKILL」出现</td></tr></tbody></table></div>
+</details>
+<ul>
+<li>复刻：到剪辑软件的音效库找同类音效，按时间点放</li>
+</ul>
+<details class="ref"><summary>声音的测量和判断依据</summary>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>响度 -14.1 dBFS，峰值 -3.4 dBFS</li>
+<li>声音跨切点连续，是后期整体铺的（切点处背景声变化 4.0dB，镜头内 3.4dB）</li>
+<li>人声占 40% 时长，基频约 176.4Hz</li>
+<li>人声来源：TTS 配音（TTS 配音 64%，真人录音 27%，AI 视频原生对白（随画面生成） 9%）</li>
+<ul>
+<li>人声和背景声跨切点连续：整条旁白是后期单独配上去的（TTS 或真人配音）</li>
+</ul>
+<li>音效来源：音效库/剪辑软件后期添加（音效库/剪辑软件后期添加 57%，AI 视频模型随画面生成（原生音频） 29%，实拍同期声 14%）</li>
+</ul>
+</details>
+</section>
+<section class='card' id='s8'><h2>不确定点</h2>
+<ul>
+<li>镜头 #19（10.4–10.5s）：工具判代码/模板渲染、看图复核判AI 生成视频，融合规则在 AI/实拍轴上跟了工具（评测校准）：请对照截图核实复核证据是否真的看得见</li>
+<li>镜头 #45（31.0–31.8s）：实拍 / 定格还是 AI 待确认：没有 AIGC 标识；24fps 源痕迹在 AI、定格动画、电影机拍摄里都会出现</li>
+<li>声音没有 AI 听过（复核只看了画面）：人声是真人还是 TTS 是按波形推断的；音效是从混音里按突然变响的点找的，人声的爆破音、配乐的鼓点也可能被算进去。可以在「声音」里试听分轨和每处音效核对</li>
+</ul>
+</section>
+<div class='part'><span>第二部分</span><h1>复刻方案</h1></div>
+<p>按 <b>MiniMax H3 / H3 Max</b> 排：单次 ≤15 秒，一次可出多个镜头，能吃参考视频（3 段，总长 ≤15 秒），参考图 ≤9 张，首尾帧，能直接出声。想用别的模型直接说，分段、时长和提示词会按那个模型重排。</p>
+<section class='card' id='s9'><h2>自己复刻：按这个顺序做</h2>
+<p>复刻的是做法和节奏，不是照抄画面：保留每一段在讲什么，换成自己的内容和素材。</p>
+<p>这条属于「AI 剧情短片」。按下面的顺序做，每步要的细节在后面对应的小节里。</p>
+<ol>
+<li><b>写内容</b>：照原片的 13 段顺序写自己的版本（叙事线在「内容与结构」）</li>
+<li><b>备素材</b>：跨多镜出场的角色各准备一张设定参考图锁住外观：白发银甲少女、冰晶白狮巨兽、黑衣剑士、古代战场骑兵与步兵</li>
+<li><b>AI 生成</b>：14 次生成（共 40 秒），每次连着出几个镜头。每个镜头给一张原片画面定构图（已擦掉字幕，在 <code>remake/refs/</code>），换进去的人、动物、商品各给一张参考图，提示词按镜头顺序写动作</li>
+<li><b>按模型改提示词</b>：每段的草稿已按 MiniMax H3 / H3 Max 的分镜、素材标签和声音字段排好；生成前对照它的提示词指南细化，也可以让 agent 按指南自动重写</li>
+<li><b>动效画面</b>：让 agent 出一版能改的工程，在它上面换文字和画面，不要从零写；第一版只是起点，和原片差在哪见「代码合成」</li>
+<li><b>配音</b>：原片是 TTS 配音；自己录或用 TTS 配</li>
+<li><b>剪辑</b>：按分镜表的顺序和时长剪，原片 56 个镜头、平均 0.7 秒一刀；4 处转场在「剪辑」</li>
+<li><b>字幕和花字</b>：字幕导入 <code>packaging/subtitles.srt</code> 换成自己的话，样式：白字、黑描边、关键词黄色高亮；花字 12 处、标题 7 处、贴纸/动图 2 处；时间和样式在「剪辑包装层」</li>
+<li><b>音效</b>：28 处，按「声音」里的时间点从音效库找同类的放上</li>
+<li><b>拼回对照</b>：做好的镜头交给 agent 拼回原时间线（没做的先用原片占位），出一条和原片并排的对比片</li>
+</ol>
+<h3>AI 生成</h3>
+<p><b>分 14 次生成，共 40 秒</b></p>
+<p>&gt; ⚠️ G1、G2、G3、G4、G5、G6、G7、G8、G9、G10、G11、G12、G13、G14 的提示词是工具草稿，已按 MiniMax H3 / H3 Max 的格式排好。生成前对照它的写法和同类优质提示词核对、改好，放进 <code>remake/prompts.json</code>；写好后让 agent 再检查一遍格式。</p>
+<ul>
+<li><b>生成方式</b>：关键帧参考，一次出多个镜头</li>
+</ul>
+<div class='tw'><table><thead><tr><th>段</th><th>镜头</th><th>时间</th><th>时长</th><th>要准备</th></tr></thead><tbody><tr><td>G1</td><td>#1–#4</td><td>0.0–2.2s</td><td>生成 4s，剪到 2.2s</td><td>参考图</td></tr><tr><td>G2</td><td>#5–#8</td><td>2.2–5.6s</td><td>生成 4s，剪到 3.4s</td><td>参考图</td></tr><tr><td>G3</td><td>#9–#12</td><td>5.6–7.4s</td><td>生成 4s，剪到 1.8s</td><td>参考图</td></tr><tr><td>G4</td><td>#13–#16</td><td>7.4–9.7s</td><td>生成 4s，剪到 2.3s</td><td>参考图</td></tr><tr><td>G5</td><td>#17、#18、#20</td><td>9.7–10.4s、10.5–10.8s</td><td>生成 4s，剪到 1.0s</td><td>参考图</td></tr><tr><td>G6</td><td>#21–#24</td><td>10.8–13.2s</td><td>生成 4s，剪到 2.5s</td><td>参考图</td></tr><tr><td>G7</td><td>#25–#28</td><td>13.2–15.5s</td><td>生成 4s，剪到 2.2s</td><td>参考图</td></tr><tr><td>G8</td><td>#29–#32</td><td>15.5–17.1s</td><td>生成 4s，剪到 1.6s</td><td>参考图</td></tr><tr><td>G9</td><td>#33–#36</td><td>17.1–21.3s</td><td>生成 5s，剪到 4.2s</td><td>参考图</td></tr><tr><td>G10</td><td>#37–#40</td><td>21.3–25.5s</td><td>生成 5s，剪到 4.2s</td><td>参考图</td></tr><tr><td>G11</td><td>#41–#44</td><td>25.5–31.0s</td><td>5.6s</td><td>参考图</td></tr><tr><td>G12</td><td>#45–#48</td><td>31.0–32.9s</td><td>生成 4s，剪到 1.9s</td><td>参考图</td></tr><tr><td>G13</td><td>#49–#52</td><td>32.9–36.7s</td><td>3.8s</td><td>参考图</td></tr><tr><td>G14</td><td>#53–#56</td><td>36.7–39.9s</td><td>生成 4s，剪到 3.1s</td><td>参考图</td></tr></tbody></table></div>
+<details class="ref"><summary>这样分段的原因</summary>
+<ul>
+<li>分组：连着的镜头尽量放进同一次生成，单次 ≤10 秒、≤4 个镜头；段太长时优先在换场景处切开</li>
+<li>输入：这个模型也能吃参考视频，这里用多张关键帧图：每个镜头给一张关键帧图定构图和外观，换进去的东西各给参考图</li>
+<li>声音：模型可以同时生成动作音效和环境声；口播建议单独 TTS 再混进去，方便改文案和卡时间</li>
+<li>包装层：生成镜头上的标题、文字标注、字幕、花字、贴纸属于后期包装，不写进提示词；原片参考上带着的已擦掉，生成后按「剪辑包装层」的时间轴叠回</li>
+</ul>
+</details>
+<details><summary>先做的图（55 张）</summary>
+<p>要换人、换物或改成逐镜图生视频时，按下表准备每个镜头的首帧图：</p>
+<div class='tw'><table><thead><tr><th>镜头</th><th>用途</th><th>怎么做</th><th>参考图</th><th>存成</th></tr></thead><tbody><tr><td>#1</td><td>首帧图</td><td>文生图（兼作后续镜头角色基准图）</td><td><code>shots/shot_001_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot001.png</code></td></tr><tr><td>#2</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_002_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot002.png</code></td></tr><tr><td>#3</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_003_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot003.png</code></td></tr><tr><td>#4</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_004_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot004.png</code></td></tr><tr><td>#5</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_005_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot005.png</code></td></tr><tr><td>#6</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_006_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot006.png</code></td></tr><tr><td>#7</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_007_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot007.png</code></td></tr><tr><td>#8</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_008_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot008.png</code></td></tr><tr><td>#9</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_009_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot009.png</code></td></tr><tr><td>#10</td><td>首帧图</td><td>文生图（兼作后续镜头角色基准图）</td><td><code>shots/shot_010_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot010.png</code></td></tr><tr><td>#11</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #10 生成的首帧基准图（锁 古代战场骑兵与步兵 外观服饰）；<code>shots/shot_011_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot011.png</code></td></tr><tr><td>#12</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #10 生成的首帧基准图（锁 古代战场骑兵与步兵 外观服饰）；<code>shots/shot_012_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot012.png</code></td></tr><tr><td>#13</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #10 生成的首帧基准图（锁 古代战场骑兵与步兵 外观服饰）；<code>shots/shot_013_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot013.png</code></td></tr><tr><td>#14</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #10 生成的首帧基准图（锁 古代战场骑兵与步兵 外观服饰）；<code>shots/shot_014_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot014.png</code></td></tr><tr><td>#15</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #10 生成的首帧基准图（锁 古代战场骑兵与步兵 外观服饰）；<code>shots/shot_015_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot015.png</code></td></tr><tr><td>#16</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #10 生成的首帧基准图（锁 古代战场骑兵与步兵 外观服饰）；<code>shots/shot_016_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot016.png</code></td></tr><tr><td>#17</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_017_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot017.png</code></td></tr><tr><td>#18</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_018_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot018.png</code></td></tr><tr><td>#20</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_020_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot020.png</code></td></tr><tr><td>#21</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_021_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot021.png</code></td></tr><tr><td>#22</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_022_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot022.png</code></td></tr><tr><td>#23</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_023_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot023.png</code></td></tr><tr><td>#24</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_024_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot024.png</code></td></tr><tr><td>#25</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_025_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot025.png</code></td></tr><tr><td>#26</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_026_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot026.png</code></td></tr><tr><td>#27</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_027_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot027.png</code></td></tr><tr><td>#28</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_028_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot028.png</code></td></tr><tr><td>#29</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_029_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot029.png</code></td></tr><tr><td>#30</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_030_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot030.png</code></td></tr><tr><td>#31</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_031_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot031.png</code></td></tr><tr><td>#32</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_032_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot032.png</code></td></tr><tr><td>#33</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_033_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot033.png</code></td></tr><tr><td>#34</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_034_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot034.png</code></td></tr><tr><td>#35</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_035_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot035.png</code></td></tr><tr><td>#36</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_036_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot036.png</code></td></tr><tr><td>#37</td><td>首帧图</td><td>文生图（兼作后续镜头角色基准图）</td><td><code>shots/shot_037_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot037.png</code></td></tr><tr><td>#38</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #37 生成的首帧基准图（锁 黑衣剑士 外观服饰）；<code>shots/shot_038_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot038.png</code></td></tr><tr><td>#39</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #37 生成的首帧基准图（锁 黑衣剑士 外观服饰）；<code>shots/shot_039_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot039.png</code></td></tr><tr><td>#40</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #37 生成的首帧基准图（锁 黑衣剑士 外观服饰）；<code>shots/shot_040_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot040.png</code></td></tr><tr><td>#41</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #37 生成的首帧基准图（锁 黑衣剑士 外观服饰）；<code>shots/shot_041_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot041.png</code></td></tr><tr><td>#42</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #37 生成的首帧基准图（锁 黑衣剑士 外观服饰）；<code>shots/shot_042_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot042.png</code></td></tr><tr><td>#43</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #37 生成的首帧基准图（锁 黑衣剑士 外观服饰）；<code>shots/shot_043_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot043.png</code></td></tr><tr><td>#44</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_044_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot044.png</code></td></tr><tr><td>#45</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_045_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot045.png</code></td></tr><tr><td>#46</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_046_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot046.png</code></td></tr><tr><td>#47</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_047_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot047.png</code></td></tr><tr><td>#48</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_048_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot048.png</code></td></tr><tr><td>#49</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_049_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot049.png</code></td></tr><tr><td>#50</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_050_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot050.png</code></td></tr><tr><td>#51</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_051_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot051.png</code></td></tr><tr><td>#52</td><td>首帧图</td><td>文生图（或垫原片首帧做构图参考图生图）</td><td><code>shots/shot_052_first.jpg</code>（原片首帧：构图与画风对照）</td><td><code>remake/redrawn/shot052.png</code></td></tr><tr><td>#53</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #1 生成的首帧基准图（锁 白发银甲少女 外观服饰）；<code>shots/shot_053_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot053.png</code></td></tr><tr><td>#54</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_054_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot054.png</code></td></tr><tr><td>#55</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_055_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot055.png</code></td></tr><tr><td>#56</td><td>首帧图</td><td>图生图 / 多图参考生图（锁角色外观）</td><td>镜头 #2 生成的首帧基准图（锁 冰晶白狮巨兽 外观服饰）；<code>shots/shot_056_first.jpg</code>（原片首帧：对照本镜景别与构图）</td><td><code>remake/redrawn/shot056.png</code></td></tr></tbody></table></div>
+<ul>
+<li><b>#1 首帧图（文生图（兼作后续镜头角色基准图））</b></li>
+<ul>
+<li>图片提示词：近景平视，白发银甲少女居画面中央正面微仰首，无描边3D CG光追硬表面与次表面散射渲染，金属甲胄雕花与柔和肤质细节丰富，高反差暖金光效与冷雾背景对比，边缘伴随柔焦辉光Bloom</li>
+</ul>
+<li><b>#2 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：近景特写转中全景，居中构图，3D CG写实奇幻渲染质感，兽毛与火焰火星微观肌理分明，冷蓝阴云与橙红火光强冷暖反差，前景火光带浅景深散景</li>
+</ul>
+<li><b>#3 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：正面近景特写，白狮居画面中上部，3D CG写实奇幻渲染，冰晶般毛发与角质纹理清晰，暗夜橙红火光底亮逆光，运动边缘微泛辉光</li>
+</ul>
+<li><b>#4 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：远景全景平视，白狮居左下方跃起、少女与光盾居右上方，3D CG渲染，岩石屋瓦与云雾质感细腻，冷灰阴天光影反差中等，大气透视明显</li>
+</ul>
+<li><b>#5 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：近景平视偏右，白发少女侧颜微仰，3D CG光追渲染，银白发丝纤毫毕现与丝绸衣褶柔和，背景冷灰云层与暖橙光点虚化形成柔和散景</li>
+</ul>
+<li><b>#6 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：面部与手中羽扇近景特写，3D CG写实级渲染，雕花金属羽毛与宝石晶莹剔透，暖金高光与暗调背景形成高反差，大光圈散景光斑显著</li>
+</ul>
+<li><b>#7 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：中近景平视双人对称构图，白狮居左咆哮、少女居右抵挡，3D CG写实奇幻渲染，毛发雪雾与光波材质细密，强背光与刺眼碰撞中心光反差极高</li>
+</ul>
+<li><b>#8 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：全景略仰拍，光柱居中贯通天地，3D CG渲染，熔岩火星与碎石流体细节丰富，黑夜暗调配炽白橙黄强曝光对比</li>
+</ul>
+<li><b>#9 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：大远景略仰拍对称构图，天空环形云涡居中，3D CG写实风格，云层体积感强、下方火海翻涌，冷灰天穹与底部橙焰反差鲜明</li>
+</ul>
+<li><b>#10 首帧图（文生图（兼作后续镜头角色基准图））</b></li>
+<ul>
+<li>图片提示词：中景略俯拍，黑红铠甲骑兵居左向前劈砍，写实CG/AI影视风，皮革金属铠甲磨损纹理可见，整体暗灰低反差照明，边缘轻微模糊</li>
+</ul>
+<li><b>#11 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #10 基准图完全一致的人物五官与服装：中全景平视，骑马武士居左上方、倒地步兵居右下，写实古代战场风格，泥土尘烟与铠甲暗沉，阴天漫射低对比度光影</li>
+</ul>
+<li><b>#12 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #10 基准图完全一致的人物五官与服装：中景平视，骑兵居画面中右挥戟，写实AI影视渲染，服饰厚重但光效浮于表面，暗灰阴天打光反差偏弱</li>
+</ul>
+<li><b>#13 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #10 基准图完全一致的人物五官与服装：中全景平视，沙场持矛武将居正中带领群兵前冲，写实战争风，飞扬尘土与金属盾牌质地粗糙，漫射灰暗色调</li>
+</ul>
+<li><b>#14 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #10 基准图完全一致的人物五官与服装：中全景微俯拍，凌空士兵居画面偏右，写实AI战争质感，烟雾浓重遮蔽细节，灰黄低饱和低反差光影</li>
+</ul>
+<li><b>#15 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #10 基准图完全一致的人物五官与服装：中近景平视偏左，武将勒马持矛向右，写实历史战将风格，铠甲质感较硬、人物神态微僵，阴天柔光漫射反差平淡</li>
+</ul>
+<li><b>#16 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #10 基准图完全一致的人物五官与服装：中景平视，左骑兵右步兵对峙，写实历史战甲风，金属兵器纹理略显平滑，低反差灰暗色调</li>
+</ul>
+<li><b>#17 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：远景正平视对称构图，巨兽居中矗立于石桥后方，3D CG史诗奇幻渲染，石桥砖石与巨兽毛发清晰，冷云与拱门下暖火反差强烈</li>
+</ul>
+<li><b>#18 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：中全景侧面平视，巨兽与巨爪占左上方、白衣女子居右下，3D CG渲染，毛发纤细与木岩材质逼真，暗背景强主光聚于爪部</li>
+</ul>
+<li><b>#20 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：近景动态构图，白雾与强光占据视野，3D CG渲染，半透明气流与粒子扩散丰富，高曝光白光反差</li>
+</ul>
+<li><b>#21 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：近景略仰拍，巨兽居上、下方火光漫天，3D CG暗调渲染，灰蓝烟雾与亮橙火星纹理分明，高反差冷暖碰撞</li>
+</ul>
+<li><b>#22 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：中景正视居中构图，火焰气旋环绕中心白狮，3D CG流体粒子渲染，火舌卷曲光影细腻，炽热高饱和橙红对比深邃暗角</li>
+</ul>
+<li><b>#23 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：近景转中景略俯视，少女居火焰旋涡中心，3D CG动画质感，白纱飞扬如流体丝带，强烈暖橙与冷白双色高反差</li>
+</ul>
+<li><b>#24 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：超近景特写，羽扇居中微偏左占满画面，3D CG写实硬表面与宝石折射渲染，金属雕花繁复晶莹，高光星芒与烈焰背景反差强烈</li>
+</ul>
+<li><b>#25 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：全景正仰拍，魔兽居中凌空爆发，3D CG奇幻大场面，金属碎片与尘浪体积感强，强金十字光刺穿阴暗苍穹</li>
+</ul>
+<li><b>#26 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：远景正面仰拍对称构图，魔兽居中心光点，3D CG渲染，高频放射状光线与气浪质感清晰，极高反差蓝白眩光</li>
+</ul>
+<li><b>#27 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：近景特写漫天火花碎片，3D CG粒子破碎模拟，火焰火星边缘锐利与暗灰岩屑混杂，超高反差暗底亮火</li>
+</ul>
+<li><b>#28 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：全景正面平视，少女居左、白狮居右呈力量对抗三角构图，3D CG写实奇幻风，崖石白狮毛发肌理生动，暖金碰撞点与冷灰岩石高反差</li>
+</ul>
+<li><b>#29 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：全景侧面平视，光盾弧线居中闪耀，3D CG光效，气浪辐射条纹清晰，高反差亮金碰撞点</li>
+</ul>
+<li><b>#30 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：中近景平视，白狮居画面右侧偏中，3D CG精细毛发与冰晶粒子渲染，蓝白冷调为主配底部微橙火花，反差鲜明</li>
+</ul>
+<li><b>#31 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：中景平视动态斜构图，少女自左飞扑向右、光柱垂直贯穿画面，3D CG奇幻渲染，少女长发白裙飘逸与冰狮鳞毛细腻，刺目白金光柱高反差</li>
+</ul>
+<li><b>#32 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：近景特写，白狮头部居右侧张嘴面向左上方，3D CG渲染，毛发根根分明，冷白冰雪主调伴微弱橙点</li>
+</ul>
+<li><b>#33 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：正面近景特写，白狮居中扑面而来，3D CG高精度毛发与闪电特效，红橙电弧刺破蓝黑寒雾形成极致冷暖高反差</li>
+</ul>
+<li><b>#34 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：近景特写转中景俯拍地面火纹，3D CG材质破碎渲染，焦黑裂纹岩石与亮橙熔岩火花对比强烈</li>
+</ul>
+<li><b>#35 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：全景仰拍转UI覆盖画面，少女居中立于岩巅，3D CG奇幻暗黑基调，后半由深灰磨砂AI工具对话框遮盖中央区域</li>
+</ul>
+<li><b>#36 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：居中UI弹窗特写，底层为燃烧废墟动态火光，上层为深灰半透明矢量界面框配白字提示词与底部工具栏（Skill/模板/设置/手动）</li>
+</ul>
+<li><b>#37 首帧图（文生图（兼作后续镜头角色基准图））</b></li>
+<ul>
+<li>图片提示词：中景动态追拍略低角度，黑衣剑士居左拖曳长剑斜冲向右，3D CG写实动作渲染，黑袍布料与大理石碎屑飞扬，高反差日光逆光边缘高光</li>
+</ul>
+<li><b>#38 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #37 基准图完全一致的人物五官与服装：中全景平视，左黑右白双人对冲构图，3D CG动作电影级渲染，光斑眩光Lens Flare与空气波纹明显，明暗对比强烈</li>
+</ul>
+<li><b>#39 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #37 基准图完全一致的人物五官与服装：中景平视偏右，烟尘模糊转清后现出黑衣剑士侧面，3D CG渲染，烟雾质感浓厚，灰白冷调日光</li>
+</ul>
+<li><b>#40 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #37 基准图完全一致的人物五官与服装：中全景微仰拍，黑衣剑士居中腾空，3D CG写实动漫动作渲染，漆黑半透明水墨能量带与粒子外溢细腻，晴空高明度下黑紫特效反差极强</li>
+</ul>
+<li><b>#41 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #37 基准图完全一致的人物五官与服装：中景追拍，动态模糊与长条橙光弧贯穿画面，3D CG高速运动模糊特效，明亮白昼废墟背景配高饱和橙红光刃</li>
+</ul>
+<li><b>#42 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #37 基准图完全一致的人物五官与服装：中全景平视，黑衣剪影居画面中央偏右，3D CG动作渲染，蓝黑能量束与白石神殿形成高饱和冷色调反差</li>
+</ul>
+<li><b>#43 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #37 基准图完全一致的人物五官与服装：全景平视，拱门居中、橙烟爆发后转为双人空中对峙，3D CG动作场面，光效烟尘层次丰富，温暖晴日光照</li>
+</ul>
+<li><b>#44 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：大远景平视开阔构图，左黑衣剑士右发光少女分立云海两侧，3D CG史诗动漫风格，云海巨塔体积感强，阳光通透高动态范围</li>
+</ul>
+<li><b>#45 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：中近景平视双人侧面交锋，写实电影感武侠风格（AI仿影视实拍质感），粗布汉服衣褶、竹林丁达尔光束与冷蓝薄雾逼真，明暗光比鲜明</li>
+</ul>
+<li><b>#46 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：远景仰拍，渺小身影居下、巨型光翼冲天，3D CG玄幻史诗渲染，气浪尘烟颗粒浓重，炽橙落日与黑影形成极高反差</li>
+</ul>
+<li><b>#47 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：中近景动态侧拍，女战士持双剑居中偏右，3D CG玄幻渲染，银发发丝、双剑冷光与纯白羽翼细节细腻，高调强光辉光Bloom显著</li>
+</ul>
+<li><b>#48 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：中景略俯拍，重型黑红机甲占左中、白发敏捷战士居右，3D CG硬表面科幻机甲渲染，金属装甲磨砂接缝与喷射器热浪细节极精，冷灰金属场地配高饱和橙火</li>
+</ul>
+<li><b>#49 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：远景对称构图，左暗影能力者右发光少女分立巨月前，3D CG超能力奇幻渲染，黑紫触须与雪白云海月影对比极强</li>
+</ul>
+<li><b>#50 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：远景平视居中构图，黑月与白色云塔作背板，3D CG大场面特效，金色螺旋能量环与紫白闪光层次分明，强冷暖对撞</li>
+</ul>
+<li><b>#51 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：远景平视，居中巨型球状强光吞没视野，3D CG过曝强光特效，冲击波外圈呈现环形云雾压痕，高光过曝高反差</li>
+</ul>
+<li><b>#52 首帧图（文生图（或垫原片首帧做构图参考图生图））</b></li>
+<ul>
+<li>图片提示词：大远景略仰拍，烈阳火球居画面中上部，3D CG视觉奇观渲染，云层受光层次与金色放射光束华丽，高反差金褐主调</li>
+</ul>
+<li><b>#53 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #1 基准图完全一致的人物五官与服装：近景偏左侧拍，少女居左前面向右看，3D CG渲染背景配后期白色圆角贴纸叠加，暖熔岩与冷白发丝反差</li>
+</ul>
+<li><b>#54 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：正面中近景特写，白狮居中直视画面，3D CG高精度毛发肌理，灰蓝阴云与底部微弱暖火反差，叠加白色贴纸与大号白字</li>
+</ul>
+<li><b>#55 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：远景仰拍，黑剪影建筑群上白狮面向居中发光天环，3D CG史诗渲染，高光云涡与暗红火底对比强烈</li>
+</ul>
+<li><b>#56 首帧图（图生图 / 多图参考生图（锁角色外观））</b></li>
+<ul>
+<li>图片提示词：保持与镜头 #2 基准图完全一致的人物五官与服装：远景正面仰拍对称构图，天际漩涡居中、火海中白狮居下方中央，3D CG渲染，橙焰黑烟与冷白漩涡形成史诗感终幕</li>
+</ul>
+</ul>
+</details>
+<details><summary>G1 · 镜头 #1–#4 · 2.2s</summary>
+<ul>
+<li>参考图：原片镜头 #1、#2、#3、#4 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 近景平视推拉，白发银甲少女保持施法核心姿态，长发与裙摆随气流轻微飘动，金色法阵光晕向外扩散，镜头匀速平稳后拉约10% (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.733, the camera cuts to: Cinematic AI action VFX shot: 画面由白发少女光环特写硬切至燃烧古建上方的白狮巨兽，白狮低伏咆哮毛发翻飞，镜头微晃快速前冲 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.333, the camera cuts to: Cinematic AI action VFX shot: 白狮巨兽维持张口咆哮姿态，口鼻气浪与周身火焰火星向四周迸溅，镜头保持稳定微震 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:01.400, the camera cuts to: Cinematic AI action VFX shot: 白色角狮从左侧屋檐腾空扑向右侧光环中的少女，裙摆与披风随风剧烈摆动，镜头同步略微拉远 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G2 · 镜头 #5–#8 · 3.4s</summary>
+<ul>
+<li>参考图：原片镜头 #5、#6、#7、#8 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 白发少女保持回眸站姿，发丝与金扇微颤，背景火光粒子飘浮，镜头平稳向前推近 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.500, the camera cuts to: Cinematic AI action VFX shot: 少女轻持金色法扇，扇面高光随微动流转，镜头缓慢向前推近聚焦面部与法扇 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.633, the camera cuts to: Cinematic AI action VFX shot: 白狮扑咬与少女光盾交锋迸发强白光，气浪向四周扩散，镜头快速向后拉出 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:02.200, the camera cuts to: Cinematic AI action VFX shot: 爆炸能量柱冲天而起，下方火花碎石四散飞溅，镜头保持稳态展现全景爆发 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G3 · 镜头 #9–#12 · 1.8s</summary>
+<ul>
+<li>参考图：原片镜头 #9、#10、#11、#12 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 天际云层环形漩涡缓缓旋转，地面火光摇曳，镜头平稳拉远 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:01.000, the camera cuts to: Cinematic AI action VFX shot: 骑兵策马向左前方挥刀下劈，被砍士兵微倾，动作连贯但缺少命中顿挫与镜头震动 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.167, the camera cuts to: Cinematic AI action VFX shot: 骑兵手持兵器向前突进，前方士兵倒地翻滚，镜头缓慢前推 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:01.434, the camera cuts to: Cinematic AI action VFX shot: 长戟划出光弧掠过前方，步兵向后跌落，镜头略微拉远 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G4 · 镜头 #13–#16 · 2.3s</summary>
+<ul>
+<li>参考图：原片镜头 #13、#14、#15、#16 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 居中武将举矛喊杀向前奔跑，四周士兵跟随突进，沙尘弥漫，镜头匀速后拉 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:01.300, the camera cuts to: Cinematic AI action VFX shot: 士兵被无形力量抛向空中翻滚，沙尘向两侧滚涌，镜头微幅下摇 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.600, the camera cuts to: Cinematic AI action VFX shot: 武将保持持矛前指姿态随马匹颠簸前进，背景尘烟轻动 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:01.967, the camera cuts to: Cinematic AI action VFX shot: 两人挥矛对刺交错而过，动作速度均匀缺乏加速与停顿反差，镜头向右平移 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G5 · 镜头 #17、#18、#20 · 1.0s</summary>
+<ul>
+<li>参考图：原片镜头 #17、#18、#20 的画面（擦掉字幕）</li>
+</ul>
+<ul>
+<li>这几镜在成片里被插入画面隔开：连着生成，剪辑时把插入画面放回去</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 巨兽在石桥后方喘息低吼，拱门内火焰跳动，镜头几乎静止微缩 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.400, the camera cuts to: Cinematic AI action VFX shot: 巨兽探身俯视下方少女并下压巨爪，裙摆微摆，镜头微向下俯摇 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:00.733, the camera cuts to: Cinematic AI action VFX shot: 能量白雾迅速炸开遮蔽局部主体，镜头静止承接冲击波 (composition: &lt;Picture 3&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G6 · 镜头 #21–#24 · 2.5s</summary>
+<ul>
+<li>参考图：原片镜头 #21、#22、#23、#24 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 巨兽迈步前压并挥动前爪，地面火星飞溅，画面动作明显 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.833, the camera cuts to: Cinematic AI action VFX shot: 炽热火焰漩涡绕中心剧烈旋转收缩，中心白狮蓄势冲出 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.666, the camera cuts to: Cinematic AI action VFX shot: 少女在螺旋气浪中高速旋转舒展双臂，镜头迅速后拉约21%展现全涡 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:02.099, the camera cuts to: Cinematic AI action VFX shot: 羽扇晶石绽放璀璨星芒高光，背景火星飘过，镜头平稳推进约6% (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G7 · 镜头 #25–#28 · 2.2s</summary>
+<ul>
+<li>参考图：原片镜头 #25、#26、#27、#28 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 魔兽张开双臂瞬间炸裂出交叉金色光束，镜头轻微前推 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.367, the camera cuts to: Cinematic AI action VFX shot: 交叉能量光束剧烈扩张闪烁，气浪压向地面，镜头微收 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:00.634, the camera cuts to: Cinematic AI action VFX shot: 能量对撞瞬间引爆剧烈物质破碎，炽热火星向镜头四周喷射飞溅 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:01.834, the camera cuts to: Cinematic AI action VFX shot: 白狮巨爪猛扑撞上少女金色光盾，交点炸开刺目强光，镜头微动 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G8 · 镜头 #29–#32 · 1.6s</summary>
+<ul>
+<li>参考图：原片镜头 #29、#30、#31、#32 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 双方肢体在命中瞬间停顿蓄压，光波与火星轻微震颤向外推开 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.333, the camera cuts to: Cinematic AI action VFX shot: 白狮头部猛然向后偏转怒吼，周身冰屑与蓝白能量粒子飞散 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:00.933, the camera cuts to: Cinematic AI action VFX shot: 少女凌空前冲挥出垂直能量光柱，击中点冰晶火花瞬间炸飞，镜头略推 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:01.466, the camera cuts to: Cinematic AI action VFX shot: 白狮受创猛烈甩头嘶吼，伴随短促高频镜头震动强化痛感 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G9 · 镜头 #33–#36 · 4.2s</summary>
+<ul>
+<li>参考图：原片镜头 #33、#34、#35、#36 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 白狮巨口大张怒吼前压，多道赤红闪电在两侧炸响，画面剧烈震颤 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.167, the camera cuts to: Cinematic AI action VFX shot: 咆哮余波化作地面龟裂喷火，滚烫火球与火星呈放射状弹射飞舞 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.800, the camera cuts to: Cinematic AI action VFX shot: 少女在废墟顶峰张开圣翼后，画面迅速切换并叠加出深色AI提示词输入界面 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:03.267, the camera cuts to: Cinematic AI action VFX shot: 底层火光熔岩持续微弱升腾闪烁，弹窗内完整提示词文字静止展示以便观众截屏/暂停阅读 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G10 · 镜头 #37–#40 · 4.2s</summary>
+<ul>
+<li>参考图：原片镜头 #37、#38、#39、#40 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 剑士低身贴地滑步高速突进，脚下气浪尘烟翻滚，镜头同步高速平推 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:01.033, the camera cuts to: Cinematic AI action VFX shot: 剑士疾刺碰撞瞬间画面呈现先急后缓的变速定格张力，强光从交锋点炸开 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:02.000, the camera cuts to: Cinematic AI action VFX shot: 镜头在运动模糊与烟尘中迅速清焦，黑衣剑士向前俯冲挥剑 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:02.667, the camera cuts to: Cinematic AI action VFX shot: 剑士凌空翻转身体带动长剑劈出巨大黑紫弧形能量波，分层粒子与气浪向后拖曳扩散 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G11 · 镜头 #41–#44 · 5.6s</summary>
+<ul>
+<li>参考图：原片镜头 #41、#42、#43、#44 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 剑士以极快速度掠过画面中心留下剧烈残影与橙光剑弧，镜头随势快摇 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.200, the camera cuts to: Cinematic AI action VFX shot: 剑士凌空穿梭折返，长剑划出蓝黑色能量尾迹，镜头横向跟移 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.367, the camera cuts to: Cinematic AI action VFX shot: 中心碰撞能量炸出烟雾球后散开，黑衣剑士借力跃向高空 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:02.500, the camera cuts to: Cinematic AI action VFX shot: 双方保持高空悬停对峙姿态，画面中心先浮现金色节奏刻度与气浪，随后能量波纹逐层向外爆发扩散 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G12 · 镜头 #45–#48 · 1.9s</summary>
+<ul>
+<li>参考图：原片镜头 #45、#46、#47、#48 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 左侧黑衣剑客向前挺剑刺出，右侧灰袍剑客双手举剑格挡后倾，衣袂随动作微扬 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:00.733, the camera cuts to: Cinematic AI action VFX shot: 巨型双翼能量冲击波自地面向上翻卷喷薄而出 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:00.833, the camera cuts to: Cinematic AI action VFX shot: 女战士双翼振展持双剑斜向上方突刺，气浪白雾沿周身向后掠过 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:01.266, the camera cuts to: Cinematic AI action VFX shot: 重型机甲与高速闪避的白发战士空中近战交火，机甲火炮喷出橙红火花与光束 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G13 · 镜头 #49–#52 · 3.8s</summary>
+<ul>
+<li>参考图：原片镜头 #49、#50、#51、#52 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 黑衣战士身后骤然喷涌数十条黑色暗影触须蓄势扑向右侧，随后伴随强白光闪烁过渡 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:01.633, the camera cuts to: Cinematic AI action VFX shot: 黑白两股身影高速冲撞于中心交汇点，螺旋金光能量环骤然炸裂扩张 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:02.633, the camera cuts to: Cinematic AI action VFX shot: 中心白色能量球急剧膨胀吞噬周围场景，冲击环带向外迅速推压 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:03.133, the camera cuts to: Cinematic AI action VFX shot: 爆炸火球达到峰值光芒万丈，金色射线穿过厚重云层向外扩散 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>G14 · 镜头 #53–#56 · 3.1s</summary>
+<ul>
+<li>参考图：原片镜头 #53、#54、#55、#56 的画面（擦掉字幕）</li>
+</ul>
+<p>提示词草稿（已按 MiniMax H3 / H3 Max 的格式排好，生成前核对后写进 remake/prompts.json）：</p>
+<pre class='prompt'>
+integrated_multimodal_description: Generate the shots below in order in one go, hard cuts between them; each shot takes composition, size and camera from its source frame image. Horizontal 16:9; soft frontal light, cool tones, background clearly blurred.
+[Shot 1] Cinematic AI action VFX shot: 少女轻摇羽扇长发微飘，镜头微收，左下角弹出Skill文档贴纸提示已打包技能 (composition: &lt;Picture 1&gt;)
+[Shot 2] At 00:01.367, the camera cuts to: Cinematic AI action VFX shot: 白狮压低身躯喘息嘶吼，浮石碎块在身侧悬浮慢动，镜头平稳 (composition: &lt;Picture 2&gt;)
+[Shot 3] At 00:01.967, the camera cuts to: Cinematic AI action VFX shot: 白狮向上跃起面向空中白环，底部烈焰滚涌，画面稳定 (composition: &lt;Picture 3&gt;)
+[Shot 4] At 00:02.267, the camera cuts to: Cinematic AI action VFX shot: 地面火舌持续猛烈窜升，白狮保持昂首姿态，天际能量环稳定发光结束全片 (composition: &lt;Picture 4&gt;)
+overall_soundscape: Only the natural sounds of the actions on screen.
+non_diegetic_music: N/A
+</pre>
+</details>
+<details><summary>MiniMax H3 / H3 Max 的提示词写法</summary>
+<ul>
+<li><b>结构</b>：分字段写：integrated_multimodal_description:（画面和动作）→ overall_soundscape:（环境声和音效，1–4 句）→ non_diegetic_music:（配乐的乐器和速度，1–3 句，没有写 N/A）。两个声音字段不要留空，留空容易出多余的人声</li>
+<li><b>语言</b>：提示词用英文；台词和画面文字保留原语言</li>
+<li><b>长度</b>：7000 字符以内</li>
+<li><b>多镜头和时间</b>：「[Shot 1] …」不带时间；后面的镜头写「[Shot 2] At 00:03.500, the camera cuts to...」，用单个递增的时间点，不用时间段。叠化和淡入淡出只在需要时写</li>
+<li><b>参考素材怎么指代</b>：标记 &lt;Subject N&gt;（可复用的人和物）、&lt;Picture N&gt;（关键帧 / 分镜锚点）、&lt;Video N&gt;（整段编辑、续写或照它的结构）、&lt;Audio N&gt;，视频和音频各自编号；summary 开头用方括号写任务类型（reference generation、video editing、video continuation、audio reference 等，多个用 &quot; + &quot; 连接），每个参考只给一个用途并写明，比如只管运镜和切点；参考生成的提示词分六段：subject_definitions、summary、retention_analysis、detailed_description、overall_soundscape、non_diegetic_music，并标明保留程度（fully_preserved / partially_preserved / attribute_transfer / weak_reference）。托管 API 也收白话写法（&quot;following the motion in reference video 1&quot;）</li>
+<li><b>台词和声音</b>：说话人编号 (S1)、(S2)，全片不变，台词放在 &lt;d&gt;[English] I get off at the next station.&lt;/d&gt; 里，语气和动作写在标签外；旁白写 &quot;says in an off-screen voiceover&quot; 并说明嘴闭着。台词跨切镜用 &lt;scenetrans&gt;，被片尾截断用 &lt;cutoff&gt;。台词里不要用省略号。英文双引号表示画面上的文字，原文照抄、不翻译</li>
+<li><b>不想要的内容</b>：没有负面字段；列禁止项会把这些概念带进画面，用正面描述</li>
+<li><b>运镜</b>：自然语言写运动类型、幅度和速度（&quot;slow push-in with small amplitude&quot;），中等幅度、正常速度不用写；只改景别或角度时优先写运镜，不另切一刀。第三方指南测到只写 &quot;slow dolly-in&quot; 推得很小，写清起幅和落幅（从全景推到特写）更明显；它还建议一个镜头一个主运动，不用 then 串动作</li>
+<li><b>首帧 / 首尾帧模式下写什么</b>：第一行写对齐句，再空一行：图生视频 &quot;For the target video, at 0.00 seconds into the target video, &lt;Picture 1&gt; (from [Shot 1]) is fully referenced.&quot;；首尾帧把 &lt;Picture N&gt; 对到具体秒数。帧模式和参考模式不能混用</li>
+<li><b>帧图和参考图</b>：图片边长 256–5760 px，宽高比 0.4–2.5，30 MB 以内；参考最多 9 图、3 段视频（共 15 秒）、3 段音频</li>
+<li><b>自动改写</b>：只有 H3 Max 有 prompt_expansion_mode（disabled / balanced / quality），要精确控制就设 disabled</li>
+<li><b>注意</b>：</li>
+<ul>
+<li>带音频参考时容易说错人，把台词绑到看得见的动作上</li>
+<li>参考模式细节容易漂：同一个标签不重新定义，但每个镜头用同样的话重写一遍要保持的外观（发型、衣服、道具）；每个镜头留够时长，5 秒切三刀每镜不到两秒（第三方指南）</li>
+<li>时间点只是计划：第三方实测切镜只晚零点一秒左右，台词却可能晚两秒多；台词卡点要求严时把时间点写早、前面的动作写短</li>
+<li>参考生成的 detailed_description 通常 350–500 个英文词；台词多时以装下完整台词时间线为准，不硬凑字数</li>
+</ul>
+</ul>
+</details>
+<h3>代码合成</h3>
+<p>让编程能力强的模型（如 Claude Opus 5.5 及以上、Gemini 4 系列）写代码重做成一个工程，可以参考 HyperFrames、Remotion 这类 HTML 视频框架：切点、转场和每镜关键帧照「节奏与关键帧」，版式、配色和元素照下面的场景；文字、界面 100% 可控，改文案只改数据。</p>
+<ul>
+<li>段1：镜头 #19（10.4–10.5s）</li>
+</ul>
+<p>复刻资产（都在报告目录里，复刻时和下面的数据一起交给写代码的人或 LLM）：</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>：每镜首尾帧原分辨率，对版式、字号、留白</li>
+<li><code>shots/shot_XXX_strip.jpg</code>：约每 0.5 秒一张的关键帧条，看动画过程</li>
+<li><code>shots/shot_XXX_elements.jpg</code> 和 <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>：每个元素停稳后的原分辨率截图，编号对应动效时间轴；图形照着重画，图标、Logo、插画这类画不出来的可以直接抠图用</li>
+<li><code>packaging/overlays.ass</code>、<code>packaging/timeline.json</code>：文字的时间、位置、颜色</li>
+</ul>
+<p>画面做法（按工具测得的画面类型）：</p>
+<ul>
+<li>文字动效：逐词/逐字 spring() 进场（位移+缩放+透明度），强调词加色块；字体、字号、行距按画面量</li>
+</ul>
+<div class='tw'><table><thead><tr><th>镜头</th><th>时间</th><th>做法</th><th>画面</th><th>运镜</th><th>主色</th><th>画面文字</th></tr></thead><tbody><tr><td>#19</td><td>10.4–10.5s</td><td>文字动效</td><td>白狮巨爪将白衣少女死死按在木台上（画面短暂停留形成定格感）</td><td>固定</td><td>底 #1f2024 · #43444a #35353a #61595d #7c7377 · 前景 #807d81 #baaea7 #151418 #f8f7f8</td><td>核心差距：</td></tr></tbody></table></div>
+<p><b>画面场景</b>（镜头内画上去的东西整体换了位置或形状就算新场景。<code>frames/</code> 里每个场景有首 / 中 / 尾原尺寸帧，<code>scene_XX_layer.png</code> 是中间帧画上去的那一层（背景和文字已去掉，透明度按突出程度），<code>frames/points/scene_XX.json</code> 是从这一层取的采样点，每行 <code>x y r g b a</code>，x、y 是 0–1 坐标；按这些摆粒子、描线或重画图形，不用照文字描述去猜形状。<code>frames/scenes.json</code> 的 <code>track</code> 是这一层的重心和散开程度随时间的变化）</p>
+<div class='tw'><table><thead><tr><th>场景</th><th>镜头</th><th>时间</th><th>底色</th><th>背景光</th><th>前景颜色</th><th>块数</th><th>范围 (x0 y0 x1 y1)</th><th>运动</th></tr></thead><tbody><tr><td>scene_01</td><td>#19</td><td>10.4–10.5s</td><td>#030401</td><td>#c9c4be，中心 (0.58, 0.48)，半径 0.17</td><td>#f7f2ec #b6aaa0 #6a635e</td><td>71</td><td>0.11 0.01 0.79 0.77</td><td>—</td></tr></tbody></table></div>
+<p>逐镜动效时间轴（工具测量：位置是占画面宽高的百分比，颜色是元素稳定后的取色；配合关键帧条看）</p>
+<details class="ref"><summary>动效 #19 10.4–10.5s · 0 个</summary>
+<img class='sb' src="shots/shot_019_strip.jpg" alt="#19 10.4–10.5s" loading="lazy">
+<ul>
+<li>背景 #1f2024；其他主色 #43444a #35353a #61595d #7c7377；前景（画上去的那层）#807d81 #baaea7 #151418 #f8f7f8</li>
+<li>没有测到元素运动（静止画面或只有细微变化）</li>
+</ul>
+</details>
+<h3>剪辑</h3>
+<ul>
+<li>按「分镜表」的顺序和时长剪</li>
+<li>手法：高频快剪（平均0.712s/镜，每分钟82.8刀），动作碰撞瞬间配合冲击帧、命中停顿、镜头震动与变速Time Remapping，辅以划像/模糊/闪白转场</li>
+<li>节奏：平均 0.7 秒一刀；转场 模糊转场×1、硬切×51、淡入淡出×1、闪亮切×1、划像×1</li>
+</ul>
+<p><b>转场</b></p>
+<div class='tw'><table><thead><tr><th>时间</th><th>进入镜头</th><th>转场</th></tr></thead><tbody><tr><td>20.1–20.5s</td><td>#36</td><td>划像，0.4 秒</td></tr><tr><td>23.3–23.3s</td><td>#39</td><td>模糊转场，几帧</td></tr><tr><td>32.9–34.1s</td><td>#49</td><td>闪亮切，1.2 秒</td></tr><tr><td>35.5–35.6s</td><td>#51</td><td>淡入淡出，经白场，0.1 秒</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s10'><h2>附录</h2>
+<h3>逐镜取证</h3>
+<p>每个镜头分两块：画面里看得到的，和工具推断的制作方式（附判断依据）；最后是复刻提示词。默认折叠，点开看。</p>
+<details class="ref"><summary>#1 00:00.000–00:00.733 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发银甲少女（角色A）立于发光法阵中央抬手施法，镜头平稳后拉展现光效粒子</li>
+<li>构图/光影：近景；偏左；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/middle）：一天拆解</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 72%，3D 渲染 12%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.34、用色 78 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景平视，白发银甲少女居画面中央正面微仰首，无描边3D CG光追硬表面与次表面散射渲染，金属甲胄雕花与柔和肤质细节丰富，高反差暖金光效与冷雾背景对比，边缘伴随柔焦辉光Bloom</li>
+<li>图生视频动作提示词：近景平视推拉，白发银甲少女保持施法核心姿态，长发与裙摆随气流轻微飘动，金色法阵光晕向外扩散，镜头匀速平稳后拉约10%</li>
+<li>完整视频提示词：近景平视推拉，白发银甲少女保持施法核心姿态，长发与裙摆随气流轻微飘动，金色法阵光晕向外扩散，镜头匀速平稳后拉约10%</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#2 00:00.733–00:01.333 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女在金色光环特写中闪切至燃火中式古建上方的咆哮白色角狮（角色B）</li>
+<li>构图/光影：近景；居中；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；硬光（明暗分界清楚）；色调偏冷</li>
+<li>文字轨（文字/middle）：一天拆解一</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 7%，影视片段 5%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.40、用色 205 种、平坦块 1%</li>
+<li>时域噪声 1.76、逐像素不变比例 15%：存在传感器噪声，符合实拍</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景特写转中全景，居中构图，3D CG写实奇幻渲染质感，兽毛与火焰火星微观肌理分明，冷蓝阴云与橙红火光强冷暖反差，前景火光带浅景深散景</li>
+<li>图生视频动作提示词：画面由白发少女光环特写硬切至燃烧古建上方的白狮巨兽，白狮低伏咆哮毛发翻飞，镜头微晃快速前冲</li>
+<li>完整视频提示词：画面由白发少女光环特写硬切至燃烧古建上方的白狮巨兽，白狮低伏咆哮毛发翻飞，镜头微晃快速前冲</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#3 00:01.333–00:01.400 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：燃火古建屋檐上白狮巨兽张口咆哮特写，四周火星飞溅</li>
+<li>构图/光影：近景；居中；主光画面右侧偏前方；柔光（明暗过渡宽）；色调中性</li>
+<li>文字轨（文字/middle）：天拆解</li>
+<li>文字轨（文字/middle）：AL</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.44、用色 239 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：正面近景特写，白狮居画面中上部，3D CG写实奇幻渲染，冰晶般毛发与角质纹理清晰，暗夜橙红火光底亮逆光，运动边缘微泛辉光</li>
+<li>图生视频动作提示词：白狮巨兽维持张口咆哮姿态，口鼻气浪与周身火焰火星向四周迸溅，镜头保持稳定微震</li>
+<li>完整视频提示词：白狮巨兽维持张口咆哮姿态，口鼻气浪与周身火焰火星向四周迸溅，镜头保持稳定微震</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#4 00:01.400–00:02.200 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：山崖中式古亭旁白狮凌空扑击悬停光环中的白发少女，镜头轻度后拉</li>
+<li>构图/光影：近景；偏右；运镜拉；主光画面左侧偏前方；中等柔度；色调偏冷</li>
+<li>文字轨（文字/bottom）：223</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.32、用色 130 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景全景平视，白狮居左下方跃起、少女与光盾居右上方，3D CG渲染，岩石屋瓦与云雾质感细腻，冷灰阴天光影反差中等，大气透视明显</li>
+<li>图生视频动作提示词：白色角狮从左侧屋檐腾空扑向右侧光环中的少女，裙摆与披风随风剧烈摆动，镜头同步略微拉远</li>
+<li>完整视频提示词：白色角狮从左侧屋檐腾空扑向右侧光环中的少女，裙摆与披风随风剧烈摆动，镜头同步略微拉远</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#5 00:02.200–00:02.700 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注）</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女侧身回眸展露金色法扇与粒子火光，镜头前推</li>
+<li>构图/光影：近景；居中；运镜推；色调偏冷</li>
+<li>文字轨（字幕/bottom）：Impact / Desig</li>
+<li>文字轨（文字/bottom）：冲剧</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.36、用色 142 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景平视偏右，白发少女侧颜微仰，3D CG光追渲染，银白发丝纤毫毕现与丝绸衣褶柔和，背景冷灰云层与暖橙光点虚化形成柔和散景</li>
+<li>图生视频动作提示词：白发少女保持回眸站姿，发丝与金扇微颤，背景火光粒子飘浮，镜头平稳向前推近</li>
+<li>完整视频提示词：白发少女保持回眸站姿，发丝与金扇微颤，背景火光粒子飘浮，镜头平稳向前推近</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#6 00:02.700–00:03.833 · AI 生成视频</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女展开金色雕花羽扇特写，光斑闪烁</li>
+<li>构图/光影：特写；偏左；运镜推；主光画面右侧偏前方；硬光（明暗分界清楚）；色调偏冷</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.68、用色 139 种、平坦块 1%</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：面部与手中羽扇近景特写，3D CG写实级渲染，雕花金属羽毛与宝石晶莹剔透，暖金高光与暗调背景形成高反差，大光圈散景光斑显著</li>
+<li>图生视频动作提示词：少女轻持金色法扇，扇面高光随微动流转，镜头缓慢向前推近聚焦面部与法扇</li>
+<li>完整视频提示词：少女轻持金色法扇，扇面高光随微动流转，镜头缓慢向前推近聚焦面部与法扇</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#7 00:03.833–00:04.400 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白狮巨兽与白发少女贴身释放光波激烈对撞，镜头外拉</li>
+<li>构图/光影：中景；偏右；运镜拉；主光画面左侧偏前方；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/middle）：别人做的</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 9%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.62、用色 100 种、平坦块 0%</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中近景平视双人对称构图，白狮居左咆哮、少女居右抵挡，3D CG写实奇幻渲染，毛发雪雾与光波材质细密，强背光与刺眼碰撞中心光反差极高</li>
+<li>图生视频动作提示词：白狮扑咬与少女光盾交锋迸发强白光，气浪向四周扩散，镜头快速向后拉出</li>
+<li>完整视频提示词：白狮扑咬与少女光盾交锋迸发强白光，气浪向四周扩散，镜头快速向后拉出</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#8 00:04.400–00:05.567 · AI 生成视频 + 代码/剪辑叠加（文字标注、花字）</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：高能对撞爆发后切为悬崖与天际光柱冲天</li>
+<li>构图/光影：近景；偏左；主光画面右侧偏前方；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/bottom）：又有视觉冲击力</li>
+<li>文字轨（文字/middle）：别人做的</li>
+<li>文字轨（文字/middle）：AI打斗流畅</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 74%，3D 渲染 10%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.24、用色 101 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：全景略仰拍，光柱居中贯通天地，3D CG渲染，熔岩火星与碎石流体细节丰富，黑夜暗调配炽白橙黄强曝光对比</li>
+<li>图生视频动作提示词：爆炸能量柱冲天而起，下方火花碎石四散飞溅，镜头保持稳态展现全景爆发</li>
+<li>完整视频提示词：爆炸能量柱冲天而起，下方火花碎石四散飞溅，镜头保持稳态展现全景爆发</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#9 00:05.567–00:06.567 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：山谷火光上方出现巨大环形云层漩涡，镜头持续拉远</li>
+<li>构图/光影：中景；偏右；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调中性</li>
+<li>文字轨（文字/bottom）：又有视觉冲击力</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 8%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.29、用色 116 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：大远景略仰拍对称构图，天空环形云涡居中，3D CG写实风格，云层体积感强、下方火海翻涌，冷灰天穹与底部橙焰反差鲜明</li>
+<li>图生视频动作提示词：天际云层环形漩涡缓缓旋转，地面火光摇曳，镜头平稳拉远</li>
+<li>完整视频提示词：天际云层环形漩涡缓缓旋转，地面火光摇曳，镜头平稳拉远</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#10 00:06.567–00:06.733 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：古代铠甲骑兵（群像）夜间挥刀劈砍前方士兵，虽有刀光但停顿反馈弱</li>
+<li>构图/光影：近景；偏右；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：又有视觉冲击力</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 72%，3D 渲染 12%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.29、用色 76 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景略俯拍，黑红铠甲骑兵居左向前劈砍，写实CG/AI影视风，皮革金属铠甲磨损纹理可见，整体暗灰低反差照明，边缘轻微模糊</li>
+<li>图生视频动作提示词：骑兵策马向左前方挥刀下劈，被砍士兵微倾，动作连贯但缺少命中顿挫与镜头震动</li>
+<li>完整视频提示词：骑兵策马向左前方挥刀下劈，被砍士兵微倾，动作连贯但缺少命中顿挫与镜头震动</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#11 00:06.733–00:07.000 · AI 生成视频</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：骑兵队列冲过战场将步兵撞倒，画面平缓推近</li>
+<li>构图/光影：近景；居中；运镜推；主光画面右侧偏前方；柔光（明暗过渡宽）；色调偏冷</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 70%，3D 渲染 14%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.27、用色 62 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景平视，骑马武士居左上方、倒地步兵居右下，写实古代战场风格，泥土尘烟与铠甲暗沉，阴天漫射低对比度光影</li>
+<li>图生视频动作提示词：骑兵手持兵器向前突进，前方士兵倒地翻滚，镜头缓慢前推</li>
+<li>完整视频提示词：骑兵手持兵器向前突进，前方士兵倒地翻滚，镜头缓慢前推</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#12 00:07.000–00:07.400 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：骑兵挥动长戟劈砍出长条光效，地面步兵翻滚</li>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；中等柔度；色调偏冷</li>
+<li>文字轨（文字/middle）：你生成的人物就算特效推满了屏幕</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 72%，3D 渲染 12%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.28、用色 76 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景平视，骑兵居画面中右挥戟，写实AI影视渲染，服饰厚重但光效浮于表面，暗灰阴天打光反差偏弱</li>
+<li>图生视频动作提示词：长戟划出光弧掠过前方，步兵向后跌落，镜头略微拉远</li>
+<li>完整视频提示词：长戟划出光弧掠过前方，步兵向后跌落，镜头略微拉远</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#13 00:07.400–00:08.700 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：先现两骑对冲，随后切为沙场众步兵举矛正向冲锋，镜头拉远</li>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/bottom）：依旧没有打击感</li>
+<li>文字轨（文字/middle）：你生成的人物就算特效堆满了屏幕</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 72%，3D 渲染 16%，代码/模板渲染 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 72 种、平坦块 3%</li>
+<li>重复帧呈 25→30? 规律（9%，周期 6）：原始素材为 24/25fps 后转码，常见于 AI 生成视频、3D/动画渲染或电影素材</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景平视，沙场持矛武将居正中带领群兵前冲，写实战争风，飞扬尘土与金属盾牌质地粗糙，漫射灰暗色调</li>
+<li>图生视频动作提示词：居中武将举矛喊杀向前奔跑，四周士兵跟随突进，沙尘弥漫，镜头匀速后拉</li>
+<li>完整视频提示词：居中武将举矛喊杀向前奔跑，四周士兵跟随突进，沙尘弥漫，镜头匀速后拉</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#14 00:08.700–00:09.000 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_014.jpg" alt="shot_014" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：沙场上一名步兵凌空翻飞扬起大片黄沙</li>
+<li>构图/光影：中景；偏右；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调中性</li>
+<li>文字轨（文字/bottom）：依旧没有打击</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 71%，3D 渲染 13%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.34、用色 69 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景微俯拍，凌空士兵居画面偏右，写实AI战争质感，烟雾浓重遮蔽细节，灰黄低饱和低反差光影</li>
+<li>图生视频动作提示词：士兵被无形力量抛向空中翻滚，沙尘向两侧滚涌，镜头微幅下摇</li>
+<li>完整视频提示词：士兵被无形力量抛向空中翻滚，沙尘向两侧滚涌，镜头微幅下摇</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#15 00:09.000–00:09.367 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_015.jpg" alt="shot_015" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：头戴红缨铠甲武将骑黑马持矛冲锋，背景灰暗战阵</li>
+<li>构图/光影：近景；居中；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：依旧没有打击感</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 8%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.28、用色 111 种、平坦块 3%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中近景平视偏左，武将勒马持矛向右，写实历史战将风格，铠甲质感较硬、人物神态微僵，阴天柔光漫射反差平淡</li>
+<li>图生视频动作提示词：武将保持持矛前指姿态随马匹颠簸前进，背景尘烟轻动</li>
+<li>完整视频提示词：武将保持持矛前指姿态随马匹颠簸前进，背景尘烟轻动</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#16 00:09.367–00:09.700 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_016.jpg" alt="shot_016" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：骑兵与右侧持矛步兵硬直交锋，兵器相交无火花震动</li>
+<li>构图/光影：近景；偏左；运镜摇/移；色调偏冷</li>
+<li>文字轨（文字/middle）：核</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 72%，3D 渲染 12%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 76 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景平视，左骑兵右步兵对峙，写实历史战甲风，金属兵器纹理略显平滑，低反差灰暗色调</li>
+<li>图生视频动作提示词：两人挥矛对刺交错而过，动作速度均匀缺乏加速与停顿反差，镜头向右平移</li>
+<li>完整视频提示词：两人挥矛对刺交错而过，动作速度均匀缺乏加速与停顿反差，镜头向右平移</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#17 00:09.700–00:10.100 · AI 生成视频 + 代码/剪辑叠加（文字标注、图形贴片）</summary>
+<img class='sb' src="shots/shot_017.jpg" alt="shot_017" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：阴云下石拱桥后巨型白狮兽探身现身，桥下火光熊熊</li>
+<li>构图/光影：近景；偏左；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/middle）：核心差距：</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 8%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.31、用色 110 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景正平视对称构图，巨兽居中矗立于石桥后方，3D CG史诗奇幻渲染，石桥砖石与巨兽毛发清晰，冷云与拱门下暖火反差强烈</li>
+<li>图生视频动作提示词：巨兽在石桥后方喘息低吼，拱门内火焰跳动，镜头几乎静止微缩</li>
+<li>完整视频提示词：巨兽在石桥后方喘息低吼，拱门内火焰跳动，镜头几乎静止微缩</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#18 00:10.100–00:10.433 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_018.jpg" alt="shot_018" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：巨大白狮兽伸出巨爪压向悬崖窄木台上的白衣小人</li>
+<li>构图/光影：中景；偏左；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/middle）：核心差距：</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 9%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.29、用色 102 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景侧面平视，巨兽与巨爪占左上方、白衣女子居右下，3D CG渲染，毛发纤细与木岩材质逼真，暗背景强主光聚于爪部</li>
+<li>图生视频动作提示词：巨兽探身俯视下方少女并下压巨爪，裙摆微摆，镜头微向下俯摇</li>
+<li>完整视频提示词：巨兽探身俯视下方少女并下压巨爪，裙摆微摆，镜头微向下俯摇</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#19 00:10.433–00:10.500 · 代码/模板渲染</summary>
+<img class='sb' src="shots/shot_019.jpg" alt="shot_019" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白狮巨爪将白衣少女死死按在木台上（画面短暂停留形成定格感）</li>
+<li>文字轨（画面内容文字/middle）：核心差距：</li>
+<li>[Antigravity 看图] 第18至20镜连续为同一AI生成巨爪按压镜头，仅因0.07s极短帧停留使工具误判为代码冻结帧</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：代码/模板渲染 62%，静帧停留 28%，屏幕录制/截图 7%（fused_agent）</li>
+<li>⚠️ 有分歧：工具判代码/模板渲染、看图复核判AI 生成视频，融合规则在 AI/实拍轴上跟了工具（评测校准）：请对照截图核实复核证据是否真的看得见</li>
+<li>素材来源：制作方渲染</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>画面几乎完全静止：100% 的相邻帧逐像素重复，首尾帧差 0.02</li>
+<li>纹理呈渲染特征：平坦色块 37%、95% 像素仅用 55 种颜色、横竖直边 14%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：代码渲染：让编程能力强的模型（如 Claude Opus 5.5 及以上、Gemini 4 系列）按节奏表、关键帧和版式写代码重建，可以参考 HyperFrames、Remotion 这类 HTML 视频框架；100% 可控，不需要视频模型</li>
+<ul>
+<li>首帧生图提示词：中近景特写，黑背景衬托白爪与少女，3D CG精细渲染，兽毛柔顺与高光强烈，高反差聚光照明</li>
+<li>图生视频动作提示词：画面保持巨爪按压瞬间的定格张力，仅持续约0.07秒</li>
+<li>完整视频提示词：画面保持巨爪按压瞬间的定格张力，仅持续约0.07秒</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#20 00:10.500–00:10.767 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注）</summary>
+<img class='sb' src="shots/shot_020.jpg" alt="shot_020" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白雾强光中巨兽与少女高速冲撞形成白雾冲击波</li>
+<li>构图/光影：中景；偏左；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（字幕/bottom）：Impact / D</li>
+<li>文字轨（文字/bottom）：陆力设</li>
+<li>文字轨（文字/middle）：核心差距：</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 73%，3D 渲染 10%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.27、用色 90 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景动态构图，白雾与强光占据视野，3D CG渲染，半透明气流与粒子扩散丰富，高曝光白光反差</li>
+<li>图生视频动作提示词：能量白雾迅速炸开遮蔽局部主体，镜头静止承接冲击波</li>
+<li>完整视频提示词：能量白雾迅速炸开遮蔽局部主体，镜头静止承接冲击波</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#21 00:10.767–00:11.600 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_021.jpg" alt="shot_021" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：暗夜火光映照下白狮低吼逼近并现出巨大兽爪剪影</li>
+<li>构图/光影：中景；偏右；主光正面（光从镜头方向来，主体两侧亮度接近）；硬光（明暗分界清楚）；色调中性</li>
+<li>文字轨（文字/bottom）：冲击力设计</li>
+<li>文字轨（文字/middle）：核心差距：</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 9%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.27、用色 146 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景略仰拍，巨兽居上、下方火光漫天，3D CG暗调渲染，灰蓝烟雾与亮橙火星纹理分明，高反差冷暖碰撞</li>
+<li>图生视频动作提示词：巨兽迈步前压并挥动前爪，地面火星飞溅，画面动作明显</li>
+<li>完整视频提示词：巨兽迈步前压并挥动前爪，地面火星飞溅，画面动作明显</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#22 00:11.600–00:12.433 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_022.jpg" alt="shot_022" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白狮被橙红色巨大火焰气旋紧紧包裹旋转</li>
+<li>构图/光影：中景；偏右；主光正面（光从镜头方向来，主体两侧亮度接近）；硬光（明暗分界清楚）；色调偏暖</li>
+<li>文字轨（文字/bottom）：冲击力设计</li>
+<li>文字轨（文字/middle）：核心差距：</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.40、用色 224 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景正视居中构图，火焰气旋环绕中心白狮，3D CG流体粒子渲染，火舌卷曲光影细腻，炽热高饱和橙红对比深邃暗角</li>
+<li>图生视频动作提示词：炽热火焰漩涡绕中心剧烈旋转收缩，中心白狮蓄势冲出</li>
+<li>完整视频提示词：炽热火焰漩涡绕中心剧烈旋转收缩，中心白狮蓄势冲出</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#23 00:12.433–00:12.867 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_023.jpg" alt="shot_023" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女于橙白双色漩涡中心旋转蓄力，镜头大幅后拉</li>
+<li>构图/光影：特写；居中；运镜拉；主光画面右侧偏前方；中等柔度；色调偏暖</li>
+<li>文字轨（文字/middle）：它可以根</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 6%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.38、用色 170 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景转中景略俯视，少女居火焰旋涡中心，3D CG动画质感，白纱飞扬如流体丝带，强烈暖橙与冷白双色高反差</li>
+<li>图生视频动作提示词：少女在螺旋气浪中高速旋转舒展双臂，镜头迅速后拉约21%展现全涡</li>
+<li>完整视频提示词：少女在螺旋气浪中高速旋转舒展双臂，镜头迅速后拉约21%展现全涡</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#24 00:12.867–00:13.233 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_024.jpg" alt="shot_024" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：镶钻银金天鹅羽扇特写绽放炫目光芒，火星四射</li>
+<li>构图/光影：近景；偏左；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调中性</li>
+<li>文字轨（文字/middle）：它可以根据</li>
+<li>文字轨（文字/middle）：攻击力度</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 5%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.90、用色 148 种、平坦块 0%</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：超近景特写，羽扇居中微偏左占满画面，3D CG写实硬表面与宝石折射渲染，金属雕花繁复晶莹，高光星芒与烈焰背景反差强烈</li>
+<li>图生视频动作提示词：羽扇晶石绽放璀璨星芒高光，背景火星飘过，镜头平稳推进约6%</li>
+<li>完整视频提示词：羽扇晶石绽放璀璨星芒高光，背景火星飘过，镜头平稳推进约6%</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#25 00:13.233–00:13.600 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_025.jpg" alt="shot_025" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：带角魔兽立于废墟高台引爆十字形橙金光束冲击波</li>
+<li>构图/光影：中景；偏左；运镜拉；主光画面右侧偏前方；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/middle）：它可以根据</li>
+<li>文字轨（文字/middle）：玫击力庐</li>
+<li>文字轨（文字/middle）：匹配</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.34、用色 122 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：全景正仰拍，魔兽居中凌空爆发，3D CG奇幻大场面，金属碎片与尘浪体积感强，强金十字光刺穿阴暗苍穹</li>
+<li>图生视频动作提示词：魔兽张开双臂瞬间炸裂出交叉金色光束，镜头轻微前推</li>
+<li>完整视频提示词：魔兽张开双臂瞬间炸裂出交叉金色光束，镜头轻微前推</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#26 00:13.600–00:13.867 · AI 生成视频 + 代码/剪辑叠加（文字标注、图形贴片、花字）</summary>
+<img class='sb' src="shots/shot_026.jpg" alt="shot_026" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：同场景高台魔兽周围爆发更强烈的紫蓝白色十字激光</li>
+<li>构图/光影：中景；偏左；运镜拉；主光画面右侧（侧光）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/middle）：它可以根据</li>
+<li>文字轨（文字/middle）：攻击力度</li>
+<li>文字轨（文字/middle）：匹配</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.45、用色 152 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景正面仰拍对称构图，魔兽居中心光点，3D CG渲染，高频放射状光线与气浪质感清晰，极高反差蓝白眩光</li>
+<li>图生视频动作提示词：交叉能量光束剧烈扩张闪烁，气浪压向地面，镜头微收</li>
+<li>完整视频提示词：交叉能量光束剧烈扩张闪烁，气浪压向地面，镜头微收</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#27 00:13.867–00:15.067 · AI 生成视频 + 代码/剪辑叠加（文字标注、花字）</summary>
+<img class='sb' src="shots/shot_027.jpg" alt="shot_027" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：极亮白十字光爆后硬切为全屏迸溅的炽热橙红火星与碎片</li>
+<li>构图/光影：中景；偏左；主光画面右侧（侧光）；柔光（明暗过渡宽）；色调偏暖</li>
+<li>文字轨（文字/bottom）：不同等级的碰撞反馈</li>
+<li>文字轨（文字/middle）：它可以根据</li>
+<li>文字轨（文字/middle）：玫击力庐</li>
+<li>文字轨（文字/middle）：匹配</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.44、用色 230 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景特写漫天火花碎片，3D CG粒子破碎模拟，火焰火星边缘锐利与暗灰岩屑混杂，超高反差暗底亮火</li>
+<li>图生视频动作提示词：能量对撞瞬间引爆剧烈物质破碎，炽热火星向镜头四周喷射飞溅</li>
+<li>完整视频提示词：能量对撞瞬间引爆剧烈物质破碎，炽热火星向镜头四周喷射飞溅</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#28 00:15.067–00:15.467 · AI 生成视频</summary>
+<img class='sb' src="shots/shot_028.jpg" alt="shot_028" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女左手举起金色半月光盾抵住狂扑的白狮巨兽</li>
+<li>构图/光影：近景；偏左；运镜摇/移；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.29、用色 125 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：全景正面平视，少女居左、白狮居右呈力量对抗三角构图，3D CG写实奇幻风，崖石白狮毛发肌理生动，暖金碰撞点与冷灰岩石高反差</li>
+<li>图生视频动作提示词：白狮巨爪猛扑撞上少女金色光盾，交点炸开刺目强光，镜头微动</li>
+<li>完整视频提示词：白狮巨爪猛扑撞上少女金色光盾，交点炸开刺目强光，镜头微动</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#29 00:15.467–00:15.800 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_029.jpg" alt="shot_029" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：少女与白狮交锋点维持金色强光弧与定格气浪</li>
+<li>构图/光影：中景；偏左；运镜拉；主光画面右侧偏前方；中等柔度；色调偏冷</li>
+<li>文字轨（文字/middle）：冲击帧</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.63、用色 162 种、平坦块 1%</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：全景侧面平视，光盾弧线居中闪耀，3D CG光效，气浪辐射条纹清晰，高反差亮金碰撞点</li>
+<li>图生视频动作提示词：双方肢体在命中瞬间停顿蓄压，光波与火星轻微震颤向外推开</li>
+<li>完整视频提示词：双方肢体在命中瞬间停顿蓄压，光波与火星轻微震颤向外推开</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#30 00:15.800–00:16.400 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_030.jpg" alt="shot_030" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：蓝白冰晶光芒笼罩下白狮巨兽向左侧怒吼甩头</li>
+<li>构图/光影：中景；偏右；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/middle）：冲击帧</li>
+<li>文字轨（文字/middle）：命中停顿</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 8%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 126 种、平坦块 3%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中近景平视，白狮居画面右侧偏中，3D CG精细毛发与冰晶粒子渲染，蓝白冷调为主配底部微橙火花，反差鲜明</li>
+<li>图生视频动作提示词：白狮头部猛然向后偏转怒吼，周身冰屑与蓝白能量粒子飞散</li>
+<li>完整视频提示词：白狮头部猛然向后偏转怒吼，周身冰屑与蓝白能量粒子飞散</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#31 00:16.400–00:16.933 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_031.jpg" alt="shot_031" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女凌空飞跃挥出金色光剑竖直劈向巨型白狮</li>
+<li>构图/光影：中景；偏右；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/middle）：冲击帧</li>
+<li>文字轨（文字/middle）：命中停顿</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.75、用色 146 种、平坦块 0%</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景平视动态斜构图，少女自左飞扑向右、光柱垂直贯穿画面，3D CG奇幻渲染，少女长发白裙飘逸与冰狮鳞毛细腻，刺目白金光柱高反差</li>
+<li>图生视频动作提示词：少女凌空前冲挥出垂直能量光柱，击中点冰晶火花瞬间炸飞，镜头略推</li>
+<li>完整视频提示词：少女凌空前冲挥出垂直能量光柱，击中点冰晶火花瞬间炸飞，镜头略推</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#32 00:16.933–00:17.100 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_032.jpg" alt="shot_032" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白狮巨兽被斩中后向后仰头张口嘶吼，画面震颤</li>
+<li>构图/光影：近景；偏左；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；硬光（明暗分界清楚）；色调偏冷</li>
+<li>文字轨（文字/bottom）：镜头震动</li>
+<li>文字轨（文字/middle）：冲击帧</li>
+<li>文字轨（文字/middle）：命中停顿</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.42、用色 131 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景特写，白狮头部居右侧张嘴面向左上方，3D CG渲染，毛发根根分明，冷白冰雪主调伴微弱橙点</li>
+<li>图生视频动作提示词：白狮受创猛烈甩头嘶吼，伴随短促高频镜头震动强化痛感</li>
+<li>完整视频提示词：白狮受创猛烈甩头嘶吼，伴随短促高频镜头震动强化痛感</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#33 00:17.100–00:17.267 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_033.jpg" alt="shot_033" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白狮巨兽正面咆哮冲向镜头，四周红色闪电炸裂</li>
+<li>构图/光影：中景；偏右；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：镜头震动</li>
+<li>文字轨（文字/middle）：冲击帧</li>
+<li>文字轨（文字/middle）：命中停顿</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.35、用色 195 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：正面近景特写，白狮居中扑面而来，3D CG高精度毛发与闪电特效，红橙电弧刺破蓝黑寒雾形成极致冷暖高反差</li>
+<li>图生视频动作提示词：白狮巨口大张怒吼前压，多道赤红闪电在两侧炸响，画面剧烈震颤</li>
+<li>完整视频提示词：白狮巨口大张怒吼前压，多道赤红闪电在两侧炸响，画面剧烈震颤</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#34 00:17.267–00:18.900 · AI 生成视频</summary>
+<img class='sb' src="shots/shot_034.jpg" alt="shot_034" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：从咆哮白狮切为暗黑大地裂开橙红火纹并喷涌火星</li>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调中性</li>
+<li>画面里物体上的字（不是后期字幕）：强化每一次攻击的速度感和重量感</li>
+<li>文字轨（文字/middle）：强化每一次攻击的速度感和重量感</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.45、用色 192 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景特写转中景俯拍地面火纹，3D CG材质破碎渲染，焦黑裂纹岩石与亮橙熔岩火花对比强烈</li>
+<li>图生视频动作提示词：咆哮余波化作地面龟裂喷火，滚烫火球与火星呈放射状弹射飞舞</li>
+<li>完整视频提示词：咆哮余波化作地面龟裂喷火，滚烫火球与火星呈放射状弹射飞舞</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#35 00:18.900–00:20.367 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注）</summary>
+<img class='sb' src="shots/shot_035.jpg" alt="shot_035" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：废墟黑云下白发少女展开双翼站立，随即暗色输入框弹窗从下方切入</li>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（字幕/middle）：强化每一次攻击的速度感和重量感 / 示词：</li>
+<li>文字轨（文字/middle）：页</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.67、用色 126 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：全景仰拍转UI覆盖画面，少女居中立于岩巅，3D CG奇幻暗黑基调，后半由深灰磨砂AI工具对话框遮盖中央区域</li>
+<li>图生视频动作提示词：少女在废墟顶峰张开圣翼后，画面迅速切换并叠加出深色AI提示词输入界面</li>
+<li>完整视频提示词：少女在废墟顶峰张开圣翼后，画面迅速切换并叠加出深色AI提示词输入界面</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#36 00:20.367–00:21.267 · AI 生成视频 + 代码/剪辑叠加（字幕、静态贴纸）</summary>
+<img class='sb' src="shots/shot_036.jpg" alt="shot_036" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：暗夜燃火背景上叠加深色AI对话弹窗，完整显示分级碰撞与复合运镜提示词原文</li>
+<li>构图/光影：近景；居中；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>画面里物体上的字（不是后期字幕）：建立分级碰撞机制，根据攻击强度匹配不同程度的冲击帧、命中停顿、、镜头震动及受击反馈。结合攻击轨迹设计复合运镜，确保动作、镜头与、效精准同步，并通过粒子扩散、材质破碎及环境反馈强化力量传、递。、品模板、设置</li>
+<li>文字轨（字幕/middle）：提示词</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 71%，3D 渲染 13%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.22、用色 158 种、平坦块 16%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：居中UI弹窗特写，底层为燃烧废墟动态火光，上层为深灰半透明矢量界面框配白字提示词与底部工具栏（Skill/模板/设置/手动）</li>
+<li>图生视频动作提示词：底层火光熔岩持续微弱升腾闪烁，弹窗内完整提示词文字静止展示以便观众截屏/暂停阅读</li>
+<li>完整视频提示词：底层火光熔岩持续微弱升腾闪烁，弹窗内完整提示词文字静止展示以便观众截屏/暂停阅读</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#37 00:21.267–00:22.300 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注）</summary>
+<img class='sb' src="shots/shot_037.jpg" alt="shot_037" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：黑衣白发/黑发剑士（角色C）持长剑在阳光废墟神殿中低身高速前冲</li>
+<li>构图/光影：近景；偏左；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（字幕/middle）：Time Remapping / Time / Remanping</li>
+<li>文字轨（文字/middle）：时间重映射</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.39、用色 136 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景动态追拍略低角度，黑衣剑士居左拖曳长剑斜冲向右，3D CG写实动作渲染，黑袍布料与大理石碎屑飞扬，高反差日光逆光边缘高光</li>
+<li>图生视频动作提示词：剑士低身贴地滑步高速突进，脚下气浪尘烟翻滚，镜头同步高速平推</li>
+<li>完整视频提示词：剑士低身贴地滑步高速突进，脚下气浪尘烟翻滚，镜头同步高速平推</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#38 00:22.300–00:23.267 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注）</summary>
+<img class='sb' src="shots/shot_038.jpg" alt="shot_038" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：黑衣剑士横剑突刺向右侧白衣对手，剑尖交汇瞬间爆发白金光爆</li>
+<li>构图/光影：近景；偏左；主光画面右侧（侧光）；柔光（明暗过渡宽）；色调中性</li>
+<li>文字轨（字幕/middle）：Time / Remanping</li>
+<li>文字轨（文字/middle）：时间重映射</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.56、用色 168 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景平视，左黑右白双人对冲构图，3D CG动作电影级渲染，光斑眩光Lens Flare与空气波纹明显，明暗对比强烈</li>
+<li>图生视频动作提示词：剑士疾刺碰撞瞬间画面呈现先急后缓的变速定格张力，强光从交锋点炸开</li>
+<li>完整视频提示词：剑士疾刺碰撞瞬间画面呈现先急后缓的变速定格张力，强光从交锋点炸开</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#39 00:23.267–00:23.933 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_039.jpg" alt="shot_039" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：漫天灰白烟尘掠过镜头后黑衣剑士再度显露身影</li>
+<li>构图/光影：近景；偏右；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；硬光（明暗分界清楚）；色调偏冷</li>
+<li>文字轨（文字/bottom）：Lavered VFX</li>
+<li>文字轨（文字/bottom）：分层视觉特效</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 9%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.28、用色 101 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景平视偏右，烟尘模糊转清后现出黑衣剑士侧面，3D CG渲染，烟雾质感浓厚，灰白冷调日光</li>
+<li>图生视频动作提示词：镜头在运动模糊与烟尘中迅速清焦，黑衣剑士向前俯冲挥剑</li>
+<li>完整视频提示词：镜头在运动模糊与烟尘中迅速清焦，黑衣剑士向前俯冲挥剑</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#40 00:23.933–00:25.467 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注）</summary>
+<img class='sb' src="shots/shot_040.jpg" alt="shot_040" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：蓝天白云古堡废墟背景中，黑衣剑士腾空360度挥出浓烈黑紫粒子能量斩波</li>
+<li>构图/光影：中景；偏右；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（字幕/bottom）：Lavered. VFX / Lavered..VFX / Lavered VFX</li>
+<li>文字轨（文字/bottom）：分层视觉特效</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 88%，3D 渲染 4%，数字人口播 2%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.21、用色 153 种、平坦块 7%</li>
+<li>重复帧呈 24→30 规律（15%，周期 5）：原始素材为 24/25fps 后转码，常见于 AI 生成视频、3D/动画渲染或电影素材</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景微仰拍，黑衣剑士居中腾空，3D CG写实动漫动作渲染，漆黑半透明水墨能量带与粒子外溢细腻，晴空高明度下黑紫特效反差极强</li>
+<li>图生视频动作提示词：剑士凌空翻转身体带动长剑劈出巨大黑紫弧形能量波，分层粒子与气浪向后拖曳扩散</li>
+<li>完整视频提示词：剑士凌空翻转身体带动长剑劈出巨大黑紫弧形能量波，分层粒子与气浪向后拖曳扩散</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#41 00:25.467–00:25.667 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_041.jpg" alt="shot_041" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：暗影剪影般的黑衣剑士拖出炽热橙光长弧横掠神殿废墟</li>
+<li>构图/光影：近景；偏右；运镜拉；主光画面左侧偏前方；硬光（明暗分界清楚）；色调中性</li>
+<li>文字轨（文字/middle）：让动作在高速交锋中</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.45、用色 147 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景追拍，动态模糊与长条橙光弧贯穿画面，3D CG高速运动模糊特效，明亮白昼废墟背景配高饱和橙红光刃</li>
+<li>图生视频动作提示词：剑士以极快速度掠过画面中心留下剧烈残影与橙光剑弧，镜头随势快摇</li>
+<li>完整视频提示词：剑士以极快速度掠过画面中心留下剧烈残影与橙光剑弧，镜头随势快摇</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#42 00:25.667–00:26.833 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_042.jpg" alt="shot_042" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：黑衣剑士伴随深蓝黑能量拖尾在白色废墟拱门群前高速掠过</li>
+<li>构图/光影：近景；居中；运镜拉；主光正面（光从镜头方向来，主体两侧亮度接近）；中等柔度；色调偏冷</li>
+<li>文字轨（文字/middle）：让动作在高速交锋中</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 86%，实拍 5%，3D 渲染 2%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.57、用色 170 种、平坦块 1%</li>
+<li>重复帧呈 24→30 规律（13%，周期 5）：原始素材为 24/25fps 后转码，常见于 AI 生成视频、3D/动画渲染或电影素材</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中全景平视，黑衣剪影居画面中央偏右，3D CG动作渲染，蓝黑能量束与白石神殿形成高饱和冷色调反差</li>
+<li>图生视频动作提示词：剑士凌空穿梭折返，长剑划出蓝黑色能量尾迹，镜头横向跟移</li>
+<li>完整视频提示词：剑士凌空穿梭折返，长剑划出蓝黑色能量尾迹，镜头横向跟移</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#43 00:26.833–00:27.967 · AI 生成视频 + 代码/剪辑叠加（花字）</summary>
+<img class='sb' src="shots/shot_043.jpg" alt="shot_043" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：神殿拱门前爆发出橙黄粉尘烟云，随后剑士跃至空中与右方对手对峙</li>
+<li>构图/光影：中景；居中；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调中性</li>
+<li>文字轨（文字/bottom）：保持连贯</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 69%，3D 渲染 14%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.21、用色 54 种、平坦块 3%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：全景平视，拱门居中、橙烟爆发后转为双人空中对峙，3D CG动作场面，光效烟尘层次丰富，温暖晴日光照</li>
+<li>图生视频动作提示词：中心碰撞能量炸出烟雾球后散开，黑衣剑士借力跃向高空</li>
+<li>完整视频提示词：中心碰撞能量炸出烟雾球后散开，黑衣剑士借力跃向高空</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#44 00:27.967–00:31.033 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注、花字）</summary>
+<img class='sb' src="shots/shot_044.jpg" alt="shot_044" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：晴空云海高塔间黑衣剑士与白衣发光少女凌空对峙，剑士周身先泛金纹后聚起能量爆发</li>
+<li>构图/光影：近景；居中；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（字幕/middle）：让特效随着攻击的力度和节奏 / 逐层爆发</li>
+<li>文字轨（文字/middle）：武侠</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 74%，3D 渲染 10%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.25、用色 93 种、平坦块 4%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：大远景平视开阔构图，左黑衣剑士右发光少女分立云海两侧，3D CG史诗动漫风格，云海巨塔体积感强，阳光通透高动态范围</li>
+<li>图生视频动作提示词：双方保持高空悬停对峙姿态，画面中心先浮现金色节奏刻度与气浪，随后能量波纹逐层向外爆发扩散</li>
+<li>完整视频提示词：双方保持高空悬停对峙姿态，画面中心先浮现金色节奏刻度与气浪，随后能量波纹逐层向外爆发扩散</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#45 00:31.033–00:31.767 · AI 生成视频</summary>
+<img class='sb' src="shots/shot_045.jpg" alt="shot_045" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：幽蓝雾气竹林中黑衣与灰袍两位古装剑客挥剑格挡交锋</li>
+<li>构图/光影：中景；偏右；运镜拉；色调偏冷</li>
+<li>[Antigravity 看图] 整体属于AI打斗技巧的武侠场景示范，雾气竹林光影高度逼真接近香港武侠影视片段，但剑客手臂与衣摆细节符合高写实AI视频生成特征</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 60%，影视片段 18%，实拍 10%（fused_agent）</li>
+<li>⚠️ 待确认：实拍 / 定格还是 AI 待确认：没有 AIGC 标识；24fps 源痕迹在 AI、定格动画、电影机拍摄里都会出现</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.84、用色 86 种、平坦块 2%</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中近景平视双人侧面交锋，写实电影感武侠风格（AI仿影视实拍质感），粗布汉服衣褶、竹林丁达尔光束与冷蓝薄雾逼真，明暗光比鲜明</li>
+<li>图生视频动作提示词：左侧黑衣剑客向前挺剑刺出，右侧灰袍剑客双手举剑格挡后倾，衣袂随动作微扬</li>
+<li>完整视频提示词：左侧黑衣剑客向前挺剑刺出，右侧灰袍剑客双手举剑格挡后倾，衣袂随动作微扬</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#46 00:31.767–00:31.867 · AI 生成视频</summary>
+<img class='sb' src="shots/shot_046.jpg" alt="shot_046" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：橙红夕阳荒原上白衣身影前方炸开巨大双翼状尘土能量光柱</li>
+<li>构图/光影：中景；居中；运镜推；主光画面左侧偏前方；柔光（明暗过渡宽）；色调偏暖</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 74%，3D 渲染 10%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.16、用色 102 种、平坦块 7%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景仰拍，渺小身影居下、巨型光翼冲天，3D CG玄幻史诗渲染，气浪尘烟颗粒浓重，炽橙落日与黑影形成极高反差</li>
+<li>图生视频动作提示词：巨型双翼能量冲击波自地面向上翻卷喷薄而出</li>
+<li>完整视频提示词：巨型双翼能量冲击波自地面向上翻卷喷薄而出</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#47 00:31.867–00:32.300 · AI 生成视频 + 代码/剪辑叠加（花字）</summary>
+<img class='sb' src="shots/shot_047.jpg" alt="shot_047" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白衣双剑女战士在耀眼光辉中展开白色羽翼高速突刺</li>
+<li>构图/光影：中景；居中；运镜推；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏暖</li>
+<li>文字轨（文字/bottom）：玄幻</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 8%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.37、用色 120 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中近景动态侧拍，女战士持双剑居中偏右，3D CG玄幻渲染，银发发丝、双剑冷光与纯白羽翼细节细腻，高调强光辉光Bloom显著</li>
+<li>图生视频动作提示词：女战士双翼振展持双剑斜向上方突刺，气浪白雾沿周身向后掠过</li>
+<li>完整视频提示词：女战士双翼振展持双剑斜向上方突刺，气浪白雾沿周身向后掠过</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#48 00:32.300–00:32.900 · AI 生成视频 + 代码/剪辑叠加（花字）</summary>
+<img class='sb' src="shots/shot_048.jpg" alt="shot_048" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：黑红重型机甲喷射橘红尾焰与白发机械战甲战士近距离拼杀爆火花</li>
+<li>构图/光影：中景；偏右；运镜推；主光画面右侧偏前方；中等柔度；色调中性</li>
+<li>文字轨（文字/middle）：机甲</li>
+<li>[Antigravity 看图] 科幻重甲与战士动作流畅、光影渲染类似3D游戏CG，但高速近战碎片与火花带有典型AI生成动态纹理</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 72%，3D 渲染 11%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 147 种、平坦块 5%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：中景略俯拍，重型黑红机甲占左中、白发敏捷战士居右，3D CG硬表面科幻机甲渲染，金属装甲磨砂接缝与喷射器热浪细节极精，冷灰金属场地配高饱和橙火</li>
+<li>图生视频动作提示词：重型机甲与高速闪避的白发战士空中近战交火，机甲火炮喷出橙红火花与光束</li>
+<li>完整视频提示词：重型机甲与高速闪避的白发战士空中近战交火，机甲火炮喷出橙红火花与光束</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#49 00:32.900–00:34.533 · AI 生成视频 + 代码/剪辑叠加（字幕、花字）</summary>
+<img class='sb' src="shots/shot_049.jpg" alt="shot_049" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：巨型满月云海前黑衣战士周身爆出狂乱黑紫触须向对面白衣少女袭去</li>
+<li>构图/光影：中景；偏左；运镜摇/移；主光正面（光从镜头方向来，主体两侧亮度接近）；中等柔度；色调偏冷</li>
+<li>文字轨（文字/middle）：超能力打斗</li>
+<li>文字轨（字幕/middle）：承 / 海一次交锋</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 86%，3D 渲染 5%，实拍 2%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.32、用色 105 种、平坦块 1%</li>
+<li>重复帧呈 24→30 规律（14%，周期 5）：原始素材为 24/25fps 后转码，常见于 AI 生成视频、3D/动画渲染或电影素材</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景对称构图，左暗影能力者右发光少女分立巨月前，3D CG超能力奇幻渲染，黑紫触须与雪白云海月影对比极强</li>
+<li>图生视频动作提示词：黑衣战士身后骤然喷涌数十条黑色暗影触须蓄势扑向右侧，随后伴随强白光闪烁过渡</li>
+<li>完整视频提示词：黑衣战士身后骤然喷涌数十条黑色暗影触须蓄势扑向右侧，随后伴随强白光闪烁过渡</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#50 00:34.533–00:35.533 · AI 生成视频 + 代码/剪辑叠加（文字标注、花字）</summary>
+<img class='sb' src="shots/shot_050.jpg" alt="shot_050" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：巨月高塔背景下黑白双方化作流光在中心猛烈对撞引爆圆环气浪</li>
+<li>构图/光影：近景；偏右；运镜拉；主光画面左侧偏前方；硬光（明暗分界清楚）；色调偏冷</li>
+<li>文字轨（文字/bottom）：都有速度</li>
+<li>文字轨（文字/middle）：海一次交锋</li>
+<li>文字轨（文字/middle）：有重量</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 89%，3D 渲染 2%，实拍 2%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.51、用色 189 种、平坦块 2%</li>
+<li>重复帧呈 24→30 规律（12%，周期 5）：原始素材为 24/25fps 后转码，常见于 AI 生成视频、3D/动画渲染或电影素材</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景平视居中构图，黑月与白色云塔作背板，3D CG大场面特效，金色螺旋能量环与紫白闪光层次分明，强冷暖对撞</li>
+<li>图生视频动作提示词：黑白两股身影高速冲撞于中心交汇点，螺旋金光能量环骤然炸裂扩张</li>
+<li>完整视频提示词：黑白两股身影高速冲撞于中心交汇点，螺旋金光能量环骤然炸裂扩张</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#51 00:35.533–00:36.033 · AI 生成视频 + 代码/剪辑叠加（文字标注）</summary>
+<img class='sb' src="shots/shot_051.jpg" alt="shot_051" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：高塔云海间爆发太阳般耀眼的球状白金核爆级强光</li>
+<li>构图/光影：中景；偏左；运镜拉；主光画面右侧（侧光）；硬光（明暗分界清楚）；色调偏冷</li>
+<li>文字轨（文字/middle）：有视觉冲击力</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 9%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.20、用色 119 种、平坦块 4%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景平视，居中巨型球状强光吞没视野，3D CG过曝强光特效，冲击波外圈呈现环形云雾压痕，高光过曝高反差</li>
+<li>图生视频动作提示词：中心白色能量球急剧膨胀吞噬周围场景，冲击环带向外迅速推压</li>
+<li>完整视频提示词：中心白色能量球急剧膨胀吞噬周围场景，冲击环带向外迅速推压</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#52 00:36.033–00:36.733 · AI 生成视频 + 代码/剪辑叠加（花字）</summary>
+<img class='sb' src="shots/shot_052.jpg" alt="shot_052" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：神殿高塔上方炸开如太阳般的橙金烈焰光球并贯穿云霄</li>
+<li>构图/光影：近景；偏右；运镜拉；主光画面左侧偏前方；柔光（明暗过渡宽）；色调中性</li>
+<li>文字轨（文字/middle）：有视觉冲击力</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 75%，3D 渲染 9%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.35、用色 109 种、平坦块 0%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：大远景略仰拍，烈阳火球居画面中上部，3D CG视觉奇观渲染，云层受光层次与金色放射光束华丽，高反差金褐主调</li>
+<li>图生视频动作提示词：爆炸火球达到峰值光芒万丈，金色射线穿过厚重云层向外扩散</li>
+<li>完整视频提示词：爆炸火球达到峰值光芒万丈，金色射线穿过厚重云层向外扩散</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#53 00:36.733–00:38.100 · AI 生成视频 + 代码/剪辑叠加（字幕、文字标注、静态贴纸）</summary>
+<img class='sb' src="shots/shot_053.jpg" alt="shot_053" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白发少女持金扇侧立熔岩火海中，左下角弹出白色方底紫色M图标「打斗SKILL」贴纸</li>
+<li>构图/光影：近景；偏左；运镜摇/移；主光正面（光从镜头方向来，主体两侧亮度接近）；中等柔度；色调中性</li>
+<li>文字轨（字幕/bottom）：我已经把这些知识打包成5kill了 / 我已经把这些知识打包成专kill了 / 我已经把这些知识打包成skill了 / 打斗SKILL</li>
+<li>文字轨（文字/middle）：M</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 77%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.53、用色 186 种、平坦块 2%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：近景偏左侧拍，少女居左前面向右看，3D CG渲染背景配后期白色圆角贴纸叠加，暖熔岩与冷白发丝反差</li>
+<li>图生视频动作提示词：少女轻摇羽扇长发微飘，镜头微收，左下角弹出Skill文档贴纸提示已打包技能</li>
+<li>完整视频提示词：少女轻摇羽扇长发微飘，镜头微收，左下角弹出Skill文档贴纸提示已打包技能</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#54 00:38.100–00:38.700 · AI 生成视频 + 代码/剪辑叠加（文字标注、花字、静态贴纸）</summary>
+<img class='sb' src="shots/shot_054.jpg" alt="shot_054" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：白色角狮巨兽正面伏地怒视镜头并飞溅碎石，左下角常驻M贴纸与345字样</li>
+<li>构图/光影：中景；居中；运镜推；主光画面左侧偏前方；柔光（明暗过渡宽）；色调偏冷</li>
+<li>文字轨（文字/bottom）：345</li>
+<li>文字轨（文字/bottom）：打斗SKILL</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 7%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.41、用色 124 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：正面中近景特写，白狮居中直视画面，3D CG高精度毛发肌理，灰蓝阴云与底部微弱暖火反差，叠加白色贴纸与大号白字</li>
+<li>图生视频动作提示词：白狮压低身躯喘息嘶吼，浮石碎块在身侧悬浮慢动，镜头平稳</li>
+<li>完整视频提示词：白狮压低身躯喘息嘶吼，浮石碎块在身侧悬浮慢动，镜头平稳</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#55 00:38.700–00:39.000 · AI 生成视频 + 代码/剪辑叠加（文字标注、花字、静态贴纸）</summary>
+<img class='sb' src="shots/shot_055.jpg" alt="shot_055" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：高台建筑旁白狮跃起背对镜头望向天空发光白环与漩涡，常驻M贴纸与345</li>
+<li>构图/光影：近景；偏左；运镜拉；主光画面左侧（侧光）；中等柔度；色调偏冷</li>
+<li>文字轨（文字/bottom）：345</li>
+<li>文字轨（文字/bottom）：GSBOLL</li>
+<li>文字轨（文字/middle）：M</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 76%，3D 渲染 8%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.26、用色 176 种、平坦块 3%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景仰拍，黑剪影建筑群上白狮面向居中发光天环，3D CG史诗渲染，高光云涡与暗红火底对比强烈</li>
+<li>图生视频动作提示词：白狮向上跃起面向空中白环，底部烈焰滚涌，画面稳定</li>
+<li>完整视频提示词：白狮向上跃起面向空中白环，底部烈焰滚涌，画面稳定</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#56 00:39.000–00:39.867 · AI 生成视频 + 代码/剪辑叠加（字幕、花字、静态贴纸）</summary>
+<img class='sb' src="shots/shot_056.jpg" alt="shot_056" loading="lazy">
+<p><b>画面里看得到的</b>（可以对照截图核实）</p>
+<ul>
+<li>画面：巨型白色角狮在火光古建间回首咆哮仰望天空大漩涡，底部显示「自己研究」结束全片</li>
+<li>构图/光影：近景；偏左；主光正面（光从镜头方向来，主体两侧亮度接近）；柔光（几乎没有明暗分界）；色调偏冷</li>
+<li>文字轨（文字/bottom）：345</li>
+<li>文字轨（字幕/bottom）：自己研究 / 打斗SKILL</li>
+<li>[Antigravity 看图] 3D CG奇幻/动作风格AI视频生成，具备24fps源痕迹或典型粒子流体漂移及高速交锋形变，全片服务于AI打斗提示词拆解主题</li>
+</ul>
+<p><b>工具推断的制作方式</b>（是推断，不是看到的）</p>
+<ul>
+<li>推断：AI 生成视频 73%，3D 渲染 11%，影视片段 4%（fused_agent）</li>
+<li>素材来源：AI 生成</li>
+<li>判断依据（工具测量，肉眼不一定看得出）：</li>
+<ul>
+<li>纹理呈照片/视频特征：噪声 σ=0.29、用色 100 种、平坦块 1%</li>
+<li>经过平台二次转码（WeChat Channels），传感器噪声被压没了：噪声类证据失效，实拍还是 AI 主要看帧率和画面内容</li>
+</ul>
+</ul>
+<ul>
+<li>复刻：原片为 AI 生成：用视频模型重做；和哪些镜头一起生成、喂什么（参考原片、关键帧或首尾帧）按所选模型排，见复刻方案的生成单元</li>
+<ul>
+<li>首帧生图提示词：远景正面仰拍对称构图，天际漩涡居中、火海中白狮居下方中央，3D CG渲染，橙焰黑烟与冷白漩涡形成史诗感终幕</li>
+<li>图生视频动作提示词：地面火舌持续猛烈窜升，白狮保持昂首姿态，天际能量环稳定发光结束全片</li>
+<li>完整视频提示词：地面火舌持续猛烈窜升，白狮保持昂首姿态，天际能量环稳定发光结束全片</li>
+</ul>
+</ul>
+</details>
+<h3>元数据线索</h3>
+<ul>
+<li>编码器：<code>Wxmm_9020230808</code></li>
+<li>platform：WeChat Channels</li>
+</ul>
+<h3>说明</h3>
+<ul>
+<li>确定性取证对「是否在动、是否整图推拉、是否渲染纹理、是否 24→30 帧率转换」很可靠；对实拍 / AI / 3D 的区分要靠看图（看图模型或 AI 助手复核），最好再自己对照截图看一眼。</li>
+<li>元数据经平台转码常被清除，缺失不代表没有。</li>
+<li>完整数据在 <code>breakdown.json</code>；给模型读的拆片包从 <code>VIDEO.md</code> 开始。</li>
+</ul>
+</section>
+<footer class='credit'><span><b>REA-VIDEO</b> · 视频逆向拆解报告</span><a href='https://github.com/JuneYaooo/rea-video'>github.com/JuneYaooo/rea-video</a></footer></main></div></body></html>

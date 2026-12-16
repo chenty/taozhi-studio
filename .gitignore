@@ -1,0 +1,65 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.uv/
+
+# OS, editor & local agent state
+.DS_Store
+Thumbs.db
+desktop.ini
+.workbuddy/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.ico
+*.psd
+
+# Audio
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
+*.ogg
+*.opus
+*.wma
+*.aiff
+
+# Video
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.flv
+*.wmv
+*.m4v
+
+# Archives & generated render / Base64-embedded outputs
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.miora
+_build/
+_overlays/
+99_renders/
+03-episodes/**/01-articles/*.html

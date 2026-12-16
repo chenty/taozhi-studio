@@ -1,0 +1,51 @@
+{
+  "filled": true,
+  "look": "ai_video .9",
+  "shots": {
+    "shot_027": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "06": "exit",
+        "07": "last"
+      },
+      "missing": []
+    },
+    "shot_028": {
+      "frames": {
+        "00": "first",
+        "04": "light",
+        "06": "light",
+        "09": "last"
+      },
+      "missing": []
+    },
+    "shot_030": {
+      "frames": {
+        "00": "first",
+        "01": "framing",
+        "03": "light",
+        "06": "light",
+        "07": "last"
+      },
+      "missing": []
+    },
+    "shot_032": {
+      "frames": {
+        "00": "first",
+        "01": "framing",
+        "04": "light",
+        "05": "last"
+      },
+      "missing": []
+    },
+    "shot_034": {
+      "frames": {
+        "00": "first",
+        "02": "light",
+        "05": "last"
+      },
+      "missing": []
+    }
+  }
+}

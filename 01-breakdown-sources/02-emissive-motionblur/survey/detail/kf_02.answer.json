@@ -1,0 +1,24 @@
+{
+  "filled": true,
+  "look": "ai_video .95",
+  "shots": {
+    "shot_025": {
+      "frames": {
+        "00": "first",
+        "01": "enter",
+        "03": "framing",
+        "04": "last"
+      },
+      "missing": []
+    },
+    "shot_044": {
+      "frames": {
+        "00": "first",
+        "03": "enter",
+        "05": "enter",
+        "08": "last"
+      },
+      "missing": []
+    }
+  }
+}

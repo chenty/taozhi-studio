@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubMain,Microsoft YaHei,36,&H00FFFFFF,&H0000FFFF,&H00120D08,&H96000000,-1,0,0,0,100,100,1,0,1,2.6,1.5,2,48,48,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:03.45,SubMain,,0,0,0,,{\fad(120,120)}一天拆解一个提示词，今天是 {\c&H30B8FF&}Contact Dynamics（接触动力学）{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.55,0:00:06.35,SubMain,,0,0,0,,{\fad(120,120)}为什么别人做的 AI 视频，光影真实，撞击感强
+Dialogue: 0,0:00:06.40,0:00:08.45,SubMain,,0,0,0,,{\fad(120,120)}你一做，{\c&H30B8FF&}人物却像漂浮在空气里{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.55,0:00:11.40,SubMain,,0,0,0,,{\fad(120,120)}核心差距就在于这个 {\c&HF8BD38&}Contact Dynamics（接触动力学）{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.45,0:00:17.20,SubMain,,0,0,0,,{\fad(120,120)}它可以根据物体的接触点、受力方向和运动惯性，{\c&HF8BD38&}让碰撞产生合理的反作用力、形变和环境反馈{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.25,0:00:22.30,SubMain,,0,0,0,,{\fad(120,120)}AI 视频中的人物动作、打斗碰撞、物体交互、光影变化等，都靠这个提升画面真实感
+Dialogue: 0,0:00:22.35,0:00:23.45,SubMain,,0,0,0,,{\fad(120,120)}提示词这么写：
+Dialogue: 0,0:00:23.50,0:00:30.25,SubMain,,0,0,0,,{\fad(120,120)}强化 {\c&HF8BD38&}Contact Dynamics{\c&HFFFFFF&}，根据接触点与受力方向，生成动量传递、惯性反馈及次级运动
+Dialogue: 0,0:00:30.30,0:00:33.40,SubMain,,0,0,0,,{\fad(120,120)}确保物理反馈与光照变化{\c&H30B8FF&}和主体动作同步{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.45,0:00:39.00,SubMain,,0,0,0,,{\fad(120,120)}再加上 {\c&HF8BD38&}Lighting Interaction（动态光源交互）{\c&HFFFFFF&}，让光源实时影响受光、反射与动态阴影
+Dialogue: 0,0:00:39.05,0:00:41.45,SubMain,,0,0,0,,{\fad(120,120)}确保画面里的光{\c&H30B8FF&}真正影响周围环境{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.50,0:00:44.15,SubMain,,0,0,0,,{\fad(120,120)}别再只写真实的打击感，或者炫酷的光影效果
+Dialogue: 0,0:00:44.20,0:00:47.35,SubMain,,0,0,0,,{\fad(120,120)}我已经把这个整理成 {\c&HF8BD38&}Skill{\c&HFFFFFF&} 了，{\c&H30B8FF&}345{\c&HFFFFFF&}，自己研究
